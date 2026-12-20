@@ -1,0 +1,4326 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#05080d">
+<title>새벽 3시의 편의점 — 심야 편의점 공포 서바이벌 웹게임 | Midnight Convenience</title>
+<meta name="description" content="새벽 3시의 편의점 — 자정부터 오전 6시까지 편의점 야간 알바로 살아남는 공포 관찰·자원관리 웹게임. CCTV 4채널에서 이상 현상을 찾아 신고하고, 문 앞의 손님을 응대하세요. 설치·회원가입 없이 모바일과 PC에서 무료로 플레이.">
+<meta name="keywords" content="새벽 3시의 편의점, Midnight Convenience, 공포 게임, 웹게임, HTML5 게임, 무료 게임, 편의점 게임, CCTV 게임, 이상 현상, 야간 알바, 공포 서바이벌, 심야, 브라우저 게임, 모바일 게임, 방탈출">
+<meta name="author" content="새벽 3시의 편의점">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="rating" content="general">
+<link rel="canonical" href="https://midnight-convenience.netlify.app/">
+<link rel="alternate" hreflang="ko" href="https://midnight-convenience.netlify.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23081018'/%3E%3Cpath d='M40 12a20 20 0 1 0 12 36A22 22 0 0 1 40 12z' fill='%235ff2c8'/%3E%3Ctext x='32' y='55' font-size='18' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23ffbd55'%3E24%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="새벽 3시의 편의점">
+<meta property="og:title" content="새벽 3시의 편의점 — 심야 편의점 공포 서바이벌 웹게임">
+<meta property="og:description" content="자정부터 오전 6시까지. CCTV 4채널에서 이상 현상을 찾아 신고하고, 문 앞의 손님을 응대하며, 남은 전력과 정신력을 지켜 여섯 시간을 버텨라. 멀티 엔딩 3종 · 이상 현상 도감 14종.">
+<meta property="og:url" content="https://midnight-convenience.netlify.app/">
+<meta property="og:image" content="https://midnight-convenience.netlify.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="새벽 3시의 편의점 — 어두운 편의점 카운터와 CCTV 모니터">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="새벽 3시의 편의점 — 심야 편의점 공포 서바이벌 웹게임">
+<meta name="twitter:description" content="자정부터 오전 6시까지. CCTV 4채널에서 이상 현상을 찾아 신고하고, 문 앞의 손님을 응대하며 여섯 시간을 버텨라.">
+<meta name="twitter:image" content="https://midnight-convenience.netlify.app/og-image.png">
+<meta name="google-adsense-account" content="ca-pub-9862498556434831">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9862498556434831" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "새벽 3시의 편의점",
+  "alternateName": "Midnight Convenience",
+  "url": "https://midnight-convenience.netlify.app/",
+  "image": "https://midnight-convenience.netlify.app/og-image.png",
+  "description": "새벽 3시의 편의점은 자정(00:00)부터 오전 6시(06:00)까지 편의점 야간 아르바이트생이 되어 여섯 시간을 버티는 관찰·자원관리 공포 웹게임이다. 매장 앞·냉장고 코너·창고 뒤·골목길 CCTV 4채널을 돌며 이상 현상을 찾아 신고하고, 문 앞에 찾아온 손님의 그림자·발·얼굴·말투를 살펴 정상 손님은 계산대로 응대하며 이상 손님은 셔터를 잠그고 신고해야 한다. 전력과 정신력을 관리하고 멀티 엔딩 3종과 이상 현상 도감 14종을 수집한다. 설치나 회원가입 없이 모바일과 PC 브라우저에서 무료로 플레이한다.",
+  "inLanguage": "ko-KR",
+  "genre": ["Horror", "Survival", "Observation", "Resource Management"],
+  "gamePlatform": ["Web Browser", "PC", "Mobile"],
+  "applicationCategory": "Game",
+  "applicationSubCategory": "Survival Horror",
+  "operatingSystem": "웹 브라우저(데스크톱·모바일)",
+  "playMode": "SinglePlayer",
+  "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 1 },
+  "contentRating": "15세 이용가",
+  "datePublished": "2026-12-21",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW",
+    "availability": "https://schema.org/InStock"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "새벽 3시의 편의점",
+    "url": "https://midnight-convenience.netlify.app/"
+  }
+}
+</script>
+<style>
+:root {
+  --bg: #04070b;
+  --panel: #0c1522;
+  --line: rgba(130, 180, 220, 0.14);
+  --line2: rgba(130, 180, 220, 0.28);
+  --text: #dfeaf5;
+  --muted: #93a9bf;
+  --dim: #6b8299;
+  --mint: #5ff2c8;
+  --cyan: #5ec8ff;
+  --amber: #ffbd55;
+  --red: #ff5f6e;
+  --violet: #a991ff;
+  --font: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans CJK KR', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'DIN Alternate', 'Menlo', 'Consolas', 'Noto Sans Mono CJK KR', monospace;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: #04070b;
+  background-image:
+    radial-gradient(80% 50% at 50% 0%, rgba(28, 64, 88, 0.32), transparent 70%),
+    radial-gradient(60% 40% at 92% 100%, rgba(40, 90, 70, 0.14), transparent 70%);
+  color: var(--text);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+#page { min-height: 100dvh; }
+button { font-family: inherit; }
+
+/* ============ 게임 셸 ============ */
+.shell {
+  position: relative;
+  height: 100dvh;
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 10px 12px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+}
+
+/* ---------- HUD ---------- */
+#hud {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(14, 24, 38, 0.94), rgba(8, 14, 23, 0.94));
+  flex: none;
+  min-height: 52px;
+}
+.hud-clock { display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.hud-clock b {
+  font: 800 24px/1 var(--mono);
+  letter-spacing: 0.02em;
+  color: #eaf6ff;
+  text-shadow: 0 0 14px rgba(94, 200, 255, 0.35);
+  min-width: 68px;
+}
+.hlbl { font-size: 11px; color: var(--dim); letter-spacing: 0.06em; font-weight: 700; white-space: nowrap; }
+.hsub { font-size: 10px; color: var(--dim); }
+.hud-meter { display: flex; align-items: center; gap: 6px; flex: 1 1 150px; min-width: 110px; max-width: 230px; }
+.hud-meter .track {
+  flex: 1;
+  height: 9px;
+  border-radius: 99px;
+  background: #0a1420;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+  min-width: 30px;
+}
+.hud-meter .track i { display: block; height: 100%; width: 100%; border-radius: 99px; transition: width 0.12s linear, background 0.25s; }
+.sanity .track i { background: linear-gradient(90deg, #6f7dff, #a88bff); }
+.sanity.low .track i { background: linear-gradient(90deg, #ff4d6a, #ff8a5c); }
+.sanity.low b { color: #ff8d9a; }
+.power .track i { background: linear-gradient(90deg, #ffb43c, #ffe07a); }
+.power.low .track i { background: linear-gradient(90deg, #ff5d5d, #ff9d50); }
+.power.low b { color: #ff9d7a; }
+.hud-meter b { font: 800 13px/1 var(--mono); min-width: 34px; text-align: right; color: #dfeefc; }
+.hud-rev, .hud-rep { display: flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+.hud-rev b { font: 800 16px/1 var(--mono); color: var(--mint); }
+.hud-rep b { font: 800 16px/1 var(--mono); color: #ffd07a; }
+.icon-btn {
+  width: 34px; height: 34px; flex: none;
+  border-radius: 9px; border: 1px solid var(--line2); background: #0e1928;
+  color: #dfeefc; font-size: 16px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; padding: 0;
+}
+.icon-btn.muted { opacity: 0.55; }
+
+/* ---------- 스테이지 ---------- */
+#stage {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 10px;
+}
+#viewWrap {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #03060a;
+  border: 1px solid var(--line2);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.4) inset;
+}
+#view { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+.vtop {
+  position: absolute; top: 8px; left: 8px; right: 8px; z-index: 3;
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  pointer-events: none;
+}
+#camLabel, #recBadge {
+  display: flex; align-items: center; gap: 6px;
+  font: 700 11.5px/1 var(--mono), var(--font); letter-spacing: 0.03em;
+  color: #d9f4ff; background: rgba(4, 9, 15, 0.64);
+  border: 1px solid rgba(120, 190, 230, 0.25);
+  padding: 5px 8px; border-radius: 7px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#camDot { width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--mint); box-shadow: 0 0 8px var(--mint); }
+#camLabel.cam { color: #bfe6ff; }
+#camLabel.cam #camDot { background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
+#camLabel.alert { border-color: rgba(255, 189, 85, 0.6); color: #ffe2b3; }
+#camLabel.alert #camDot { background: var(--amber); box-shadow: 0 0 8px var(--amber); }
+#recBadge { color: #ffc8cc; border-color: rgba(255, 110, 120, 0.3); font-variant-numeric: tabular-nums; }
+#recDot { width: 7px; height: 7px; border-radius: 50%; background: #ff4d5c; box-shadow: 0 0 8px #ff4d5c; animation: blink 1.2s steps(1) infinite; }
+
+#waitBox {
+  position: absolute; top: 44px; right: 8px; z-index: 3;
+  display: flex; align-items: center; gap: 6px;
+  padding: 5px 8px; border-radius: 8px;
+  background: rgba(8, 14, 22, 0.8);
+  border: 1px solid rgba(255, 189, 85, 0.4);
+  font-size: 11px; color: #ffe0ac; font-weight: 700;
+  pointer-events: none; max-width: 64%;
+}
+#waitBox[hidden] { display: none; }
+.waitTrack { width: 64px; height: 6px; border-radius: 99px; background: #0a1420; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.08); flex: none; }
+.waitTrack i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, #ffbe55, #ffe38d); border-radius: 99px; }
+#waitBox b { font: 800 13px/1 var(--mono); min-width: 16px; text-align: right; }
+#waitBox.urgent { border-color: rgba(255, 95, 110, 0.75); color: #ffb8bf; animation: pulseRed 0.45s infinite alternate; }
+#waitBox.urgent .waitTrack i { background: linear-gradient(90deg, #ff4d5c, #ff8b6b); }
+
+#flashFx { position: absolute; inset: 0; z-index: 4; pointer-events: none; opacity: 0; }
+#flashFx.bad { animation: flashBad 0.5s ease-out; }
+#flashFx.good { animation: flashGood 0.45s ease-out; }
+#flashFx.white { animation: flashWhite 0.3s ease-out; }
+#viewWrap.shake { animation: shake 0.36s linear; }
+
+#toast {
+  position: absolute; left: 50%; bottom: 12px; z-index: 8;
+  transform: translate(-50%, 8px);
+  max-width: min(94%, 560px);
+  padding: 8px 14px; border-radius: 12px;
+  background: rgba(6, 11, 18, 0.92);
+  border: 1px solid var(--line2);
+  color: #eaf5ff; font-size: 12.5px; font-weight: 700;
+  text-align: center; line-height: 1.4; word-break: keep-all;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.18s, transform 0.18s;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+#toast.show { opacity: 1; transform: translate(-50%, 0); }
+#toast.good { border-color: rgba(95, 242, 200, 0.55); color: #c9fff0; }
+#toast.bad { border-color: rgba(255, 95, 110, 0.62); color: #ffc2c8; }
+#toast.info { border-color: rgba(94, 200, 255, 0.5); color: #d7f0ff; }
+#toast.warn { border-color: rgba(255, 189, 85, 0.55); color: #ffe2b3; }
+
+/* ---------- 스캔 미니액션 ---------- */
+#scanPanel {
+  position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 9;
+  padding: 9px 11px 8px; border-radius: 12px;
+  background: rgba(5, 10, 17, 0.95);
+  border: 1px solid rgba(95, 242, 200, 0.45);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  display: flex; flex-direction: column; gap: 7px;
+}
+#scanPanel[hidden] { display: none; }
+.scan-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 12px; }
+#scanStep { color: var(--mint); font-weight: 800; letter-spacing: 0.04em; font-family: var(--mono); white-space: nowrap; }
+.scan-item { color: #e8f4ff; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.scan-item em { font-style: normal; color: #ffd07a; font-family: var(--mono); margin-left: 4px; }
+.scan-row { display: flex; gap: 8px; align-items: center; }
+.scan-bar {
+  position: relative; flex: 1; height: 26px; border-radius: 8px;
+  background: repeating-linear-gradient(90deg, #0c1622 0 10px, #0a131d 10px 20px);
+  border: 1px solid var(--line2); overflow: hidden; min-width: 0;
+}
+.scan-zone {
+  position: absolute; top: 0; bottom: 0;
+  background: linear-gradient(180deg, rgba(95, 242, 200, 0.6), rgba(40, 170, 140, 0.42));
+  border-left: 1px solid rgba(160, 255, 228, 0.95);
+  border-right: 1px solid rgba(160, 255, 228, 0.95);
+}
+.scan-cursor {
+  position: absolute; top: -2px; bottom: -2px; width: 4px; margin-left: -2px;
+  background: #fff; box-shadow: 0 0 10px #b8fff0, 0 0 4px #fff; border-radius: 2px;
+}
+.scan-bar.missflash { animation: barShake 0.22s linear; border-color: var(--red); }
+.scan-bar.hitflash { border-color: var(--mint); box-shadow: 0 0 12px rgba(95, 242, 200, 0.55); }
+.btn.scan-btn {
+  flex: none; min-height: 38px; padding: 8px 18px; font-size: 14px;
+  background: linear-gradient(180deg, #1f7a69, #134a41);
+  border-color: rgba(95, 242, 200, 0.6); color: #eafff9;
+}
+#scanHint { font-size: 10.5px; color: var(--dim); }
+
+/* ---------- 우측 패널 ---------- */
+#panel { display: flex; flex-direction: column; gap: 8px; min-height: 0; min-width: 0; }
+#tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; flex: none; }
+.tab {
+  position: relative; display: flex; flex-direction: column; gap: 4px;
+  padding: 5px; border-radius: 10px; border: 1px solid var(--line);
+  background: #0a1320; color: var(--text); cursor: pointer;
+  text-align: left; min-width: 0;
+  transition: border-color 0.12s, box-shadow 0.12s, background 0.12s;
+}
+.tab:active { transform: translateY(1px); }
+.tab:hover:not(:disabled) { border-color: var(--line2); background: #0d1826; }
+.tab.active { border-color: var(--mint); background: #0e1c28; box-shadow: 0 0 0 1px rgba(95, 242, 200, 0.7), 0 0 16px rgba(95, 242, 200, 0.2); }
+.tab:disabled { opacity: 0.45; cursor: not-allowed; }
+.tab.counter { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: center; gap: 8px; height: 42px; padding: 4px 8px; }
+.tab-ic { font-size: 18px; line-height: 1; }
+.tab-tx { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.tab-tx b { font-size: 12px; font-weight: 800; color: #eaf5ff; letter-spacing: 0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tab-tx i { font-style: normal; font-size: 10px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tab.counter .tab-tx { flex-direction: row; align-items: baseline; gap: 6px; }
+.tab .thumb { width: 100%; height: auto; aspect-ratio: 16 / 10; border-radius: 6px; background: #03060a; display: block; pointer-events: none; border: 1px solid rgba(0, 0, 0, 0.5); }
+.tab.alert { border-color: var(--amber); box-shadow: 0 0 0 1px rgba(255, 189, 85, 0.6), 0 0 18px rgba(255, 189, 85, 0.3); animation: tabAlert 0.6s infinite alternate; }
+.tab.alert::after { content: '🔔'; position: absolute; top: 3px; right: 4px; font-size: 11px; filter: drop-shadow(0 0 4px rgba(255, 189, 85, 0.8)); }
+.tab.glitch .thumb { filter: brightness(1.6) contrast(1.25); }
+
+#toggles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; flex: none; }
+.toggle {
+  display: flex; align-items: center; justify-content: center; gap: 4px;
+  padding: 8px 3px; border-radius: 10px;
+  border: 1px solid var(--line2); background: #0c1725; color: var(--text);
+  font-size: 12px; font-weight: 700; cursor: pointer; white-space: nowrap; min-width: 0;
+}
+.toggle .t-ic { font-size: 12px; line-height: 1; }
+.toggle i { font-style: normal; font-size: 9.5px; padding: 1px 4px; border-radius: 99px; background: #22324a; color: #9fb6cf; flex: none; }
+.toggle.on { border-color: var(--mint); background: #0c2622; color: #d9fff4; box-shadow: 0 0 0 1px rgba(95, 242, 200, 0.5), 0 0 18px rgba(95, 242, 200, 0.16); }
+.toggle.on i { background: var(--mint); color: #04231c; }
+.toggle:hover:not(:disabled) { filter: brightness(1.12); }
+.toggle.shutterOn { border-color: var(--amber); background: #2a2010; color: #ffe2ad; box-shadow: 0 0 0 1px rgba(255, 189, 85, 0.5), 0 0 18px rgba(255, 189, 85, 0.14); }
+.toggle.shutterOn i { background: var(--amber); color: #2a1b00; }
+.toggle:disabled { opacity: 0.35; cursor: not-allowed; }
+
+#hintLine {
+  font-size: 12px; line-height: 1.4; color: var(--muted);
+  min-height: 34px; padding: 6px 8px; border-radius: 8px; flex: none;
+  background: rgba(10, 18, 28, 0.6); border: 1px solid var(--line);
+  word-break: keep-all;
+}
+#hintLine.warn { color: #ffd58f; border-color: rgba(255, 189, 85, 0.4); }
+#hintLine.danger { color: #ffb3ba; border-color: rgba(255, 95, 110, 0.48); background: rgba(40, 10, 14, 0.55); }
+
+#actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; flex: none; }
+.btn {
+  font: inherit; cursor: pointer; border-radius: 10px;
+  border: 1px solid var(--line2);
+  background: linear-gradient(180deg, #17253a, #101b2b);
+  color: var(--text); padding: 10px 12px; font-weight: 700;
+  transition: transform 0.06s, filter 0.15s, box-shadow 0.15s;
+  user-select: none; -webkit-user-select: none;
+}
+.btn:active { transform: translateY(1px) scale(0.99); }
+.btn:hover:not(:disabled) { filter: brightness(1.12); }
+.btn:disabled { opacity: 0.38; cursor: not-allowed; filter: grayscale(0.4); }
+.btn.serve, .btn.report {
+  min-height: 50px; font-size: 14px;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  padding: 8px 8px; white-space: nowrap;
+}
+.btn.serve { background: linear-gradient(180deg, #1e6d5f, #134a41); border-color: rgba(95, 242, 200, 0.55); color: #eafff9; }
+.btn.report { background: linear-gradient(180deg, #7a2630, #521a21); border-color: rgba(255, 120, 132, 0.55); color: #ffe8ea; }
+.btn.breaker {
+  grid-column: 1 / -1; min-height: 50px; font-size: 15px;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  background: linear-gradient(180deg, #8a5a12, #5a3806);
+  border-color: rgba(255, 189, 85, 0.75); color: #fff3d6;
+  animation: pulseAmber 0.8s infinite alternate;
+}
+.btn.breaker[hidden] { display: none; }
+#actions.breaker #btnServe, #actions.breaker #btnReport { display: none; }
+
+#log {
+  flex: 1; min-height: 0; overflow: hidden;
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 7px 9px; border-radius: 10px;
+  border: 1px solid var(--line); background: rgba(6, 11, 18, 0.72);
+  font-size: 11.5px; line-height: 1.42;
+}
+#log::before {
+  content: 'REC · 근무 일지';
+  display: block; color: var(--dim); font: 700 9.5px/1.2 var(--mono);
+  letter-spacing: 0.08em; margin-bottom: 3px; flex: none;
+}
+.log-line { color: #93a9bf; flex: none; overflow-wrap: anywhere; word-break: keep-all; }
+.log-line b { color: #d6e6f5; font-weight: 700; }
+.log-line.good { color: #93f0d3; }
+.log-line.bad { color: #ff9ca6; }
+.log-line.warn { color: #ffd38a; }
+.log-line.info { color: #9fd4f2; }
+
+/* ============ 오버레이 ============ */
+.overlay {
+  position: absolute; inset: 0; z-index: 30;
+  display: flex; overflow-y: auto; padding: 16px;
+  background: radial-gradient(120% 90% at 50% 18%, rgba(8, 14, 22, 0.74), rgba(3, 5, 8, 0.95) 72%);
+  backdrop-filter: blur(3px); -webkit-backdrop-filter: blur(3px);
+}
+.overlay[hidden] { display: none; }
+#startScreen { align-items: center; justify-content: center; }
+.start-inner { width: 100%; max-width: 640px; text-align: center; margin: auto; padding: 4px 0; }
+.eyebrow { font: 800 11px/1.25 var(--mono); letter-spacing: 0.2em; color: var(--mint); opacity: 0.92; }
+.title { margin: 10px 0 6px; line-height: 0.96; letter-spacing: -0.04em; font-weight: 900; }
+.t-mid { display: block; font-size: clamp(24px, 4.6vw, 40px); color: #d4e9ff; letter-spacing: 0.06em; font-weight: 800; text-shadow: 0 0 24px rgba(94, 200, 255, 0.4); margin-bottom: 4px; }
+.t-main {
+  display: block; font-size: clamp(54px, 11vw, 104px);
+  background: linear-gradient(180deg, #ffffff 0%, #c9fff2 45%, #5ff2c8 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(0 0 26px rgba(95, 242, 200, 0.35));
+}
+.tagline { margin: 6px 0 10px; font-size: clamp(13.5px, 2.4vw, 17px); font-weight: 800; color: #ffe0a8; }
+.intro { margin: 0 auto 12px; max-width: 540px; font-size: clamp(12.5px, 2vw, 14.5px); line-height: 1.6; color: #b8c9da; word-break: keep-all; }
+.best-line {
+  display: inline-block; margin-bottom: 12px; padding: 5px 12px; border-radius: 99px;
+  background: rgba(10, 18, 28, 0.78); border: 1px solid var(--line);
+  font-size: 11.5px; color: #9fb6cf;
+}
+.start-btns { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.btn.start-btn {
+  min-width: min(320px, 88%); min-height: 54px; font-size: 18px; font-weight: 800;
+  border-radius: 14px; background: linear-gradient(180deg, #2a8f7b, #14584b);
+  border-color: rgba(95, 242, 200, 0.65); color: #f0fffb;
+  box-shadow: 0 8px 30px rgba(40, 160, 130, 0.3), 0 0 0 1px rgba(95, 242, 200, 0.25) inset;
+  padding: 10px 18px;
+}
+.start-sub-btns { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.btn.ghost { background: rgba(13, 22, 35, 0.82); border-color: var(--line2); color: #d5e4f2; font-size: 12.5px; padding: 8px 13px; font-weight: 700; }
+.btn.ghost b { color: var(--mint); font-family: var(--mono); margin-left: 3px; }
+.rules-box {
+  margin-top: 10px; text-align: left; padding: 10px 14px; border-radius: 12px;
+  border: 1px solid var(--line); background: rgba(8, 14, 23, 0.88);
+  font-size: 12px; line-height: 1.6; color: #b9cbdc;
+}
+.rules-box[hidden] { display: none; }
+.rules-box ul { margin: 0; padding-left: 16px; display: flex; flex-direction: column; gap: 4px; }
+.rules-box b { color: #e6f3ff; }
+.rules-box li { word-break: keep-all; }
+.start-foot { margin-top: 12px; font-size: 10.5px; color: var(--dim); letter-spacing: 0.02em; }
+
+/* 엔딩 화면 */
+#endScreen { align-items: flex-start; justify-content: center; z-index: 31; }
+#endScreen[data-ending="missing"] {
+  background: radial-gradient(120% 90% at 50% 20%, rgba(30, 6, 10, 0.84), rgba(3, 2, 4, 0.97) 72%);
+}
+.end-inner { width: 100%; max-width: 620px; margin: auto; text-align: center; padding: 4px 0; }
+#endTitle { margin: 8px 0 2px; font-size: clamp(36px, 7vw, 54px); font-weight: 900; letter-spacing: -0.03em; color: #effffb; text-shadow: 0 0 28px rgba(95, 242, 200, 0.35); }
+#endScreen[data-ending="manager"] #endTitle { color: #ffe6a6; text-shadow: 0 0 30px rgba(255, 190, 80, 0.45); }
+#endScreen[data-ending="manager"] .eyebrow { color: #ffd275; }
+#endScreen[data-ending="missing"] #endTitle { color: #ff9aa4; text-shadow: 0 0 30px rgba(255, 70, 90, 0.45); }
+#endScreen[data-ending="missing"] .eyebrow { color: #ff8d98; }
+.end-sub { font-size: 12px; color: #93a9bf; letter-spacing: 0.04em; margin-bottom: 10px; }
+.end-text {
+  margin: 0 0 10px; padding: 10px 14px; border-radius: 10px;
+  background: rgba(10, 18, 28, 0.6); border: 1px solid var(--line);
+  font-size: 13px; line-height: 1.65; color: #cbdae8; word-break: keep-all; text-align: left;
+}
+.stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 8px; }
+.stat { padding: 7px 5px; border-radius: 9px; background: rgba(10, 18, 28, 0.72); border: 1px solid var(--line); min-width: 0; }
+.stat span { display: block; font-size: 10px; color: var(--dim); margin-bottom: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat b { font: 800 14.5px/1.2 var(--mono); color: #eaf6ff; white-space: nowrap; }
+.stat.gold b { color: var(--mint); }
+.stat.bad b { color: #ff9ca6; }
+.manager-box {
+  margin-bottom: 8px; padding: 8px 11px; border-radius: 10px;
+  border: 1px solid var(--line); background: rgba(10, 18, 28, 0.62);
+  text-align: left; font-size: 11.5px;
+}
+.manager-box h5 { margin: 0 0 5px; font-size: 11.5px; color: #ffd58f; letter-spacing: 0.02em; }
+.mng-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 10px; }
+.mng-item { display: flex; justify-content: space-between; gap: 6px; padding: 2px 0; }
+.mng-item.ok { color: #9ff2d8; }
+.mng-item.no { color: #ffb0b8; }
+.mng-item b { font-family: var(--mono); font-weight: 700; }
+.end-codex { font-size: 11.5px; color: var(--muted); margin-bottom: 12px; line-height: 1.5; word-break: keep-all; }
+.end-codex b { color: var(--mint); }
+.end-btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; align-items: center; }
+.end-btns .btn.start-btn { min-height: 46px; font-size: 16px; min-width: min(240px, 80%); }
+
+/* 도감 화면 */
+#codexScreen {
+  z-index: 40; align-items: flex-start; justify-content: center;
+  background: rgba(3, 6, 10, 0.95);
+  backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+}
+.codex-inner { width: 100%; max-width: 760px; margin: 0 auto; padding: 4px 0 20px; }
+.codex-head {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  position: sticky; top: -16px; background: rgba(5, 9, 14, 0.97); padding: 12px 0 8px; z-index: 2;
+}
+.codex-head h2 { margin: 0; font-size: clamp(17px, 3vw, 22px); font-weight: 900; color: #eaf6ff; }
+.codex-head h2 span { font-family: var(--mono); font-size: 0.72em; color: var(--mint); margin-left: 4px; }
+.codex-hint { font-size: 11.5px; color: var(--dim); margin-bottom: 10px; line-height: 1.45; }
+#codexGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.codex-card { padding: 10px 12px; border-radius: 11px; border: 1px solid var(--line); background: #0c1522; min-width: 0; }
+.codex-card.locked { border-style: dashed; opacity: 0.72; background: rgba(10, 16, 24, 0.6); }
+.codex-card .cc-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 4px; }
+.badge { font-size: 9.5px; font-weight: 800; letter-spacing: 0.05em; padding: 2px 6px; border-radius: 99px; background: #1a2b40; color: #9ec7ea; white-space: nowrap; }
+.badge.cust { background: #2a1b3c; color: #cdb0ff; }
+.codex-card h4 { margin: 0 0 4px; font-size: 14px; color: #f0f8ff; font-weight: 800; word-break: keep-all; }
+.codex-card.locked h4 { color: #7b8fa3; }
+.codex-card p { margin: 0 0 4px; font-size: 11.5px; line-height: 1.5; color: #a9bccd; word-break: keep-all; }
+.codex-card .cc-tip { color: #7f93a8; font-size: 10.5px; margin: 0; }
+
+/* ============ SEO 섹션 ============ */
+#seo { max-width: 960px; margin: 0 auto; padding: 6px 14px 50px; color: #b9c9d9; }
+.seo-details { margin-bottom: 8px; border: 1px solid var(--line); border-radius: 12px; background: rgba(10, 17, 27, 0.75); overflow: hidden; }
+.seo-details summary {
+  cursor: pointer; list-style: none; padding: 12px 14px;
+  font-weight: 800; color: #e6f2ff; font-size: 14px;
+  display: flex; gap: 8px; align-items: center; user-select: none;
+}
+.seo-details summary::-webkit-details-marker { display: none; }
+.seo-details summary::after { content: '+'; margin-left: auto; color: var(--dim); font-size: 18px; font-weight: 600; flex: none; }
+.seo-details[open] summary::after { content: '−'; }
+.seo-body { padding: 0 14px 12px; font-size: 13px; line-height: 1.7; word-break: keep-all; }
+.seo-body p { margin: 0 0 8px; }
+.seo-body b { color: #eaf5ff; }
+.seo-body ol { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; }
+.seo-body li { margin-bottom: 2px; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+#seo table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+#seo th, #seo td { padding: 6px 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+#seo th { color: var(--mint); font-size: 11.5px; letter-spacing: 0.03em; white-space: nowrap; }
+#seo td b { color: #fff; background: #1b2c44; padding: 1px 6px; border-radius: 5px; font-family: var(--mono); font-size: 11.5px; white-space: nowrap; }
+#seo td:nth-child(2) { min-width: 140px; }
+.ad-slot { min-height: 0; margin: 14px auto; }
+.seo-foot {
+  display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: space-between;
+  font-size: 11px; color: var(--dim); padding: 14px 2px 0;
+  border-top: 1px solid var(--line); margin-top: 14px;
+}
+
+/* ============ 애니메이션 ============ */
+@keyframes blink { 0%, 60% { opacity: 1; } 61%, 100% { opacity: 0.25; } }
+@keyframes pulseRed { from { box-shadow: 0 0 0 rgba(255, 95, 110, 0); } to { box-shadow: 0 0 14px rgba(255, 95, 110, 0.55); } }
+@keyframes pulseAmber { from { box-shadow: 0 0 0 rgba(255, 189, 85, 0.1); } to { box-shadow: 0 0 22px rgba(255, 189, 85, 0.5); } }
+@keyframes tabAlert { from { box-shadow: 0 0 0 1px rgba(255, 189, 85, 0.45), 0 0 6px rgba(255, 189, 85, 0.2); } to { box-shadow: 0 0 0 1px rgba(255, 189, 85, 0.8), 0 0 20px rgba(255, 189, 85, 0.45); } }
+@keyframes shake {
+  0% { transform: translate(0, 0); } 15% { transform: translate(-5px, 2px); } 30% { transform: translate(4px, -3px); }
+  45% { transform: translate(-3px, -1px); } 60% { transform: translate(3px, 2px); } 80% { transform: translate(-2px, 1px); } 100% { transform: translate(0, 0); }
+}
+@keyframes barShake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@keyframes flashBad { 0% { opacity: 0; box-shadow: inset 0 0 0 0 rgba(255, 60, 80, 0); } 20% { opacity: 1; box-shadow: inset 0 0 90px 10px rgba(255, 60, 80, 0.55); } 100% { opacity: 0; box-shadow: inset 0 0 120px 20px rgba(255, 60, 80, 0); } }
+@keyframes flashGood { 0% { opacity: 0; box-shadow: inset 0 0 0 0 rgba(95, 242, 200, 0); } 20% { opacity: 1; box-shadow: inset 0 0 80px 8px rgba(95, 242, 200, 0.45); } 100% { opacity: 0; box-shadow: inset 0 0 100px 16px rgba(95, 242, 200, 0); } }
+@keyframes flashWhite { 0% { opacity: 0; background: #fff; } 25% { opacity: 0.25; background: #fff; } 100% { opacity: 0; background: #fff; } }
+@keyframes bannerIn { 0% { opacity: 0; transform: translate(-50%, -42%) scale(0.94); letter-spacing: 0.3em; } 18% { opacity: 1; transform: translate(-50%, -50%) scale(1); letter-spacing: 0.08em; } 80% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -56%) scale(1.03); } }
+.hour-banner {
+  position: absolute; top: 36%; left: 50%; transform: translate(-50%, -50%);
+  z-index: 6; pointer-events: none; text-align: center; width: 92%;
+  animation: bannerIn 2.6s ease-out forwards;
+}
+.hour-banner b { display: block; font: 900 clamp(34px, 7vw, 56px)/1 var(--mono); color: #eef8ff; text-shadow: 0 0 26px rgba(94, 200, 255, 0.5), 0 2px 12px rgba(0, 0, 0, 0.8); letter-spacing: 0.06em; }
+.hour-banner span { display: block; margin-top: 8px; font-size: 13px; font-weight: 700; color: #cfe4f5; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9); word-break: keep-all; }
+
+/* ============ 반응형 ============ */
+@media (max-width: 780px) {
+  .shell { padding: 8px 8px; gap: 6px; }
+  #hud {
+    display: grid; align-items: center; gap: 4px 8px; padding: 6px 9px; min-height: 0;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+    grid-template-areas:
+      "clock rev mute"
+      "sanity power rep";
+  }
+  .hud-clock { grid-area: clock; gap: 4px; }
+  .hud-clock b { font-size: 20px; min-width: 54px; }
+  .hsub { display: none; }
+  .hlbl { font-size: 10px; }
+  .hud-meter { min-width: 0; max-width: none; flex: none; gap: 4px; }
+  .hud-meter b { min-width: 26px; font-size: 11.5px; }
+  .sanity { grid-area: sanity; }
+  .power { grid-area: power; }
+  .hud-rev { grid-area: rev; justify-self: start; }
+  .hud-rep { grid-area: rep; justify-self: end; }
+  .hud-rev b, .hud-rep b { font-size: 13.5px; }
+  #btnMute { grid-area: mute; width: 30px; height: 30px; font-size: 14px; justify-self: end; }
+
+  #stage { display: flex; flex-direction: column; gap: 6px; min-height: 0; }
+  #viewWrap { flex: none; width: 100%; aspect-ratio: 4 / 3; }
+  #panel { flex: 1; min-height: 0; gap: 6px; }
+  #tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+  .tab { padding: 4px 3px; gap: 3px; border-radius: 9px; }
+  .tab.counter { grid-column: auto; height: auto; flex-direction: column; gap: 2px; padding: 5px 3px; justify-content: center; }
+  .tab.counter .tab-ic { font-size: 21px; }
+  .tab.counter .tab-tx { flex-direction: column; align-items: center; gap: 1px; }
+  .tab-tx b { font-size: 10.5px; }
+  .tab-tx i { font-size: 9px; }
+  .tab .thumb { border-radius: 5px; }
+  #toggles { gap: 4px; }
+  .toggle { padding: 7px 3px; font-size: 11px; gap: 3px; border-radius: 9px; }
+  .toggle i { font-size: 9px; padding: 1px 4px; }
+  #hintLine { font-size: 11.5px; min-height: 30px; padding: 5px 7px; border-radius: 7px; }
+  .btn.serve, .btn.report { min-height: 50px; font-size: 14px; }
+  #log { font-size: 11px; padding: 6px 8px; border-radius: 9px; }
+
+  .vtop { top: 6px; left: 6px; right: 6px; }
+  #camLabel, #recBadge { font-size: 10px; padding: 4px 6px; gap: 4px; }
+  #waitBox { top: 36px; right: 6px; font-size: 10px; padding: 4px 6px; }
+  .waitTrack { width: 48px; }
+  #toast { bottom: 8px; font-size: 11.5px; padding: 7px 11px; }
+  #scanPanel { left: 6px; right: 6px; bottom: 6px; padding: 7px 9px 6px; gap: 5px; }
+  .scan-head { font-size: 11px; }
+  .btn.scan-btn { padding: 7px 14px; min-height: 36px; font-size: 13px; }
+  #scanHint { font-size: 9.5px; }
+
+  .overlay { padding: 12px; }
+  .start-inner { padding-top: 2px; }
+  .intro { line-height: 1.55; margin-bottom: 10px; }
+  .best-line { margin-bottom: 10px; }
+  .start-foot { margin-top: 8px; }
+  .rules-box { font-size: 11.5px; padding: 9px 12px; }
+  .end-text { font-size: 12.5px; padding: 9px 11px; }
+  .stats-grid { gap: 4px; }
+  .stat b { font-size: 13px; }
+  .end-btns .btn.start-btn { min-height: 44px; font-size: 15px; }
+  #seo { padding: 4px 10px 40px; }
+  .seo-details summary { font-size: 13px; padding: 11px 12px; }
+  .seo-body { padding: 0 12px 10px; font-size: 12.5px; }
+  #seo th, #seo td { padding: 5px 6px; font-size: 12px; }
+}
+
+/* 가로로 눕힌 휴대폰 등 낮은 높이 */
+@media (max-height: 560px) and (min-width: 781px) {
+  .shell { padding: 6px 10px; gap: 5px; }
+  #hud { padding: 4px 10px; min-height: 0; gap: 10px; }
+  .hud-clock b { font-size: 18px; min-width: 52px; }
+  .hud-meter { min-width: 80px; }
+  #panel { gap: 5px; }
+  #tabs { gap: 4px; }
+  .tab { padding: 3px; gap: 2px; }
+  .tab.counter { height: 30px; }
+  .tab .thumb { aspect-ratio: 16 / 7; }
+  .tab-tx b { font-size: 10.5px; }
+  .tab-tx i { display: none; }
+  .toggle { padding: 5px 3px; font-size: 11px; }
+  #hintLine { min-height: 22px; padding: 4px 8px; font-size: 11px; }
+  .btn.serve, .btn.report, .btn.breaker { min-height: 38px; font-size: 12.5px; }
+  #log { display: none; }
+  .overlay { padding: 10px; }
+  .start-inner { padding: 0; }
+  .start-foot { margin-top: 6px; }
+  .intro { margin-bottom: 8px; }
+  .t-main { font-size: clamp(40px, 8vh, 60px); }
+  .t-mid { font-size: clamp(18px, 3.5vh, 26px); }
+  .title { margin: 4px 0 4px; }
+}
+
+</style>
+</head>
+<body>
+<div id="page">
+  <div id="gameShell" class="shell">
+    <header id="hud">
+      <div class="hud-clock"><span class="hlbl">시각</span><b id="clock">00:00</b><span class="hsub">~06:00</span></div>
+      <div class="hud-meter sanity" id="sanityMeter">
+        <span class="hlbl">정신력</span>
+        <div class="track"><i id="sanityFill"></i></div>
+        <b id="sanityVal">100</b>
+      </div>
+      <div class="hud-meter power" id="powerMeter">
+        <span class="hlbl">전력</span>
+        <div class="track"><i id="powerFill"></i></div>
+        <b id="powerVal">100%</b>
+      </div>
+      <div class="hud-rev"><span class="hlbl">매출</span><b id="revVal">₩0</b></div>
+      <div class="hud-rep"><span class="hlbl">신고</span><b id="reportVal">0</b></div>
+      <button id="btnMute" class="icon-btn" type="button" aria-label="소리 켜기/끄기" title="소리 (M)">🔊</button>
+    </header>
+
+    <main id="stage">
+      <section id="viewWrap" aria-label="매장·CCTV 화면">
+        <canvas id="view" aria-label="현재 시야 화면"></canvas>
+        <div class="vtop">
+          <div id="camLabel"><i id="camDot"></i><span id="camName">카운터 시야 · 매장 정면</span></div>
+          <div id="recBadge"><i id="recDot"></i>REC <span id="camTime">00:00:00</span></div>
+        </div>
+        <div id="waitBox" hidden>
+          <span id="waitWho">손님 대기</span>
+          <div class="waitTrack"><i id="waitFill"></i></div>
+          <b id="waitSec">16</b>
+        </div>
+        <div id="flashFx" aria-hidden="true"></div>
+        <div id="toast" role="status" aria-live="polite"></div>
+        <div id="scanPanel" hidden>
+          <div class="scan-head">
+            <span id="scanStep">상품 1 / 3</span>
+            <span class="scan-item"><span id="scanEmoji">🍙</span> <b id="scanName">삼각김밥</b> <em id="scanPrice">₩1,500</em></span>
+          </div>
+          <div class="scan-row">
+            <div class="scan-bar" id="scanBar" aria-hidden="true">
+              <div class="scan-zone" id="scanZone"></div>
+              <div class="scan-cursor" id="scanCursor"></div>
+            </div>
+            <button id="btnScan" class="btn scan-btn" type="button">스캔</button>
+          </div>
+          <div id="scanHint">초록 구간에 커서가 들어오면 [스캔] 또는 Space</div>
+        </div>
+      </section>
+
+      <aside id="panel">
+        <div id="tabs" role="tablist" aria-label="시야 전환">
+          <button class="tab counter active" type="button" data-view="counter" role="tab" aria-selected="true">
+            <span class="tab-ic">🖥</span>
+            <span class="tab-tx"><b>카운터</b><i>매장 정면</i></span>
+          </button>
+          <button class="tab cam" type="button" data-view="cam1" role="tab" aria-selected="false">
+            <canvas class="thumb" data-cam="cam1" aria-hidden="true"></canvas>
+            <span class="tab-tx"><b>CAM 1</b><i>매장 앞</i></span>
+          </button>
+          <button class="tab cam" type="button" data-view="cam2" role="tab" aria-selected="false">
+            <canvas class="thumb" data-cam="cam2" aria-hidden="true"></canvas>
+            <span class="tab-tx"><b>CAM 2</b><i>냉장고 코너</i></span>
+          </button>
+          <button class="tab cam" type="button" data-view="cam3" role="tab" aria-selected="false">
+            <canvas class="thumb" data-cam="cam3" aria-hidden="true"></canvas>
+            <span class="tab-tx"><b>CAM 3</b><i>창고 뒤</i></span>
+          </button>
+          <button class="tab cam" type="button" data-view="cam4" role="tab" aria-selected="false">
+            <canvas class="thumb" data-cam="cam4" aria-hidden="true"></canvas>
+            <span class="tab-tx"><b>CAM 4</b><i>골목길</i></span>
+          </button>
+        </div>
+
+        <div id="toggles">
+          <button id="btnNV" class="toggle" type="button"><span class="t-ic">🌙</span><span class="t-tx">야간투시</span><i>OFF</i></button>
+          <button id="btnFlash" class="toggle" type="button"><span class="t-ic">🔦</span><span class="t-tx">손전등</span><i>OFF</i></button>
+          <button id="btnShutter" class="toggle" type="button"><span class="t-ic">🚪</span><span class="t-tx">셔터</span><i>열림</i></button>
+        </div>
+
+        <div id="hintLine">손님이 오면 카운터에서 응대하고, CCTV를 돌며 이상 현상을 찾자.</div>
+
+        <div id="actions">
+          <button id="btnServe" class="btn serve" type="button"><span>🧾</span> 응대 · 계산</button>
+          <button id="btnReport" class="btn report" type="button"><span>📢</span> 이상 신고</button>
+          <button id="btnBreaker" class="btn breaker" type="button" hidden><span>⚡</span> 차단기 리셋</button>
+        </div>
+
+        <div id="log" aria-label="근무 일지"></div>
+      </aside>
+    </main>
+
+    <!-- 시작 화면 -->
+    <div id="startScreen" class="overlay">
+      <div class="start-inner">
+        <div class="eyebrow">MIDNIGHT CONVENIENCE · SURVIVAL HORROR</div>
+        <h1 class="title"><span class="t-mid">새벽 3시의</span><span class="t-main">편의점</span></h1>
+        <p class="tagline">자정부터 오전 6시까지 — 혼자서 버텨야 하는 여섯 시간.</p>
+        <p class="intro">CCTV 4채널을 돌보며 이상 현상을 찾아 신고하고, 문 앞의 손님을 응대하십시오. 전력과 정신력이 바닥나면… 당신은 이 편의점에서 사라집니다.</p>
+        <div class="best-line" id="bestLine">최고 기록을 불러오는 중…</div>
+        <div class="start-btns">
+          <button id="btnStart" class="btn start-btn" type="button">▶ 야간 근무 시작</button>
+          <div class="start-sub-btns">
+            <button id="btnOpenCodex" class="btn ghost" type="button">📖 이상 현상 도감 <b id="startCodexCount">0/14</b></button>
+            <button id="btnOpenRules" class="btn ghost" type="button" aria-expanded="false">📋 근무 수칙</button>
+          </div>
+        </div>
+        <div id="rulesBox" class="rules-box" hidden>
+          <ul>
+            <li><b>시야</b> — [카운터]는 손님 응대, [CAM 1~4]는 CCTV 감시. 1~5 키로 바로 전환.</li>
+            <li><b>손님</b> — 그림자·발·얼굴·말투를 보고, 필요하면 CAM 1과 대조. 평범하면 <b>응대·계산</b>(스캔 3개).</li>
+            <li><b>이상</b> — 이상 손님은 <b>셔터 잠금 → 이상 신고</b>. CCTV에 보이는 이상 현상은 그 채널에서 <b>이상 신고</b>.</li>
+            <li><b>자원</b> — 야간투시·손전등·셔터는 전력을 먹습니다. 장치를 모두 끄면 전력이 천천히 회복됩니다.</li>
+            <li><b>시간</b> — 이상 현상과 손님은 17초 안에 처리하지 않으면 정신력을 크게 잃습니다. 정신력 0 또는 오응대 3회 = 실종.</li>
+          </ul>
+        </div>
+        <div class="start-foot">무혈 · 과도한 공포 없음 · 이어폰 권장 · 설치 없이 브라우저에서 무료</div>
+      </div>
+    </div>
+
+    <!-- 엔딩 화면 -->
+    <div id="endScreen" class="overlay" hidden>
+      <div class="end-inner">
+        <div id="endTag" class="eyebrow">ENDING</div>
+        <h2 id="endTitle">무사 퇴근</h2>
+        <div id="endSub" class="end-sub"></div>
+        <p id="endText" class="end-text"></p>
+        <div id="endStats" class="stats-grid"></div>
+        <div id="endManager" class="manager-box"></div>
+        <div id="endCodex" class="end-codex"></div>
+        <div class="end-btns">
+          <button id="btnRetry" class="btn start-btn" type="button">↻ 다시 도전</button>
+          <button id="btnEndCodex" class="btn ghost" type="button">📖 도감 보기</button>
+          <button id="btnHome" class="btn ghost" type="button">🏠 처음으로</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 도감 화면 -->
+    <div id="codexScreen" class="overlay" hidden>
+      <div class="codex-inner">
+        <div class="codex-head">
+          <h2>📖 이상 현상 도감 <span id="codexCount">0/14</span></h2>
+          <button id="btnCloseCodex" class="btn ghost" type="button">닫기 ✕</button>
+        </div>
+        <div class="codex-hint">한 번이라도 제대로 신고한 이상 현상이 기록됩니다. (손님 6종 · CCTV 8종)</div>
+        <div id="codexGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="seo" aria-label="게임 소개와 공략">
+    <details class="seo-details" open>
+      <summary><span>🏪</span> 〈새벽 3시의 편의점〉은 어떤 게임인가요?</summary>
+      <div class="seo-body">
+        <p><b>〈새벽 3시의 편의점 (Midnight Convenience)〉</b>은 자정(00:00)부터 오전 6시(06:00)까지, 혼자 편의점 야간 아르바이트를 보는 <b>관찰·자원관리 공포 웹게임</b>입니다. 한 판은 약 4~5분이며 6개의 시간대(6스테이지)로 나뉩니다.</p>
+        <p>매장 앞 · 냉장고 코너 · 창고 뒤 · 골목길을 비추는 <b>CCTV 4채널</b>을 돌며 카트가 혼자 움직이거나, 열린 냉장고 문·젖은 발자국·담벼락의 손 그림자 같은 <b>이상 현상</b>을 발견하면 그 채널에서 &lsquo;이상 신고&rsquo;를 합니다. 벨이 울리면 <b>카운터 시야</b>로 돌아가 문 앞의 손님을 살펴야 합니다. 그림자가 없거나, 같은 말을 반복하거나, 발이 바닥에 닿지 않거나, 얼굴이 비어 있거나, 눈이 붉게 빛나거나, CAM 1에 찍힌 모습이 다른 손님은 <b>이상 손님</b>입니다. 평범한 손님은 계산(스캔 미니액션)으로 응대해 매출과 정신력을 얻고, 이상 손님은 <b>셔터를 잠그고 이상 신고</b>로 쫓아냅니다.</p>
+        <p><b>야간투시 · 손전등 · 셔터</b>는 모두 전력을 소모하고, 장치를 모두 끄면 전력이 천천히 회복됩니다. 이상 현상을 놓치거나 잘못 응대하면 <b>정신력</b>이 떨어지고, 정신력이 0이 되거나 이상 손님을 세 번 안으로 들이면 실종 엔딩을 맞습니다. 무사히 06:00을 넘기면 <b>무사 퇴근</b>, 높은 신고 정확도와 매출·정신력·무오응대를 지키면 <b>야간 점장 발탁</b> 엔딩이 열립니다.</p>
+        <p>모든 그래픽과 사운드는 코드로 그려 내며(Web Audio 절차적 효과음), 외부 라이브러리·이미지·음원 파일 없이 <b>단일 HTML 파일</b>로 동작합니다. 회원가입·설치가 필요 없고, 모바일과 PC 브라우저에서 무료로 즐길 수 있습니다.</p>
+      </div>
+    </details>
+
+    <details class="seo-details">
+      <summary><span>🎮</span> 조작법</summary>
+      <div class="seo-body">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>동작</th><th>모바일 (터치)</th><th>데스크톱 (키보드)</th></tr></thead>
+            <tbody>
+              <tr><td>카운터 시야로 전환</td><td>맨 위 <b>카운터</b> 탭</td><td><b>1</b></td></tr>
+              <tr><td>CCTV 채널 1~4</td><td>CAM 1~4 썸네일 탭</td><td><b>2 · 3 · 4 · 5</b></td></tr>
+              <tr><td>야간투시 (CCTV)</td><td>🌙 <b>야간투시</b></td><td><b>N</b></td></tr>
+              <tr><td>손전등 (카운터)</td><td>🔦 <b>손전등</b></td><td><b>F</b></td></tr>
+              <tr><td>셔터 잠금 / 해제</td><td>🚪 <b>셔터</b></td><td><b>L</b></td></tr>
+              <tr><td>손님 응대 · 계산</td><td>🧾 <b>응대 · 계산</b></td><td><b>Space</b></td></tr>
+              <tr><td>스캔 미니액션</td><td><b>스캔</b> 버튼</td><td><b>Space</b></td></tr>
+              <tr><td>이상 신고</td><td>📢 <b>이상 신고</b></td><td><b>E</b></td></tr>
+              <tr><td>전력 차단기 리셋</td><td>⚡ <b>차단기 리셋</b></td><td><b>B</b></td></tr>
+              <tr><td>소리 켜기 / 끄기</td><td>오른쪽 위 🔊</td><td><b>M</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </details>
+
+    <details class="seo-details">
+      <summary><span>🧠</span> 생존 공략 7가지</summary>
+      <div class="seo-body">
+        <ol>
+          <li><b>CCTV부터 한 바퀴.</b> 손님이 없을 때는 카운터 → CAM 1 → 2 → 3 → 4 를 순서대로 빠르게 훑으세요. 각 채널의 &lsquo;평소 모습&rsquo;을 눈에 익히면 이상이 단번에 튀어 보입니다.</li>
+          <li><b>야간투시는 필요할 때만.</b> 야간투시는 전력을 빠르게 먹습니다. 채널을 볼 때만 켜고, 평소에는 꺼 두어야 전력이 회복됩니다.</li>
+          <li><b>손님은 손전등을 켜고 관찰.</b> 그림자 없음·뜬 발·붉은 눈처럼 어두운 카운터 시야에서는 놓치기 쉬운 단서가 있습니다. 손님을 조사할 때만 손전등을 켜세요.</li>
+          <li><b>의심되면 CAM 1과 대조.</b> 카운터 앞에서는 평범해 보이는 손님도 CAM 1에서는 키가 훨씬 큰 그림자로 찍힐 수 있습니다. 카운터의 그림자가 길게 늘어져 있다면 CAM 1을 확인하세요.</li>
+          <li><b>이상 손님은 셔터 → 신고 순서.</b> 셔터를 잠그지 않고 신고하면 쫓아낼 수 없습니다. 셔터는 전력을 먹으니 처리한 직후에는 해제됩니다(자동 열림).</li>
+          <li><b>헛신고는 독.</b> 이상이 없는 채널이나 평범한 손님에게 신고하면 정신력이 깎입니다. 확신 없이 누르지 말고, 놓치기 직전(남은 시간 3초 이하)에 다시 한 번 판단하세요.</li>
+          <li><b>정전 대비.</b> 전력이 0이 되면 암전되어 정신력이 빠르게 녹습니다. ⚡ 차단기 리셋으로 35%를 되살리고, 그사이 동작이 멈춘 계획을 확인하세요.</li>
+        </ol>
+      </div>
+    </details>
+
+    <details class="seo-details">
+      <summary><span>👁</span> 이상 현상 한눈에 보기 (14종)</summary>
+      <div class="seo-body">
+        <p><b>손님 이상 (6종)</b> — 그림자 없는 손님 · 같은 말을 반복하는 손님 · CCTV와 다른 모습 · 붉은 눈 · 바닥에 닿지 않는 발 · 얼굴 없는 손님. 카운터 시야와 CAM 1의 모습이 어긋난다면 십중팔구 이상 손님입니다.</p>
+        <p><b>CCTV 이상 (8종)</b> — <b>CAM 1 매장 앞</b>: 스스로 움직이는 카트, 유리창의 손자국 · <b>CAM 2 냉장고 코너</b>: 열린 냉장고 문, 젖은 발자국 · <b>CAM 3 창고 뒤</b>: 반쯤 열린 창고 문, 박스 사이의 그림자 · <b>CAM 4 골목길</b>: 쓰레기통 뒤의 인영, 담벼락의 손 그림자.</p>
+        <p>정확히 신고한 이상 현상은 <b>이상 현상 도감</b>에 자동으로 기록되며, 브라우저에 저장되어 다음 접속에도 남습니다.</p>
+      </div>
+    </details>
+
+    <details class="seo-details">
+      <summary><span>❓</span> 자주 묻는 질문</summary>
+      <div class="seo-body">
+        <p><b>Q. 무료인가요?</b> 네. 설치·회원가입·결제 없이 브라우저에서 무료로 플레이합니다.</p>
+        <p><b>Q. 모바일에서도 되나요?</b> 네. 세로 화면(390×844 기준)과 데스크톱(1280×800 기준) 모두 한 화면에 주요 HUD와 조작 버튼이 들어오도록 만들었습니다. 소리는 이어폰으로 들으면 더 좋습니다.</p>
+        <p><b>Q. 한 판에 얼마나 걸리나요?</b> 자정부터 06:00까지 약 4분 30초(6스테이지)입니다.</p>
+        <p><b>Q. 엔딩은 몇 개인가요?</b> 무사 퇴근 · 야간 점장 발탁 · 실종, 총 3종입니다. 야간 점장 발탁은 이상 신고 5회 이상, 매출 20,000원 이상, 정신력 35 이상, 오응대 0회를 모두 지켜야 합니다.</p>
+        <p><b>Q. 기록이 저장되나요?</b> 도감·최고 기록·음소거 설정은 이용 중인 브라우저(localStorage)에만 저장되며 어디로도 전송되지 않습니다.</p>
+      </div>
+    </details>
+
+    <!-- 애드센스 슬롯 자리 (플레이 화면 밖, 스크롤 아래). 플레이 중 전면광고 없음.
+         승인 후 아래 주석을 풀고 data-ad-slot 값만 교체하세요.
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9862498556434831" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    -->
+    <div id="adBelow" class="ad-slot" aria-label="광고 자리"></div>
+
+    <footer class="seo-foot">
+      <span>© 2026 새벽 3시의 편의점 · Midnight Convenience</span>
+      <span>아무 일도 없었다는 듯, 06:00에 퇴근하세요.</span>
+    </footer>
+  </section>
+</div>
+
+<script id="mc-engine">/* 새벽 3시의 편의점 (Midnight Convenience) — 코어 게임 로직
+ * DOM·브라우저 API에 의존하지 않는 순수 상태 기계.
+ * 브라우저에서는 globalThis.MCEngine, Node에서는 module.exports 로 쓴다.
+ */
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.MCEngine = factory();
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  const VERSION = '1.0.0';
+  const HOURS = 6;
+  const CAMS = ['cam1', 'cam2', 'cam3', 'cam4'];
+  const VIEWS = ['counter'].concat(CAMS);
+
+  const CAM_INFO = {
+    cam1: { id: 'cam1', short: 'CAM 1', name: '매장 앞', envTypes: ['cart', 'handprints'] },
+    cam2: { id: 'cam2', short: 'CAM 2', name: '냉장고 코너', envTypes: ['fridge_open', 'footprints'] },
+    cam3: { id: 'cam3', short: 'CAM 3', name: '창고 뒤', envTypes: ['backdoor', 'boxes'] },
+    cam4: { id: 'cam4', short: 'CAM 4', name: '골목길', envTypes: ['figure', 'wallshade'] },
+  };
+
+  const CUSTOMER_TYPES = ['shadowless', 'repeat', 'mismatch', 'red_eyes', 'floating', 'faceless'];
+
+  /* 이상 현상 도감 (손님 6종 + CCTV 8종 = 14종) */
+  const ANOMALIES = {
+    shadowless: {
+      id: 'shadowless', kind: 'customer', name: '그림자 없는 손님',
+      desc: '불빛 바로 아래 서 있는데도 바닥에 그림자가 생기지 않는다. 발밑만 유독 밝다.',
+      tip: '손전등을 켜고 손님의 발밑을 확인.',
+    },
+    repeat: {
+      id: 'repeat', kind: 'customer', name: '같은 말을 반복하는 손님',
+      desc: '“어서 오세요”를 앵무새처럼 끝없이 되풀이한다. 말이 끝날 때마다 점이 하나씩 붙는다.',
+      tip: '말풍선이 반복되는지 보라.',
+    },
+    mismatch: {
+      id: 'mismatch', kind: 'customer', name: 'CCTV와 다른 모습',
+      desc: '카운터 앞에서는 평범해 보이지만, CAM 1에 찍힌 모습은 키가 훌쩍 큰 검은 그림자다. 바닥의 그림자도 길게 늘어난다.',
+      tip: '손님의 그림자가 평소보다 길거나 기묘하면 CAM 1을 확인.',
+    },
+    red_eyes: {
+      id: 'red_eyes', kind: 'customer', name: '붉은 눈',
+      desc: '어둠 속에서 두 눈만 붉게 빛난다. 손전등을 비추면 더 선명해진다.',
+      tip: '어두운 카운터 시야에서 손님의 얼굴을 살펴보라.',
+    },
+    floating: {
+      id: 'floating', kind: 'customer', name: '바닥에 닿지 않는 발',
+      desc: '구두끝과 바닥 사이에 손가락 두 마디만큼 틈이 뜬 채 둥실거린다. 그림자와 발이 떨어져 있다.',
+      tip: '발과 바닥 사이의 틈을 확인.',
+    },
+    faceless: {
+      id: 'faceless', kind: 'customer', name: '얼굴 없는 손님',
+      desc: '모자 그늘이 아니라, 얼굴 전체가 하얗게 비어 있다. 눈도 입도 없다.',
+      tip: '손님의 얼굴에 아무것도 없는지 보라.',
+    },
+
+    cart: {
+      id: 'cart', kind: 'env', cam: 'cam1', name: '스스로 움직이는 카트',
+      desc: '매장 앞에 세워 둔 카트가 아무도 없는데 제자리에서 흔들리며 조금씩 굴러간다.',
+      tip: 'CAM 1 매장 앞 — 카트의 위치와 움직임.',
+    },
+    handprints: {
+      id: 'handprints', kind: 'env', cam: 'cam1', name: '유리창의 손자국',
+      desc: '매장 유리창에 사람 손자국이 겹겹이 번져 있다. 안쪽에서 바깥으로 밀어낸 모양이다.',
+      tip: 'CAM 1 매장 앞 — 밝은 유리창에 찍힌 자국.',
+    },
+    fridge_open: {
+      id: 'fridge_open', kind: 'env', cam: 'cam2', name: '열린 냉장고 문',
+      desc: '냉장고 문 하나가 활짝 열려 냉기가 새어 나오고, 어둠 속에 누군가 서 있다.',
+      tip: 'CAM 2 냉장고 코너 — 유리문이 닫혀 있는지.',
+    },
+    footprints: {
+      id: 'footprints', kind: 'env', cam: 'cam2', name: '젖은 발자국',
+      desc: '냉장고 앞 바닥에 물에 젖은 발자국이 카메라 쪽으로 한 걸음씩 이어져 있다.',
+      tip: 'CAM 2 냉장고 코너 — 바닥의 발자국.',
+    },
+    backdoor: {
+      id: 'backdoor', kind: 'env', cam: 'cam3', name: '반쯤 열린 창고 문',
+      desc: '잠겨 있어야 할 창고 문이 열려 있고, 문틈으로 창백한 손가락이 걸려 있다.',
+      tip: 'CAM 3 창고 뒤 — 안쪽 철문이 닫혀 있는지.',
+    },
+    boxes: {
+      id: 'boxes', kind: 'env', cam: 'cam3', name: '박스 사이의 그림자',
+      desc: '쌓아 둔 박스 사이에 누군가 웅크리고 있다. 무너진 박스 하나가 바닥에 굴러다닌다.',
+      tip: 'CAM 3 창고 뒤 — 박스 더미 사이.',
+    },
+    figure: {
+      id: 'figure', kind: 'env', cam: 'cam4', name: '쓰레기통 뒤의 인영',
+      desc: '골목 쓰레기통 뒤로 키 큰 인영이 서 있다. 천천히, 아주 천천히 고개를 기울인다.',
+      tip: 'CAM 4 골목길 — 쓰레기통 뒤편.',
+    },
+    wallshade: {
+      id: 'wallshade', kind: 'env', cam: 'cam4', name: '담벼락의 손 그림자',
+      desc: '아무도 없는 골목 담벼락에 손가락이 다섯 개인 거대한 손 그림자가 드리워져 있다. 손끝이 꿈틀거린다.',
+      tip: 'CAM 4 골목길 — 왼쪽 담벼락.',
+    },
+  };
+
+  const CODEX_ORDER = CUSTOMER_TYPES.concat(
+    CAM_INFO.cam1.envTypes, CAM_INFO.cam2.envTypes, CAM_INFO.cam3.envTypes, CAM_INFO.cam4.envTypes
+  );
+
+  const COATS = [
+    { name: '남색 야상', color: '#3f6ea8' },
+    { name: '빨간 패딩', color: '#b24a4a' },
+    { name: '초록 점퍼', color: '#4f8a64' },
+    { name: '보라 후드', color: '#7a5aa8' },
+    { name: '회색 코트', color: '#8a8f99' },
+    { name: '노란 우비', color: '#c9b24a' },
+    { name: '하늘색 셔츠', color: '#6fa7c4' },
+    { name: '검정 패딩', color: '#3a3f4a' },
+  ];
+
+  const CUSTOMER_LINES = ['안녕하세요', '이거 계산해 주세요', '봉투 하나 주세요', '카드 될까요?', '…여기요'];
+  const REPEAT_LINES = ['어서 오세요', '어서 오세요.', '어서 오세요..', '어서 오세요...'];
+
+  const ITEMS = [
+    { name: '삼각김밥', price: 1500, emoji: '🍙' },
+    { name: '컵라면', price: 1700, emoji: '🍜' },
+    { name: '아이스커피', price: 2100, emoji: '🧊' },
+    { name: '초코우유', price: 1600, emoji: '🥛' },
+    { name: '건전지 AA', price: 2900, emoji: '🔋' },
+    { name: '생수 2L', price: 1100, emoji: '💧' },
+    { name: '핫바', price: 2300, emoji: '🌭' },
+    { name: '감자칩', price: 1900, emoji: '🥔' },
+    { name: '초코바', price: 1200, emoji: '🍫' },
+    { name: '꼬치어묵', price: 2000, emoji: '🍢' },
+    { name: '진통제', price: 2800, emoji: '💊' },
+    { name: '바나나우유', price: 1800, emoji: '🍌' },
+  ];
+
+  const ENDINGS = {
+    clean: {
+      id: 'clean', no: 1, tag: 'ENDING 1 / 3', name: '무사 퇴근', sub: '06:00 · 해가 뜬다', tone: 'good',
+      text: '06시 정각. 유리문 너머로 아침이 번진다. 교대 직원이 문을 열고, 당신은 아무 일도 없었다는 듯 유니폼을 벗고 밖으로 나선다. 다만 오늘 밤 본 것은 누구에게도 말하지 않을 것이다.',
+    },
+    manager: {
+      id: 'manager', no: 2, tag: 'ENDING 2 / 3', name: '야간 점장 발탁', sub: '06:00 · 본사에서 온 문자', tone: 'gold',
+      text: '교대 직원이 문을 열자마자 휴대폰이 울렸다. 본사 인사팀에서 온 문자다. “어젯밤 이상 신고 기록과 매출, 모두 확인했습니다. 오늘부터 야간 점장으로 근무해 주세요.” 시급은 올랐다. 그런데… 야간 점장에게는 퇴근이라는 게 없다.',
+    },
+    missing: {
+      id: 'missing', no: 3, tag: 'ENDING 3 / 3', name: '실종', sub: '… · 교대 직원이 발견되지 않았다', tone: 'bad',
+      text: '아침 6시, 교대 직원이 문을 열었을 때 매장 안에는 아무도 없었다. 계산대 위에는 주인 없는 유니폼과, 아직 꺼지지 않은 CCTV 모니터만 남아 있었다. 마지막 영상에는 새벽 3시, 혼자 서 있는 당신의 뒷모습이 찍혀 있다.',
+    },
+  };
+
+  const HOUR_LINES = [
+    null,
+    '새벽 1시. 가로등이 한 번 깜빡인다.',
+    '새벽 2시. 냉장고 모터 소리만 들린다.',
+    '새벽 3시. 가장 어두운 시간.',
+    '새벽 4시. 골목에서 발소리가 들린다.',
+    '새벽 5시. 곧 아침이다. 버텨라.',
+  ];
+
+  const ANOMALY_CHANCE_BY_HOUR = [0.22, 0.36, 0.46, 0.54, 0.6, 0.68];
+
+  const DEFAULT_CFG = {
+    hourSec: 45,
+    hours: HOURS,
+    sanity: 100,
+    power: 100,
+    customerWait: 17,
+    firstCustomerAt: 5.5,
+    customerGapMin: 17,
+    customerGapMax: 23,
+    envTimeout: 17,
+    firstEnvAt: 12,
+    envGapMin: 16,
+    envGapMax: 22,
+    maxActiveEnv: 2,
+    spawnStopBeforeEnd: 12,
+    basePowerDrain: 0.3,
+    idlePowerRegen: 1.2,
+    nvDrain: 1.4,
+    flashDrain: 1.0,
+    shutterDrain: 1.4,
+    hourPowerBonus: 8,
+    blackoutSanityDrain: 3.5,
+    breakerPower: 35,
+    scanSpeedBase: 0.62,
+    scanSpeedPerHour: 0.045,
+    scanZoneW: 0.22,
+    scanItems: 3,
+    wrongServeSanity: 25,
+    wrongServeLimit: 3,
+    missedEnvSanity: 15,
+    missedCustSanity: 15,
+    falseReportSanity: 8,
+    falseAccuseSanity: 12,
+    reportEnvSanity: 9,
+    reportCustSanity: 7,
+    serveSanity: 4,
+    manager: { reports: 5, revenue: 20000, sanity: 35, wrongServe: 0 },
+  };
+
+  /* ---------- 작은 유틸 ---------- */
+
+  function clamp(v, lo, hi) { return v < lo ? lo : v > hi ? hi : v; }
+
+  /* mulberry32 — 시드 고정 가능한 결정론적 난수 */
+  function rand(st) {
+    let t = (st.rng = (st.rng + 0x6d2b79f5) >>> 0);
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  }
+  function pick(st, arr) { return arr[Math.floor(rand(st) * arr.length) % arr.length]; }
+
+  function emit(st, ev) { st.events.push(ev); }
+  function drainEvents(st) { const e = st.events; st.events = []; return e; }
+
+  function totalSeconds(st) { return st.cfg.hourSec * st.cfg.hours; }
+
+  /* 자정(00:00) → 오전 6시(06:00)까지를 360분으로 펼친 시계 */
+  function clockMinutes(st) {
+    const total = totalSeconds(st);
+    return Math.floor(clamp(st.t / total, 0, 1) * 360);
+  }
+  function formatMinutes(min) {
+    const m = clamp(Math.round(min), 0, 360);
+    const hh = Math.floor(m / 60), mm = m % 60;
+    return (hh < 10 ? '0' : '') + hh + ':' + (mm < 10 ? '0' : '') + mm;
+  }
+  function clockString(st) { return formatMinutes(clockMinutes(st)); }
+
+  function anomalyName(id) { return (ANOMALIES[id] && ANOMALIES[id].name) || id; }
+  function viewLabel(view) {
+    if (view === 'counter') return '카운터 시야';
+    const c = CAM_INFO[view];
+    return c ? c.short + ' ' + c.name : view;
+  }
+
+  /* ---------- 게임 생성 ---------- */
+
+  function createGame(seed, cfgOverride) {
+    const cfg = Object.assign({}, DEFAULT_CFG, cfgOverride || {});
+    cfg.manager = Object.assign({}, DEFAULT_CFG.manager, (cfgOverride && cfgOverride.manager) || {});
+    const s = (seed == null ? Math.floor(Math.random() * 0xffffffff) : seed) >>> 0;
+    const st = {
+      version: VERSION,
+      cfg: cfg,
+      seed: s,
+      rng: s,
+      t: 0,
+      hour: 0,
+      started: true,
+      over: false,
+      ending: null,
+      endReason: null,
+      sanity: cfg.sanity,
+      power: cfg.power,
+      revenue: 0,
+      view: 'counter',
+      nightVision: false,
+      flashlight: false,
+      shutter: false,
+      blackout: false,
+      customer: null,
+      cams: { cam1: { anomaly: null }, cam2: { anomaly: null }, cam3: { anomaly: null }, cam4: { anomaly: null } },
+      scan: null,
+      nextCustomerAt: cfg.firstCustomerAt,
+      nextEnvAt: cfg.firstEnvAt,
+      custCount: 0,
+      envCount: 0,
+      anomalyStreak: 0,
+      lastCustType: null,
+      events: [],
+      stats: {
+        customers: 0,
+        anomaliesSeen: 0,
+        served: 0,
+        wrongServe: 0,
+        reportsCorrect: 0,
+        reportsWrong: 0,
+        missedEnv: 0,
+        missedCustAnom: 0,
+        missedNormal: 0,
+        custRepelled: 0,
+        envReported: 0,
+        falseAccuse: 0,
+      },
+      codexRun: {},
+    };
+    return st;
+  }
+
+  function startGame(st) {
+    if (st.started) return st;
+    st.started = true;
+    emit(st, { type: 'start' });
+    return st;
+  }
+
+  /* ---------- 스폰 ---------- */
+
+  function spawnCustomer(st) {
+    const cfg = st.cfg;
+    st.custCount++;
+    const hour = clamp(st.hour, 0, ANOMALY_CHANCE_BY_HOUR.length - 1);
+    let chance = ANOMALY_CHANCE_BY_HOUR[hour];
+    let isAnomaly = rand(st) < chance;
+    if (st.custCount === 1) isAnomaly = false;          // 첫 손님은 항상 평범 (튜토리얼)
+    if (st.anomalyStreak >= 2) isAnomaly = false;        // 이상 손님 3연속 방지
+    let typeId = null;
+    if (isAnomaly) {
+      const pool = CUSTOMER_TYPES.filter(function (t) { return t !== st.lastCustType; });
+      typeId = pick(st, pool);
+      st.anomalyStreak++;
+      st.lastCustType = typeId;
+      st.stats.anomaliesSeen++;
+    } else {
+      st.anomalyStreak = 0;
+    }
+    const look = {
+      coat: Math.floor(rand(st) * COATS.length) % COATS.length,
+      hair: Math.floor(rand(st) * 3) % 3,
+      hat: rand(st) < 0.35,
+      bag: rand(st) < 0.5,
+      height: 0.93 + rand(st) * 0.14,
+      line: CUSTOMER_LINES[Math.floor(rand(st) * CUSTOMER_LINES.length) % CUSTOMER_LINES.length],
+    };
+    st.customer = {
+      id: st.custCount,
+      anomalyType: typeId,
+      look: look,
+      waitLeft: cfg.customerWait,
+      maxWait: cfg.customerWait,
+      arrivedAt: st.t,
+    };
+    st.stats.customers++;
+    emit(st, { type: 'customerArrive', anomaly: !!typeId, look: look, id: st.custCount });
+  }
+
+  function spawnEnv(st) {
+    const free = CAMS.filter(function (c) { return !st.cams[c].anomaly; });
+    if (!free.length) return false;
+    const cam = pick(st, free);
+    const typeId = pick(st, CAM_INFO[cam].envTypes);
+    st.cams[cam].anomaly = {
+      typeId: typeId,
+      cam: cam,
+      timeLeft: st.cfg.envTimeout,
+      maxTime: st.cfg.envTimeout,
+      born: st.t,
+    };
+    st.envCount++;
+    st.stats.anomaliesSeen++;
+    emit(st, { type: 'envAppear', cam: cam, typeId: typeId });
+    return true;
+  }
+
+  /* ---------- 전력·정전 ---------- */
+
+  function enterBlackout(st) {
+    if (st.blackout) return;
+    st.blackout = true;
+    st.power = 0;
+    st.nightVision = false;
+    st.flashlight = false;
+    st.shutter = false;
+    if (st.scan) {
+      st.scan = null;
+      emit(st, { type: 'scanAbort' });
+    }
+    emit(st, { type: 'blackout' });
+    emit(st, { type: 'toast', tone: 'bad', text: '정전! 매장이 암전됐다. ⚡ 차단기를 올려야 한다.' });
+  }
+
+  function resetBreaker(st) {
+    if (st.over) return { ok: false, msg: '이미 근무가 끝났다.' };
+    if (!st.blackout) return { ok: false, msg: '지금은 전력이 정상이다.' };
+    st.blackout = false;
+    st.power = st.cfg.breakerPower;
+    emit(st, { type: 'breaker' });
+    emit(st, { type: 'toast', tone: 'info', text: '누전차단기를 올렸다. 전력이 돌아온다.' });
+    return { ok: true };
+  }
+
+  /* ---------- 시야·장치 ---------- */
+
+  function isValidView(view) { return VIEWS.indexOf(view) !== -1; }
+
+  function setView(st, view) {
+    if (st.over) return { ok: false };
+    if (!isValidView(view)) return { ok: false, msg: '없는 채널이다.' };
+    if (st.scan && view !== 'counter') return { ok: false, msg: '계산 중에는 자리를 비울 수 없다.', silent: true };
+    if (st.view === view) return { ok: true, same: true };
+    st.view = view;
+    if (view === 'counter' && st.nightVision) {
+      st.nightVision = false;
+      emit(st, { type: 'nv', on: false });
+    }
+    if (view !== 'counter' && st.flashlight) {
+      st.flashlight = false;
+      emit(st, { type: 'flash', on: false });
+    }
+    emit(st, { type: 'view', view: view });
+    return { ok: true };
+  }
+
+  function toggleNightVision(st) {
+    if (st.over) return { ok: false };
+    if (st.view === 'counter') return { ok: false, msg: '야간투시는 CCTV 채널에서만 켤 수 있다.' };
+    if (st.blackout) return { ok: false, msg: '정전 중에는 모니터가 꺼져 있다.' };
+    st.nightVision = !st.nightVision;
+    emit(st, { type: 'nv', on: st.nightVision });
+    return { ok: true, on: st.nightVision };
+  }
+
+  function toggleFlashlight(st) {
+    if (st.over) return { ok: false };
+    if (st.view !== 'counter') return { ok: false, msg: '손전등은 카운터 시야에서만 쓴다.' };
+    if (st.blackout) return { ok: false, msg: '정전이다. 차단기를 먼저 올려라.' };
+    st.flashlight = !st.flashlight;
+    emit(st, { type: 'flash', on: st.flashlight });
+    return { ok: true, on: st.flashlight };
+  }
+
+  function toggleShutter(st) {
+    if (st.over) return { ok: false };
+    if (st.blackout) return { ok: false, msg: '정전 중에는 셔터가 움직이지 않는다.' };
+    st.shutter = !st.shutter;
+    emit(st, { type: 'shutter', locked: st.shutter });
+    return { ok: true, locked: st.shutter };
+  }
+
+  /* ---------- 손님 응대 · 스캔 ---------- */
+
+  function makeScan(st) {
+    const cfg = st.cfg;
+    const n = cfg.scanItems;
+    const items = [];
+    const used = {};
+    for (let i = 0; i < n; i++) {
+      let it = pick(st, ITEMS);
+      let guard = 0;
+      while (used[it.name] && guard++ < 20) it = pick(st, ITEMS);
+      used[it.name] = true;
+      items.push({ name: it.name, price: it.price, emoji: it.emoji });
+    }
+    const zones = items.map(function () {
+      return 0.15 + rand(st) * (0.85 - cfg.scanZoneW - 0.15);
+    });
+    return {
+      items: items,
+      idx: 0,
+      cursor: 0,
+      dir: 1,
+      speed: cfg.scanSpeedBase + st.hour * cfg.scanSpeedPerHour,
+      zoneW: cfg.scanZoneW,
+      zones: zones,
+      hits: items.map(function () { return null; }),
+    };
+  }
+
+  function startServe(st) {
+    if (st.over) return { ok: false };
+    if (st.scan) return { ok: false, msg: '이미 계산 중이다.' };
+    if (st.blackout) return { ok: false, msg: '정전이다. 계산기가 켜지지 않는다. ⚡ 차단기를 먼저 올려라.' };
+    if (!st.customer) return { ok: false, msg: '지금은 손님이 없다.' };
+    if (st.shutter) return { ok: false, msg: '셔터가 잠겨 있어 손님이 들어오지 못한다.' };
+    const c = st.customer;
+    if (c.anomalyType) {
+      const typeId = c.anomalyType;
+      st.stats.wrongServe++;
+      st.sanity = clamp(st.sanity - st.cfg.wrongServeSanity, 0, 100);
+      st.customer = null;
+      emit(st, { type: 'wrongServe', typeId: typeId });
+      emit(st, {
+        type: 'toast', tone: 'bad',
+        text: '손님을 안으로 들였다… 그 순간 계산대 불빛이 꺼졌다. 「' + anomalyName(typeId) + '」였다.',
+      });
+      if (st.sanity <= 0) {
+        st.sanity = 0;
+        endGame(st, 'missing', 'sanity');
+      } else if (st.stats.wrongServe >= st.cfg.wrongServeLimit) {
+        endGame(st, 'missing', 'served');
+      }
+      return { ok: true, wrong: true };
+    }
+    st.scan = makeScan(st);
+    emit(st, { type: 'scanStart' });
+    return { ok: true, scan: true };
+  }
+
+  function scanPress(st) {
+    if (st.over || !st.scan) return { ok: false };
+    const s = st.scan;
+    const idx = s.idx;
+    const zoneStart = s.zones[idx];
+    const hit = s.cursor >= zoneStart && s.cursor <= zoneStart + s.zoneW;
+    const item = s.items[idx];
+    s.hits[idx] = hit;
+    if (hit) {
+      st.revenue += item.price;
+      emit(st, { type: 'scanHit', idx: idx, name: item.name, price: item.price });
+    } else {
+      emit(st, { type: 'scanMiss', idx: idx, name: item.name });
+    }
+    s.idx++;
+    if (s.idx >= s.items.length) {
+      let earned = 0;
+      for (let i = 0; i < s.items.length; i++) if (s.hits[i]) earned += s.items[i].price;
+      const hits = s.hits.map(Boolean);
+      st.scan = null;
+      st.customer = null;
+      st.stats.served++;
+      st.sanity = clamp(st.sanity + st.cfg.serveSanity, 0, 100);
+      emit(st, { type: 'scanEnd', hits: hits, earned: earned });
+    } else {
+      s.cursor = 0;
+      s.dir = 1;
+    }
+    return { ok: true, hit: hit, idx: idx };
+  }
+
+  /* ---------- 이상 신고 ---------- */
+
+  function unlockCodex(st, id) {
+    if (!ANOMALIES[id]) return;
+    if (!st.codexRun[id]) {
+      st.codexRun[id] = true;
+      emit(st, { type: 'codex', id: id });
+    }
+  }
+
+  function applySanityLoss(st, amount) {
+    st.sanity = clamp(st.sanity - amount, 0, 100);
+    if (st.sanity <= 0 && !st.over) {
+      st.sanity = 0;
+      endGame(st, 'missing', 'sanity');
+      return true;
+    }
+    return false;
+  }
+
+  function reportAnomaly(st) {
+    if (st.over) return { ok: false };
+    if (st.scan) return { ok: false, msg: '계산 중에는 신고할 수 없다.' };
+    const cfg = st.cfg;
+
+    if (st.view === 'counter') {
+      const c = st.customer;
+      if (!c) return { ok: false, msg: '카운터 시야에는 신고할 대상이 없다.' };
+      if (!c.anomalyType) {
+        /* 평범한 손님을 이상하다고 신고 → 오신고 */
+        st.stats.reportsWrong++;
+        st.stats.falseAccuse++;
+        st.customer = null;
+        emit(st, { type: 'falseReport', where: 'customer', typeId: null });
+        emit(st, { type: 'toast', tone: 'bad', text: '평범한 손님이었다. 손님이 기분 나빠 돌아갔다…' });
+        applySanityLoss(st, cfg.falseAccuseSanity);
+        return { ok: true, correct: false };
+      }
+      if (!st.shutter) {
+        emit(st, { type: 'needShutter' });
+        return { ok: false, msg: '먼저 셔터를 잠가라! 이상 손님이 들어오면 끝이다.' };
+      }
+      const typeId = c.anomalyType;
+      st.customer = null;
+      st.stats.reportsCorrect++;
+      st.stats.custRepelled++;
+      st.sanity = clamp(st.sanity + cfg.reportCustSanity, 0, 100);
+      st.shutter = false;
+      unlockCodex(st, typeId);
+      emit(st, { type: 'custRepelled', typeId: typeId });
+      emit(st, { type: 'shutter', locked: false, auto: true });
+      emit(st, { type: 'toast', tone: 'good', text: '이상 손님을 쫓아냈다 — 「' + anomalyName(typeId) + '」' });
+      return { ok: true, correct: true };
+    }
+
+    /* CCTV 채널 */
+    const cam = st.view;
+    const a = st.cams[cam] && st.cams[cam].anomaly;
+    if (!a) {
+      st.stats.reportsWrong++;
+      emit(st, { type: 'falseReport', where: cam, typeId: null });
+      emit(st, { type: 'toast', tone: 'bad', text: '이 채널에는 이상이 없다. 헛신고였다.' });
+      applySanityLoss(st, cfg.falseReportSanity);
+      return { ok: true, correct: false };
+    }
+    const typeId = a.typeId;
+    st.cams[cam].anomaly = null;
+    st.stats.reportsCorrect++;
+    st.stats.envReported++;
+    st.sanity = clamp(st.sanity + cfg.reportEnvSanity, 0, 100);
+    unlockCodex(st, typeId);
+    emit(st, { type: 'envReported', cam: cam, typeId: typeId });
+    emit(st, { type: 'toast', tone: 'good', text: '이상 현상을 신고했다 — 「' + anomalyName(typeId) + '」' });
+    return { ok: true, correct: true };
+  }
+
+  /* ---------- 종료 ---------- */
+
+  function managerCheck(st) {
+    const m = st.cfg.manager;
+    return {
+      reports: { have: st.stats.reportsCorrect, need: m.reports, ok: st.stats.reportsCorrect >= m.reports },
+      revenue: { have: st.revenue, need: m.revenue, ok: st.revenue >= m.revenue },
+      sanity: { have: Math.round(st.sanity), need: m.sanity, ok: st.sanity >= m.sanity },
+      wrongServe: { have: st.stats.wrongServe, need: m.wrongServe, ok: st.stats.wrongServe <= m.wrongServe },
+    };
+  }
+
+  function endGame(st, ending, reason) {
+    if (st.over) return;
+    st.over = true;
+    st.ending = ending;
+    st.endReason = reason || '';
+    st.scan = null;
+    st.customer = null;
+    st.nightVision = false;
+    st.flashlight = false;
+    emit(st, { type: 'ending', ending: ending, reason: st.endReason });
+  }
+
+  /* ---------- 메인 스텝 ---------- */
+
+  function step(st, dt) {
+    if (!st.started || st.over) return st.events;
+    if (!(dt > 0)) return st.events;
+    if (dt > 0.25) dt = 0.25;
+    const cfg = st.cfg;
+    const total = totalSeconds(st);
+
+    st.t += dt;
+
+    /* 매시 정각: 비상 전원 보충 + 시간 안내 */
+    const nh = Math.min(cfg.hours - 1, Math.floor(st.t / cfg.hourSec));
+    while (st.hour < nh) {
+      st.hour++;
+      st.power = clamp(st.power + cfg.hourPowerBonus, 0, 100);
+      emit(st, { type: 'hour', hour: st.hour, line: HOUR_LINES[st.hour] || '', clock: clockString(st) });
+    }
+
+    /* 전력 */
+    if (!st.blackout) {
+      let drain = cfg.basePowerDrain;
+      const anyDevice = st.nightVision || st.flashlight || st.shutter;
+      if (anyDevice) {
+        if (st.nightVision) drain += cfg.nvDrain;
+        if (st.flashlight) drain += cfg.flashDrain;
+        if (st.shutter) drain += cfg.shutterDrain;
+      } else {
+        drain -= cfg.idlePowerRegen;
+      }
+      st.power = clamp(st.power - drain * dt, 0, 100);
+      if (st.power <= 0) enterBlackout(st);
+    } else {
+      st.sanity -= cfg.blackoutSanityDrain * dt;
+    }
+
+    /* 스캔 커서 */
+    if (st.scan) {
+      const s = st.scan;
+      s.cursor += s.dir * s.speed * dt;
+      if (s.cursor >= 1) { s.cursor = 1; s.dir = -1; }
+      if (s.cursor <= 0) { s.cursor = 0; s.dir = 1; }
+    }
+
+    /* CCTV 이상 현상 타이머 */
+    for (let i = 0; i < CAMS.length; i++) {
+      const cam = CAMS[i];
+      const a = st.cams[cam].anomaly;
+      if (!a) continue;
+      a.timeLeft -= dt;
+      if (a.timeLeft <= 0) {
+        st.cams[cam].anomaly = null;
+        st.stats.missedEnv++;
+        emit(st, { type: 'envMissed', cam: cam, typeId: a.typeId });
+        emit(st, { type: 'toast', tone: 'bad', text: '이상 현상 하나를 놓쳤다… 신고 시한이 지났다.' });
+        st.sanity -= cfg.missedEnvSanity;
+        if (st.sanity <= 0) {
+          st.sanity = 0;
+          endGame(st, 'missing', 'sanity');
+          return st.events;
+        }
+      }
+    }
+
+    /* 손님 대기 타이머 (계산 중에는 멈춘다) */
+    if (st.customer && !st.scan) {
+      const c = st.customer;
+      c.waitLeft -= dt;
+      if (c.waitLeft <= 0) {
+        if (c.anomalyType) {
+          st.stats.missedCustAnom++;
+          emit(st, { type: 'custMissed', anomaly: true, typeId: c.anomalyType });
+          emit(st, { type: 'toast', tone: 'bad', text: '문 앞의 손님이 소리 없이 사라졌다…' });
+          st.customer = null;
+          st.sanity -= cfg.missedCustSanity;
+          if (st.sanity <= 0) {
+            st.sanity = 0;
+            endGame(st, 'missing', 'sanity');
+            return st.events;
+          }
+        } else {
+          st.stats.missedNormal++;
+          emit(st, { type: 'custMissed', anomaly: false });
+          emit(st, { type: 'toast', tone: 'info', text: '손님이 기다리다 그냥 돌아갔다.' });
+          st.customer = null;
+        }
+      }
+    }
+
+    /* 정전 정신력 소진 체크 */
+    if (st.sanity <= 0) {
+      st.sanity = 0;
+      endGame(st, 'missing', 'sanity');
+      return st.events;
+    }
+
+    /* 스폰 */
+    if (st.t < total - cfg.spawnStopBeforeEnd) {
+      if (st.t >= st.nextCustomerAt) {
+        if (!st.customer && !st.scan) {
+          spawnCustomer(st);
+          st.nextCustomerAt = st.t + cfg.customerGapMin + rand(st) * (cfg.customerGapMax - cfg.customerGapMin);
+        } else {
+          st.nextCustomerAt = st.t + 2; // 자리가 비면 2초 뒤로 미룸
+        }
+      }
+      if (st.t >= st.nextEnvAt) {
+        const active = CAMS.filter(function (c) { return st.cams[c].anomaly; }).length;
+        if (active < cfg.maxActiveEnv) {
+          spawnEnv(st);
+          st.nextEnvAt = st.t + cfg.envGapMin + rand(st) * (cfg.envGapMax - cfg.envGapMin);
+        } else {
+          st.nextEnvAt = st.t + 2;
+        }
+      }
+    }
+
+    /* 06:00 도달 */
+    if (st.t >= total) {
+      st.t = total;
+      if (!st.over) {
+        const m = managerCheck(st);
+        const qualifies = m.reports.ok && m.revenue.ok && m.sanity.ok && m.wrongServe.ok;
+        endGame(st, qualifies ? 'manager' : 'clean', 'time');
+      }
+    }
+    return st.events;
+  }
+
+  function summary(st) {
+    const codexUnlocked = CODEX_ORDER.filter(function (id) { return !!st.codexRun[id]; });
+    return {
+      ending: st.ending,
+      endReason: st.endReason,
+      codexUnlocked: codexUnlocked,
+      codexCount: codexUnlocked.length,
+      codexTotal: CODEX_ORDER.length,
+      manager: managerCheck(st),
+      clock: clockString(st),
+      revenue: st.revenue,
+      sanity: Math.max(0, Math.round(st.sanity)),
+      stats: st.stats,
+    };
+  }
+
+  return {
+    VERSION: VERSION,
+    HOURS: HOURS,
+    CAMS: CAMS,
+    VIEWS: VIEWS,
+    CAM_INFO: CAM_INFO,
+    CUSTOMER_TYPES: CUSTOMER_TYPES,
+    ANOMALIES: ANOMALIES,
+    CODEX_ORDER: CODEX_ORDER,
+    COATS: COATS,
+    CUSTOMER_LINES: CUSTOMER_LINES,
+    REPEAT_LINES: REPEAT_LINES,
+    ITEMS: ITEMS,
+    ENDINGS: ENDINGS,
+    HOUR_LINES: HOUR_LINES,
+    DEFAULT_CFG: DEFAULT_CFG,
+
+    createGame: createGame,
+    startGame: startGame,
+    step: step,
+    drainEvents: drainEvents,
+
+    setView: setView,
+    toggleNightVision: toggleNightVision,
+    toggleFlashlight: toggleFlashlight,
+    toggleShutter: toggleShutter,
+    resetBreaker: resetBreaker,
+
+    startServe: startServe,
+    scanPress: scanPress,
+    reportAnomaly: reportAnomaly,
+
+    clockMinutes: clockMinutes,
+    formatMinutes: formatMinutes,
+    clockString: clockString,
+    totalSeconds: totalSeconds,
+    anomalyName: anomalyName,
+    viewLabel: viewLabel,
+    managerCheck: managerCheck,
+    summary: summary,
+    spawnCustomer: spawnCustomer,
+    spawnEnv: spawnEnv,
+    rand: rand,
+    clamp: clamp,
+  };
+});
+</script>
+<script id="mc-render">/* 새벽 3시의 편의점 — 캔버스 렌더러 (절차적 그래픽, 외부 이미지 0)
+ * 모든 장면은 960×600 논리 좌표로 그린 뒤 캔버스 크기에 맞춰 cover-스케일한다.
+ * 창(window)에는 MCRender 로 노출한다.
+ */
+(function () {
+  'use strict';
+
+  const W = 960, H = 600;
+  const FONT = '"Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif';
+  const MONO = '"JetBrains Mono","DIN Alternate","Menlo","Consolas",monospace';
+  const ENG = (typeof window !== 'undefined' && window.MCEngine) ? window.MCEngine : null;
+  const COATS = ENG ? ENG.COATS : [];
+  const REPEAT_LINES = ENG ? ENG.REPEAT_LINES : ['어서 오세요'];
+
+  /* ---------------- 결정론적 장식 데이터 ---------------- */
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const rng = mulberry32(0x5eed1234);
+
+  const STARS = Array.from({ length: 50 }, function () {
+    return { x: rng() * 960, y: 8 + rng() * 210, r: 0.6 + rng() * 1.4, a: 0.25 + rng() * 0.55 };
+  });
+  const PRODUCT_COLORS = ['#e86a6a', '#f0b24a', '#6fd3a0', '#6aa8e8', '#c792ea', '#e9dfc8', '#e88a4a', '#7dd3fc', '#f472b6', '#a3e635', '#fbbf24', '#93c5fd', '#f97316', '#34d399'];
+
+  const SHELVES = (function () {
+    const out = [];
+    for (let s = 0; s < 2; s++) {
+      const rows = [];
+      for (let r = 0; r < 5; r++) {
+        const row = [];
+        for (let c = 0; c < 7; c++) {
+          row.push({ h: 0.35 + rng() * 0.6, c: PRODUCT_COLORS[Math.floor(rng() * PRODUCT_COLORS.length)] });
+        }
+        rows.push(row);
+      }
+      out.push(rows);
+    }
+    return out;
+  })();
+
+  const CAM1_PRODUCTS = (function () {
+    const units = [];
+    for (let u = 0; u < 4; u++) {
+      const rows = [];
+      for (let r = 0; r < 3; r++) {
+        const row = [];
+        for (let c = 0; c < 5; c++) row.push({ c: PRODUCT_COLORS[Math.floor(rng() * PRODUCT_COLORS.length)] });
+        rows.push(row);
+      }
+      units.push(rows);
+    }
+    return units;
+  })();
+
+  const FRIDGE_PRODUCTS = (function () {
+    const pal = ['#f5f0e6', '#ffb26b', '#ff7a7a', '#9ad4ff', '#ffe36e', '#c6f6a8', '#ffffff', '#f7a8d8', '#bda7ff'];
+    const units = [];
+    for (let u = 0; u < 4; u++) {
+      const rows = [];
+      for (let r = 0; r < 4; r++) {
+        const row = [];
+        for (let c = 0; c < 5; c++) row.push({ h: 30 + Math.floor(rng() * 22), c: pal[Math.floor(rng() * pal.length)] });
+        rows.push(row);
+      }
+      units.push(rows);
+    }
+    return units;
+  })();
+
+  const HANDPRINTS = Array.from({ length: 7 }, function (_, i) {
+    return { x: 232 + rng() * 470, y: 264 + rng() * 118, s: 0.82 + rng() * 0.42, rot: -0.55 + rng() * 1.1, ph: rng() * 6.28 };
+  });
+
+  /* CAM3 선반 위 박스들 (row 0 = 위쪽 선반) */
+  const SHELF_BOXES = (function () {
+    const rows = [];
+    for (let r = 0; r < 4; r++) {
+      const row = [];
+      let x = 140; let guard = 0;
+      while (x < 358 && guard++ < 9) {
+        const w = 34 + rng() * 30;
+        if (x + w > 376) break;
+        row.push({ x: x, w: w, h: 44 + rng() * 26, tone: rng(), tape: rng() > 0.4 });
+        x += w + 4;
+      }
+      rows.push(row);
+    }
+    return rows;
+  })();
+
+  const BRICKS = (function () {
+    const out = [];
+    const tones = ['#3a2a28', '#332522', '#402e2b', '#2e2120'];
+    for (let r = 0; r < 20; r++) {
+      const y = r * 32;
+      const off = (r % 2) * 42;
+      for (let c = -1; c < 7; c++) {
+        const x = 100 + off + c * 84;
+        out.push({ x: x, y: y, w: 80, h: 28, c: tones[Math.floor(rng() * tones.length)] });
+      }
+    }
+    return out;
+  })();
+
+  /* ---------------- 기본 그리기 헬퍼 ---------------- */
+  function rrPath(ctx, x, y, w, h, r) {
+    const rad = Math.max(0, Math.min(r, Math.abs(w) / 2, Math.abs(h) / 2));
+    ctx.beginPath();
+    ctx.moveTo(x + rad, y);
+    ctx.arcTo(x + w, y, x + w, y + h, rad);
+    ctx.arcTo(x + w, y + h, x, y + h, rad);
+    ctx.arcTo(x, y + h, x, y, rad);
+    ctx.arcTo(x, y, x + w, y, rad);
+    ctx.closePath();
+  }
+  function fillRR(ctx, x, y, w, h, r, fill) {
+    rrPath(ctx, x, y, w, h, r);
+    ctx.fillStyle = fill;
+    ctx.fill();
+  }
+  function strokeRR(ctx, x, y, w, h, r, color, lw) {
+    rrPath(ctx, x, y, w, h, r);
+    ctx.strokeStyle = color;
+    ctx.lineWidth = lw || 2;
+    ctx.stroke();
+  }
+  function circle(ctx, x, y, r, fill) {
+    ctx.beginPath();
+    ctx.arc(x, y, Math.max(0.1, r), 0, Math.PI * 2);
+    ctx.fillStyle = fill;
+    ctx.fill();
+  }
+  function ellipse(ctx, x, y, rx, ry, fill, rot) {
+    ctx.beginPath();
+    ctx.ellipse(x, y, Math.max(0.1, rx), Math.max(0.1, ry), rot || 0, 0, Math.PI * 2);
+    ctx.fillStyle = fill;
+    ctx.fill();
+  }
+  function glow(ctx, x, y, r, rgb, a) {
+    if (a <= 0.002) return;
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, 'rgba(' + rgb + ',' + a + ')');
+    g.addColorStop(0.45, 'rgba(' + rgb + ',' + (a * 0.35) + ')');
+    g.addColorStop(1, 'rgba(' + rgb + ',0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(x - r, y - r, r * 2, r * 2);
+  }
+  function shade(hex, amt) {
+    const n = parseInt(hex.slice(1), 16);
+    let r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+    r = Math.max(0, Math.min(255, r + amt));
+    g = Math.max(0, Math.min(255, g + amt));
+    b = Math.max(0, Math.min(255, b + amt));
+    return 'rgb(' + r + ',' + g + ',' + b + ')';
+  }
+  function font(px, weight) { return (weight || 700) + ' ' + px + 'px ' + FONT; }
+
+  /* ---------------- 애니메이션 상태 (셔터 등) ---------------- */
+  let lastNow = 0;
+  let shutterPos = 0;
+
+  function updateAnim(st, now) {
+    const dt = lastNow ? Math.min(0.1, Math.max(0, (now - lastNow) / 1000)) : 0.016;
+    lastNow = now;
+    const target = st.shutter ? 1 : 0;
+    shutterPos += (target - shutterPos) * Math.min(1, dt * 9);
+    if (Math.abs(target - shutterPos) < 0.004) shutterPos = target;
+  }
+
+  /* ---------------- 공용 조각 ---------------- */
+
+  function drawShutter(ctx, x, y, w, h, pos) {
+    if (pos <= 0.01) return;
+    const hh = h * Math.min(1, pos);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(x, y, w, hh);
+    ctx.clip();
+    const g = ctx.createLinearGradient(x, y, x + w, y);
+    g.addColorStop(0, '#2a333d');
+    g.addColorStop(0.5, '#3d4854');
+    g.addColorStop(1, '#252d36');
+    ctx.fillStyle = g;
+    ctx.fillRect(x, y, w, hh);
+    for (let sy = y; sy < y + hh; sy += 13) {
+      ctx.fillStyle = 'rgba(0,0,0,0.34)';
+      ctx.fillRect(x, sy, w, 3);
+      ctx.fillStyle = 'rgba(255,255,255,0.08)';
+      ctx.fillRect(x, sy + 3, w, 2);
+    }
+    ctx.restore();
+    // 하단 철판
+    if (hh > 8) {
+      fillRR(ctx, x, y + hh - 12, w, 14, 3, '#4e5a66');
+      fillRR(ctx, x + w / 2 - 34, y + hh - 8, 68, 6, 3, '#1a2027');
+    }
+  }
+
+  function drawBubble(ctx, cx, cy, text, o) {
+    o = o || {};
+    const fs = o.fs || 20;
+    const alpha = o.alpha == null ? 1 : o.alpha;
+    if (alpha <= 0.01) return;
+    ctx.save();
+    ctx.globalAlpha = alpha;
+    ctx.font = '800 ' + fs + 'px ' + FONT;
+    const tw = ctx.measureText(text).width;
+    const w = tw + fs * 1.7, h = fs * 2.1, r = h * 0.42;
+    const x = cx - w / 2, y = cy - h;
+    ctx.shadowColor = 'rgba(0,0,0,0.45)';
+    ctx.shadowBlur = 12;
+    ctx.shadowOffsetY = 4;
+    fillRR(ctx, x, y, w, h, r, 'rgba(238,246,252,0.94)');
+    ctx.shadowColor = 'transparent';
+    ctx.shadowBlur = 0;
+    ctx.shadowOffsetY = 0;
+    ctx.beginPath();
+    ctx.moveTo(cx - 9, y + h - 1);
+    ctx.lineTo(cx, y + h + 13);
+    ctx.lineTo(cx + 9, y + h - 1);
+    ctx.closePath();
+    ctx.fillStyle = 'rgba(238,246,252,0.94)';
+    ctx.fill();
+    ctx.fillStyle = '#101923';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(text, cx, y + h / 2 + 1);
+    ctx.restore();
+  }
+
+  /* 손님 인물 (카운터 큰 버전 / CAM1 작은 버전 공용) */
+  function drawPerson(ctx, x, feetY, Hh, look, anomaly, now, big) {
+    const coat = COATS[look.coat % COATS.length].color;
+    const floating = anomaly === 'floating';
+    const bob = floating ? Math.sin(now / 380) * 2.4 : 0;
+    const fy = feetY + (floating ? -(Math.max(7, Hh * 0.075)) + bob : 0);
+    const hipY = fy - Hh * 0.46;
+    const shY = fy - Hh * 0.82;
+    const headR = Hh * 0.105;
+    const headCy = fy - Hh * 0.905;
+
+    // 그림자 (평범/대부분) — 이상 유형별 그림자는 호출부에서 처리
+    // 다리
+    const legTop = hipY - Hh * 0.02;
+    const legH = fy - legTop - Hh * 0.02;
+    const legW = Hh * 0.085;
+    fillRR(ctx, x - Hh * 0.095, legTop, legW, legH, legW * 0.35, '#1a2432');
+    fillRR(ctx, x + Hh * 0.012, legTop, legW, legH, legW * 0.35, '#141d29');
+    // 신발
+    fillRR(ctx, x - Hh * 0.118, fy - Hh * 0.036, legW * 1.4, Hh * 0.042, Hh * 0.02, '#0a0e13');
+    fillRR(ctx, x - Hh * 0.006, fy - Hh * 0.036, legW * 1.4, Hh * 0.042, Hh * 0.02, '#0a0e13');
+    // 팔
+    const armW = Hh * 0.062, armLen = Hh * 0.36;
+    fillRR(ctx, x - Hh * 0.21, shY + Hh * 0.035, armW, armLen, armW * 0.5, shade(coat, -30));
+    fillRR(ctx, x + Hh * 0.21 - armW, shY + Hh * 0.035, armW, armLen, armW * 0.5, shade(coat, -22));
+    // 손
+    const handY = shY + Hh * 0.035 + armLen + Hh * 0.012;
+    circle(ctx, x - Hh * 0.21 + armW / 2, handY, Hh * 0.032, '#cfae92');
+    circle(ctx, x + Hh * 0.21 - armW / 2, handY, Hh * 0.032, '#cfae92');
+    // 코트
+    const grad = ctx.createLinearGradient(0, shY, 0, hipY + Hh * 0.1);
+    grad.addColorStop(0, shade(coat, 16));
+    grad.addColorStop(0.55, coat);
+    grad.addColorStop(1, shade(coat, -32));
+    ctx.beginPath();
+    ctx.moveTo(x - Hh * 0.175, shY);
+    ctx.quadraticCurveTo(x, shY - Hh * 0.03, x + Hh * 0.175, shY);
+    ctx.lineTo(x + Hh * 0.155, hipY + Hh * 0.07);
+    ctx.quadraticCurveTo(x, hipY + Hh * 0.1, x - Hh * 0.155, hipY + Hh * 0.07);
+    ctx.closePath();
+    ctx.fillStyle = grad;
+    ctx.fill();
+    // 옷깃/지퍼
+    ctx.strokeStyle = 'rgba(0,0,0,0.28)';
+    ctx.lineWidth = Math.max(1, Hh * 0.006);
+    ctx.beginPath();
+    ctx.moveTo(x, shY + Hh * 0.02);
+    ctx.lineTo(x, hipY + Hh * 0.07);
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(x - Hh * 0.062, shY + Hh * 0.005);
+    ctx.lineTo(x, shY + Hh * 0.07);
+    ctx.lineTo(x + Hh * 0.062, shY + Hh * 0.005);
+    ctx.stroke();
+    // 가방
+    if (look.bag) {
+      const bx = x + Hh * 0.19, by = hipY + Hh * 0.02;
+      ctx.strokeStyle = '#2a211b';
+      ctx.lineWidth = Math.max(1, Hh * 0.012);
+      ctx.beginPath();
+      ctx.moveTo(bx - Hh * 0.03, by);
+      ctx.lineTo(bx + Hh * 0.02, by - Hh * 0.14);
+      ctx.stroke();
+      fillRR(ctx, bx - Hh * 0.07, by, Hh * 0.14, Hh * 0.12, Hh * 0.02, '#3a2b21');
+    }
+    // 목
+    fillRR(ctx, x - Hh * 0.035, headCy + headR * 0.58, Hh * 0.07, Hh * 0.09, Hh * 0.02, '#c9a78c');
+    // 머리
+    const skin = anomaly === 'faceless' ? '#e9e3d8' : '#d9b89c';
+    circle(ctx, x, headCy, headR, skin);
+    const hairCol = ['#17130f', '#3a2a1c', '#5a4330'][look.hair % 3];
+    if (look.hat) {
+      ctx.beginPath();
+      ctx.arc(x, headCy, headR * 1.02, Math.PI * 1.02, Math.PI * 1.98);
+      ctx.closePath();
+      ctx.fillStyle = '#2a3d5a';
+      ctx.fill();
+      fillRR(ctx, x - headR * 1.06, headCy - headR * 0.52, headR * 2.12, headR * 0.32, headR * 0.12, '#354c6e');
+    } else {
+      ctx.beginPath();
+      ctx.arc(x, headCy - headR * 0.08, headR * 1.03, Math.PI * 1.02, Math.PI * 1.98);
+      ctx.closePath();
+      ctx.fillStyle = hairCol;
+      ctx.fill();
+      fillRR(ctx, x - headR * 1.04, headCy - headR * 0.25, headR * 0.3, headR * 0.85, headR * 0.12, hairCol);
+      fillRR(ctx, x + headR * 0.74, headCy - headR * 0.25, headR * 0.3, headR * 0.85, headR * 0.12, hairCol);
+    }
+    // 얼굴
+    if (anomaly === 'faceless') {
+      ellipse(ctx, x, headCy + headR * 0.12, headR * 0.52, headR * 0.3, 'rgba(80,80,80,0.08)');
+    } else {
+      const eyeY = headCy - headR * 0.02, eyeDx = headR * 0.38, eyeR = Math.max(1.1, headR * 0.1);
+      if (anomaly === 'red_eyes') {
+        const pulse = 0.6 + 0.4 * Math.sin(now / 230);
+        if (big) {
+          glow(ctx, x - eyeDx, eyeY, headR * 2.2, '255,40,60', 0.6 * pulse);
+          glow(ctx, x + eyeDx, eyeY, headR * 2.2, '255,40,60', 0.6 * pulse);
+        }
+        circle(ctx, x - eyeDx, eyeY, eyeR * 1.7, 'rgba(255,45,64,' + (0.6 + 0.4 * pulse) + ')');
+        circle(ctx, x + eyeDx, eyeY, eyeR * 1.7, 'rgba(255,45,64,' + (0.6 + 0.4 * pulse) + ')');
+        circle(ctx, x - eyeDx, eyeY, eyeR * 0.7, '#ffe1e4');
+        circle(ctx, x + eyeDx, eyeY, eyeR * 0.7, '#ffe1e4');
+      } else {
+        ellipse(ctx, x - eyeDx, eyeY, eyeR, eyeR * 1.15, '#15161a');
+        ellipse(ctx, x + eyeDx, eyeY, eyeR, eyeR * 1.15, '#15161a');
+      }
+      if (anomaly === 'repeat') {
+        const open = 0.5 + 0.5 * Math.sin(now / 300);
+        ellipse(ctx, x, headCy + headR * 0.44, headR * 0.17, headR * (0.08 + 0.15 * open), '#3a1d1d');
+      } else {
+        ctx.strokeStyle = 'rgba(60,35,30,0.82)';
+        ctx.lineWidth = Math.max(1, headR * 0.09);
+        ctx.beginPath();
+        ctx.arc(x, headCy + headR * 0.28, headR * 0.25, 0.2, Math.PI - 0.2);
+        ctx.stroke();
+      }
+    }
+    return { fy: fy, headCy: headCy, headR: headR, shY: shY, hipY: hipY };
+  }
+
+  /* ---------------- 카운터 시야 ---------------- */
+  function drawNightOutside(ctx, t, mini) {
+    const g = ctx.createLinearGradient(0, 100, 0, 500);
+    g.addColorStop(0, '#03070f');
+    g.addColorStop(0.55, '#0a1626');
+    g.addColorStop(1, '#101f30');
+    ctx.fillStyle = g;
+    ctx.fillRect(300, 100, 380, 400);
+    for (let i = 0; i < STARS.length; i++) {
+      const s = STARS[i];
+      if (s.x < 312 || s.x > 648) continue;
+      ctx.fillStyle = 'rgba(210,230,255,' + s.a + ')';
+      ctx.fillRect(s.x, 112 + (s.y % 150), s.r, s.r);
+    }
+    // 건물 실루엣
+    ctx.fillStyle = '#060c15';
+    ctx.fillRect(310, 330, 86, 170);
+    ctx.fillRect(416, 300, 72, 200);
+    ctx.fillRect(520, 350, 116, 150);
+    ctx.fillRect(600, 280, 60, 220);
+    const wins = [[326, 350, 1], [356, 374, 0], [330, 402, 0], [438, 320, 1], [438, 352, 0], [540, 372, 1], [568, 400, 1], [540, 432, 0], [612, 300, 0]];
+    for (let i = 0; i < wins.length; i++) {
+      if (!wins[i][2]) continue;
+      ctx.fillStyle = 'rgba(255,205,120,0.5)';
+      ctx.fillRect(wins[i][0], wins[i][1], 9, 11);
+    }
+    // 가로등
+    ctx.fillStyle = '#0a0f16';
+    ctx.fillRect(604, 210, 4, 242);
+    glow(ctx, 606, 210, 66, '255,210,130', 0.52);
+    ctx.fillStyle = '#ffe1a3';
+    ctx.fillRect(598, 206, 16, 5);
+    // 인도/노면
+    ctx.fillStyle = '#111c28';
+    ctx.fillRect(300, 418, 380, 22);
+    ctx.fillStyle = '#0b131d';
+    ctx.fillRect(300, 440, 380, 60);
+    // 비
+    ctx.strokeStyle = 'rgba(170,205,235,0.2)';
+    ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    for (let i = 0; i < 28; i++) {
+      const rx = 318 + ((i * 53) % 324);
+      const ry = (t * 280 + i * 97) % 400;
+      ctx.moveTo(rx, 112 + ry);
+      ctx.lineTo(rx - 4, 128 + ry);
+    }
+    ctx.stroke();
+    // 안개
+    const fg = ctx.createLinearGradient(0, 380, 0, 500);
+    fg.addColorStop(0, 'rgba(120,150,180,0)');
+    fg.addColorStop(1, 'rgba(120,150,180,0.13)');
+    ctx.fillStyle = fg;
+    ctx.fillRect(300, 380, 380, 120);
+  }
+
+  function drawStoreShelf(ctx, x, y, w, h, idx, mini, lamp) {
+    fillRR(ctx, x, y, w, h, 6, '#0b1521');
+    strokeRR(ctx, x, y, w, h, 6, 'rgba(130,170,210,0.22)', 2);
+    const rows = 5;
+    const rh = (h - 10) / rows;
+    for (let r = 0; r < rows; r++) {
+      const ry = y + 6 + r * rh;
+      ctx.fillStyle = 'rgba(60,85,110,0.5)';
+      ctx.fillRect(x + 6, ry + rh - 5, w - 12, 4);
+      for (let c = 0; c < 7; c++) {
+        const p = SHELVES[idx][r][c];
+        const pw = (w - 18) / 7 - 2;
+        const ph = (rh - 12) * (0.5 + p.h * 0.45);
+        const px = x + 9 + c * (pw + 2);
+        fillRR(ctx, px, ry + rh - 5 - ph, pw, ph, 2, p.c);
+        ctx.fillStyle = 'rgba(0,0,0,' + (0.25 + 0.25 * (1 - lamp)) + ')';
+        ctx.fillRect(px, ry + rh - 5 - ph, pw, ph);
+        ctx.fillStyle = 'rgba(255,255,255,0.25)';
+        ctx.fillRect(px + 2, ry + rh - 5 - ph * 0.55, pw - 4, Math.max(2, ph * 0.16));
+      }
+    }
+  }
+
+  function drawCounter(ctx, st, now, mini) {
+    const t = now / 1000;
+    const lamp = st.blackout ? 0.03 : (0.82 + 0.12 * Math.sin(t * 1.7) + (Math.sin(t * 13.3) > 0.985 ? -0.45 : 0));
+
+    // 벽
+    let g = ctx.createLinearGradient(0, 60, 0, 560);
+    g.addColorStop(0, '#0a1725');
+    g.addColorStop(0.55, '#0c1a29');
+    g.addColorStop(1, '#07101a');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 960, 600);
+    // 천장
+    ctx.fillStyle = '#05090f';
+    ctx.fillRect(0, 0, 960, 78);
+    ctx.fillStyle = 'rgba(120,160,200,0.12)';
+    ctx.fillRect(0, 76, 960, 2);
+    if (!mini) {
+      glow(ctx, 300, 42, 220, '150,200,240', 0.16 * lamp);
+      glow(ctx, 640, 42, 220, '150,200,240', 0.16 * lamp);
+    }
+    fillRR(ctx, 248, 22, 152, 12, 4, 'rgba(200,230,255,' + (0.12 + 0.76 * lamp) + ')');
+    fillRR(ctx, 560, 22, 152, 12, 4, 'rgba(200,230,255,' + (0.12 + 0.76 * lamp) + ')');
+
+    // 좌우 진열대 + 포스터
+    drawStoreShelf(ctx, 110, 272, 148, 250, 0, mini, lamp);
+    drawStoreShelf(ctx, 702, 272, 148, 250, 1, mini, lamp);
+    if (!mini) {
+      fillRR(ctx, 126, 198, 116, 46, 6, 'rgba(255,189,85,' + (0.16 + 0.62 * lamp) + ')');
+      ctx.fillStyle = 'rgba(30,22,6,' + (0.45 + 0.5 * lamp) + ')';
+      ctx.font = font(15, 900);
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('SALE 1+1', 184, 222);
+      fillRR(ctx, 716, 198, 120, 46, 6, 'rgba(95,242,200,' + (0.14 + 0.58 * lamp) + ')');
+      ctx.fillStyle = 'rgba(6,34,28,' + (0.45 + 0.5 * lamp) + ')';
+      ctx.fillText('ICE COFFEE', 776, 222);
+    }
+
+    // 유리 밖
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(318, 112, 324, 380);
+    ctx.clip();
+    drawNightOutside(ctx, t, mini);
+    ctx.restore();
+
+    // 유리 반사
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(318, 112, 324, 380);
+    ctx.clip();
+    const gg = ctx.createLinearGradient(318, 112, 642, 492);
+    gg.addColorStop(0, 'rgba(160,210,255,0.10)');
+    gg.addColorStop(0.5, 'rgba(160,210,255,0.02)');
+    gg.addColorStop(1, 'rgba(160,210,255,0.08)');
+    ctx.fillStyle = gg;
+    ctx.fillRect(318, 112, 324, 380);
+    ctx.strokeStyle = 'rgba(200,235,255,0.09)';
+    ctx.lineWidth = 10;
+    ctx.beginPath();
+    ctx.moveTo(360, 500);
+    ctx.lineTo(470, 100);
+    ctx.stroke();
+    ctx.lineWidth = 24;
+    ctx.beginPath();
+    ctx.moveTo(560, 500);
+    ctx.lineTo(620, 100);
+    ctx.stroke();
+    ctx.restore();
+
+    // 출입문 프레임
+    fillRR(ctx, 296, 92, 368, 18, 4, '#1b2735');
+    fillRR(ctx, 296, 92, 20, 408, 4, '#1b2735');
+    fillRR(ctx, 644, 92, 20, 408, 4, '#1b2735');
+    fillRR(ctx, 296, 490, 368, 12, 4, '#1b2735');
+    fillRR(ctx, 475, 110, 10, 380, 2, '#1b2735');
+    fillRR(ctx, 488, 302, 6, 86, 3, '#9fb3c4');
+    fillRR(ctx, 466, 302, 6, 86, 3, '#9fb3c4');
+    // 문 스티커
+    fillRR(ctx, 336, 330, 44, 24, 5, 'rgba(95,242,200,0.75)');
+    ctx.fillStyle = '#06251e';
+    ctx.font = font(13, 900);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('1+1', 358, 343);
+    fillRR(ctx, 580, 330, 46, 24, 5, 'rgba(255,189,85,0.8)');
+    ctx.fillStyle = '#2c1b02';
+    ctx.fillText('24H', 603, 343);
+    // OPEN 간판
+    if (!st.blackout) {
+      ctx.strokeStyle = '#3a4856';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(480, 110);
+      ctx.lineTo(480, 140);
+      ctx.stroke();
+      fillRR(ctx, 446, 140, 68, 26, 6, '#08161e');
+      strokeRR(ctx, 446, 140, 68, 26, 6, 'rgba(95,242,200,0.6)', 1.5);
+      ctx.fillStyle = '#8ff7dc';
+      ctx.font = font(13, 900);
+      ctx.fillText('OPEN', 480, 154);
+    }
+
+    // 셔터 (문 앞을 가린다)
+    if (shutterPos > 0.01) drawShutter(ctx, 304, 108, 352, 384, shutterPos);
+
+    // 매장 안 바닥
+    g = ctx.createLinearGradient(0, 500, 0, 600);
+    g.addColorStop(0, '#1a2735');
+    g.addColorStop(1, '#0a1119');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 500, 960, 100);
+    if (!mini) {
+      ctx.strokeStyle = 'rgba(150,190,220,0.10)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      for (let i = -4; i <= 4; i++) {
+        ctx.moveTo(480, 500);
+        ctx.lineTo(480 + i * 150, 600);
+      }
+      ctx.moveTo(0, 520); ctx.lineTo(960, 520);
+      ctx.moveTo(0, 548); ctx.lineTo(960, 548);
+      ctx.moveTo(0, 584); ctx.lineTo(960, 584);
+      ctx.stroke();
+    }
+    // 도어매트
+    fillRR(ctx, 360, 530, 240, 40, 4, '#14202d');
+    strokeRR(ctx, 360, 530, 240, 40, 4, 'rgba(150,190,220,0.18)', 2);
+    if (!mini) {
+      ctx.strokeStyle = 'rgba(150,190,220,0.10)';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      for (let x = 380; x < 590; x += 18) { ctx.moveTo(x, 536); ctx.lineTo(x, 564); }
+      ctx.stroke();
+    }
+    // 천장등 빛 웅덩이
+    glow(ctx, 480, 548, 260, '150,205,245', 0.11 * lamp);
+
+    // 손님
+    const c = st.customer;
+    if (c) {
+      const anomaly = c.anomalyType;
+      const feetY = 554;
+      const Hh = 248 * (c.look.height || 1);
+      // 그림자
+      if (anomaly !== 'shadowless') {
+        if (anomaly === 'mismatch') {
+          // 길게 늘어난 기묘한 그림자 (단서)
+          ctx.fillStyle = 'rgba(0,0,0,0.46)';
+          ctx.beginPath();
+          ctx.moveTo(470, 556);
+          ctx.quadraticCurveTo(560, 540, 632, 512);
+          ctx.lineTo(652, 540);
+          ctx.quadraticCurveTo(560, 560, 500, 568);
+          ctx.closePath();
+          ctx.fill();
+          ellipse(ctx, 642, 518, 22, 26, 'rgba(0,0,0,0.46)');
+          ctx.strokeStyle = 'rgba(0,0,0,0.42)';
+          ctx.lineWidth = 9;
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.moveTo(585, 546);
+          ctx.quadraticCurveTo(650, 560, 682, 574);
+          ctx.stroke();
+        } else if (anomaly === 'floating') {
+          ellipse(ctx, 486, 570, 42, 8, 'rgba(0,0,0,0.4)');
+        } else {
+          ellipse(ctx, 502, 558, 64, 14, 'rgba(0,0,0,0.46)');
+          ellipse(ctx, 498, 556, 40, 9, 'rgba(0,0,0,0.3)');
+        }
+      }
+      const info = drawPerson(ctx, 480, feetY, Hh, c.look, anomaly, now, true);
+
+      // 말풍선
+      if (!mini) {
+        const bubbleY = info.headCy - info.headR - 18;
+        const gt = st.t;
+        if (anomaly === 'repeat') {
+          const step = 0.95;
+          const elapsed = Math.max(0, gt - (c.arrivedAt || 0));
+          const idx = Math.floor(elapsed / step);
+          const local = (elapsed % step) / step;
+          const pop = local < 0.14 ? local / 0.14 : (local > 0.86 ? (1 - local) / 0.14 : 1);
+          if (idx > 0) {
+            drawBubble(ctx, 496, bubbleY - 52, REPEAT_LINES[(idx - 1) % REPEAT_LINES.length], { fs: 19, alpha: 0.34 * pop });
+          }
+          drawBubble(ctx, 480, bubbleY, REPEAT_LINES[idx % REPEAT_LINES.length], { fs: 21, alpha: Math.max(0.15, pop) });
+          if (!mini) {
+            fillRR(ctx, 588, bubbleY - 30, 62, 24, 12, 'rgba(255,120,130,0.85)');
+            ctx.fillStyle = '#2c060a';
+            ctx.font = font(12, 900);
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('×' + (idx + 1), 619, bubbleY - 18);
+          }
+        } else if (!anomaly) {
+          const since = gt - (c.arrivedAt || 0);
+          const life = 3.2;
+          if (since >= 0 && since < life) {
+            const a = since < 0.25 ? since / 0.25 : (since > life - 0.4 ? Math.max(0, (life - since) / 0.4) : 1);
+            drawBubble(ctx, 480, bubbleY, c.look.line || '안녕하세요', { fs: 20, alpha: a });
+          }
+        }
+      }
+    }
+
+    // 카운터 앞면
+    g = ctx.createLinearGradient(0, 568, 0, 600);
+    g.addColorStop(0, '#0f1a26');
+    g.addColorStop(1, '#05090e');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 570, 960, 30);
+    ctx.fillStyle = 'rgba(160,200,230,0.2)';
+    ctx.fillRect(0, 570, 960, 2);
+    if (!mini) {
+      // 컵과 영수증 뭉치
+      fillRR(ctx, 132, 534, 30, 38, 4, '#d9e3ea');
+      fillRR(ctx, 132, 534, 30, 9, 3, '#b8613d');
+      fillRR(ctx, 806, 546, 54, 24, 4, '#cfd8de');
+      ctx.fillStyle = 'rgba(60,80,95,0.5)';
+      ctx.fillRect(812, 552, 42, 3);
+      ctx.fillRect(812, 559, 30, 3);
+    }
+  }
+
+  /* ---------------- CAM 1 · 매장 앞 ---------------- */
+  function drawCart(ctx, anom, t, mini) {
+    let x, y, rot;
+    if (!anom) {
+      x = 262; y = 404; rot = 0;
+    } else {
+      x = 386 + Math.sin(t * 2.4) * 22;
+      y = 406 + Math.sin(t * 1.9) * 4;
+      rot = Math.sin(t * 1.8) * 0.065;
+    }
+    // 이상: 방금 지나간 자리의 잔상 (스스로 굴러간 흔적)
+    if (anom) {
+      for (let gI = 2; gI >= 1; gI--) {
+        const gx = x - gI * 54;
+        ctx.save();
+        ctx.globalAlpha = 0.16 / gI;
+        strokeRR(ctx, gx + 8, y + 8, 70, 34, 3, '#cfe2f0', 2);
+        circle(ctx, gx + 18, y + 54, 7, '#cfe2f0');
+        circle(ctx, gx + 62, y + 54, 7, '#cfe2f0');
+        ctx.restore();
+      }
+    }
+    ctx.save();
+    ctx.translate(x + 40, y + 46);
+    ctx.rotate(rot);
+    ctx.translate(-40, -46);
+    // 그림자
+    ellipse(ctx, 42, 66, 44, 7, 'rgba(0,0,0,0.45)');
+    // 바구니
+    ctx.beginPath();
+    ctx.moveTo(4, 6);
+    ctx.lineTo(80, 6);
+    ctx.lineTo(72, 44);
+    ctx.lineTo(12, 44);
+    ctx.closePath();
+    ctx.fillStyle = 'rgba(40,62,82,0.65)';
+    ctx.fill();
+    ctx.strokeStyle = '#a9bccd';
+    ctx.lineWidth = 2.5;
+    ctx.stroke();
+    // 바구니 격자
+    ctx.strokeStyle = 'rgba(190,210,225,0.55)';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath();
+    for (let i = 1; i < 4; i++) { ctx.moveTo(4 + i * 19, 6); ctx.lineTo(8 + i * 16, 44); }
+    ctx.moveTo(6, 20); ctx.lineTo(76, 20);
+    ctx.moveTo(9, 32); ctx.lineTo(74, 32);
+    ctx.stroke();
+    // 손잡이
+    ctx.strokeStyle = '#b8c9d6';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    ctx.moveTo(4, 6);
+    ctx.lineTo(-8, 0);
+    ctx.lineTo(-8, 12);
+    ctx.stroke();
+    // 바퀴
+    const wrot = anom ? t * 5 : 0;
+    for (let i = 0; i < 2; i++) {
+      const wx = 16 + i * 46, wy = 52;
+      circle(ctx, wx, wy, 8, '#0a0e12');
+      circle(ctx, wx, wy, 4, '#7f8d99');
+      ctx.strokeStyle = '#0a0e12';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(wx - 5 * Math.cos(wrot), wy - 5 * Math.sin(wrot));
+      ctx.lineTo(wx + 5 * Math.cos(wrot), wy + 5 * Math.sin(wrot));
+      ctx.stroke();
+    }
+    if (anom) {
+      // 움직임 잔상
+      ctx.strokeStyle = 'rgba(200,220,235,0.35)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(-22, 14); ctx.lineTo(-36, 14);
+      ctx.moveTo(-16, 28); ctx.lineTo(-34, 28);
+      ctx.moveTo(-20, 42); ctx.lineTo(-30, 42);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function handShape(ctx, x, y, s, rot, fill) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate(rot);
+    ctx.scale(s, s);
+    ctx.fillStyle = fill;
+    // 손바닥
+    ctx.beginPath();
+    ctx.ellipse(0, 0, 26, 30, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // 손가락 5개
+    const fingers = [[-20, -26, -0.22, 34], [-9, -36, -0.06, 42], [4, -37, 0.07, 44], [16, -30, 0.2, 36], [28, -6, 0.85, 30]];
+    for (let i = 0; i < fingers.length; i++) {
+      const f = fingers[i];
+      ctx.save();
+      ctx.translate(f[0], f[1]);
+      ctx.rotate(f[2]);
+      rrPath(ctx, -6, -f[3], 12, f[3] + 10, 6);
+      ctx.fill();
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  function drawHandprints(ctx, t, mini) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(206, 250, 548, 192);
+    ctx.clip();
+    for (let i = 0; i < HANDPRINTS.length; i++) {
+      const h = HANDPRINTS[i];
+      const a = 0.5 + 0.16 * Math.sin(t * 1.4 + h.ph);
+      handShape(ctx, h.x, h.y, h.s, h.rot, 'rgba(26,50,72,' + a + ')');
+      // 아래로 흐르는 자국
+      ctx.fillStyle = 'rgba(26,50,72,' + (a * 0.55) + ')';
+      ctx.fillRect(h.x - 5 * h.s + 10, h.y + 22 * h.s, 4 * h.s, 26 + (i % 3) * 12);
+    }
+    ctx.restore();
+  }
+
+  function drawMonster(ctx, feetY, t) {
+    const Hh = 196;
+    const sway = Math.sin(t * 0.9) * 2.5;
+    const x = 480 + sway;
+    const fy = feetY;
+    // 긴 그림자
+    ellipse(ctx, 476, fy + 3, 56, 7, 'rgba(0,0,0,0.55)');
+    ctx.save();
+    ctx.translate(x, fy);
+    ctx.fillStyle = '#04070a';
+    // 몸통 (길게 찢어진 외투)
+    ctx.beginPath();
+    ctx.moveTo(-Hh * 0.14, -Hh * 0.84);
+    ctx.quadraticCurveTo(0, -Hh * 0.88, Hh * 0.14, -Hh * 0.84);
+    ctx.lineTo(Hh * 0.2, -Hh * 0.04);
+    ctx.lineTo(Hh * 0.07, -Hh * 0.1);
+    ctx.lineTo(0, -Hh * 0.02);
+    ctx.lineTo(-Hh * 0.07, -Hh * 0.1);
+    ctx.lineTo(-Hh * 0.2, -Hh * 0.04);
+    ctx.closePath();
+    ctx.fill();
+    // 긴 팔
+    const armSwing = Math.sin(t * 1.3) * 3;
+    ctx.beginPath();
+    ctx.moveTo(-Hh * 0.12, -Hh * 0.8);
+    ctx.lineTo(-Hh * 0.27 + armSwing, -Hh * 0.28);
+    ctx.lineTo(-Hh * 0.21 + armSwing, -Hh * 0.26);
+    ctx.lineTo(-Hh * 0.07, -Hh * 0.72);
+    ctx.closePath();
+    ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(Hh * 0.12, -Hh * 0.8);
+    ctx.lineTo(Hh * 0.27 - armSwing, -Hh * 0.28);
+    ctx.lineTo(Hh * 0.21 - armSwing, -Hh * 0.26);
+    ctx.lineTo(Hh * 0.07, -Hh * 0.72);
+    ctx.closePath();
+    ctx.fill();
+    // 기울어진 머리
+    ctx.save();
+    ctx.translate(0, -Hh * 0.88);
+    ctx.rotate(0.32 + Math.sin(t * 0.7) * 0.06);
+    ctx.beginPath();
+    ctx.ellipse(0, -Hh * 0.06, Hh * 0.085, Hh * 0.11, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // 희미한 두 점
+    ctx.fillStyle = 'rgba(210,225,228,' + (0.4 + 0.25 * Math.sin(t * 1.5)) + ')';
+    ctx.beginPath();
+    ctx.arc(-Hh * 0.03, -Hh * 0.095, 2.4, 0, Math.PI * 2);
+    ctx.arc(Hh * 0.03, -Hh * 0.075, 2.4, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.restore();
+    ctx.restore();
+  }
+
+  function drawCam1Customer(ctx, c, t, mini) {
+    const feetY = 452;
+    const anomaly = c.anomalyType;
+    if (anomaly === 'mismatch') { drawMonster(ctx, feetY, t); return; }
+    if (anomaly !== 'shadowless') {
+      if (anomaly === 'floating') ellipse(ctx, 486, feetY + 5, 22, 5, 'rgba(0,0,0,0.44)');
+      else ellipse(ctx, 490, feetY + 2, 30, 7, 'rgba(0,0,0,0.46)');
+    }
+    const info = drawPerson(ctx, 480, feetY, 118 * (c.look.height || 1), c.look, anomaly, t * 1000, false);
+    if (anomaly === 'repeat') {
+      drawBubble(ctx, 480, info.headCy - info.headR - 10, '어서 오세요', { fs: 13, alpha: 0.7 + 0.3 * Math.sin(t * 4) });
+    }
+  }
+
+  function drawCam1(ctx, st, now, mini) {
+    const t = now / 1000;
+    // 하늘
+    let g = ctx.createLinearGradient(0, 0, 0, 300);
+    g.addColorStop(0, '#03070e');
+    g.addColorStop(0.65, '#0a1626');
+    g.addColorStop(1, '#122233');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 960, 600);
+    for (let i = 0; i < STARS.length; i++) {
+      const s = STARS[i];
+      ctx.fillStyle = 'rgba(210,230,255,' + (s.a * 0.8) + ')';
+      ctx.fillRect(s.x, s.y, s.r, s.r);
+    }
+    // 멀리 건물
+    ctx.fillStyle = '#060c14';
+    const sky = [[110, 250, 92, 220], [210, 292, 70, 178], [640, 270, 82, 200], [722, 240, 100, 230], [832, 285, 78, 185]];
+    for (let i = 0; i < sky.length; i++) ctx.fillRect(sky[i][0], sky[i][1], sky[i][2], sky[i][3]);
+    ctx.fillStyle = 'rgba(255,205,120,0.45)';
+    const wins = [[128, 270], [160, 270], [250, 308], [664, 292], [746, 262], [774, 300], [862, 305], [862, 336]];
+    for (let i = 0; i < wins.length; i++) ctx.fillRect(wins[i][0], wins[i][1], 8, 10);
+
+    // 인도/도로
+    g = ctx.createLinearGradient(0, 440, 0, 600);
+    g.addColorStop(0, '#161d26');
+    g.addColorStop(0.3, '#0b1119');
+    g.addColorStop(1, '#070b11');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 440, 960, 160);
+    ctx.fillStyle = 'rgba(140,170,200,0.16)';
+    ctx.fillRect(0, 440, 960, 2);
+    ctx.strokeStyle = 'rgba(210,220,230,0.22)';
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    for (let i = 0; i < 4; i++) {
+      ctx.moveTo(150 + i * 230, 592);
+      ctx.lineTo(210 + i * 230, 522);
+    }
+    ctx.stroke();
+    ellipse(ctx, 700, 520, 92, 12, 'rgba(90,130,160,0.18)');
+    ellipse(ctx, 260, 548, 62, 8, 'rgba(90,130,160,0.14)');
+
+    // 가로등
+    ctx.fillStyle = '#0b1118';
+    ctx.fillRect(824, 110, 6, 336);
+    ctx.fillRect(786, 108, 44, 6);
+    glow(ctx, 790, 120, 120, '255,210,130', 0.42);
+    fillRR(ctx, 780, 114, 22, 8, 3, '#ffe2a8');
+    ctx.save();
+    ctx.globalCompositeOperation = 'lighter';
+    const cone = ctx.createLinearGradient(0, 120, 0, 460);
+    cone.addColorStop(0, 'rgba(255,210,130,0.14)');
+    cone.addColorStop(1, 'rgba(255,210,130,0)');
+    ctx.fillStyle = cone;
+    ctx.beginPath();
+    ctx.moveTo(790, 120);
+    ctx.lineTo(690, 460);
+    ctx.lineTo(900, 460);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+
+    // 매장 건물
+    fillRR(ctx, 170, 146, 620, 324, 4, '#121b25');
+    fillRR(ctx, 182, 158, 596, 26, 4, '#1a2531');
+    // 간판
+    fillRR(ctx, 200, 164, 560, 66, 8, '#08222f');
+    strokeRR(ctx, 200, 164, 560, 66, 8, 'rgba(95,220,255,0.45)', 3);
+    if (!mini) {
+      glow(ctx, 480, 197, 240, '80,210,255', 0.16);
+      ctx.font = font(40, 900);
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = '#bff7ff';
+      ctx.shadowColor = 'rgba(80,210,255,0.85)';
+      ctx.shadowBlur = 18;
+      ctx.fillText('24시 편의점', 480, 199);
+      ctx.shadowBlur = 0;
+    } else {
+      fillRR(ctx, 360, 182, 240, 30, 4, 'rgba(140,235,255,0.55)');
+    }
+    // 어닝
+    fillRR(ctx, 196, 232, 568, 12, 3, '#1c2e3e');
+    // 유리 전면
+    g = ctx.createLinearGradient(0, 244, 0, 446);
+    g.addColorStop(0, '#d5e4ea');
+    g.addColorStop(0.5, '#9fb6c4');
+    g.addColorStop(1, '#62788a');
+    ctx.fillStyle = g;
+    ctx.fillRect(200, 244, 560, 202);
+    // 내부 진열대
+    ctx.fillStyle = 'rgba(70,95,115,0.45)';
+    for (let i = 0; i < 4; i++) ctx.fillRect(214 + i * 140, 300, 104, 126);
+    ctx.globalAlpha = 0.62;
+    for (let i = 0; i < 4; i++) {
+      for (let r = 0; r < 3; r++) {
+        for (let c = 0; c < 5; c++) {
+          ctx.fillStyle = CAM1_PRODUCTS[i][r][c].c;
+          ctx.fillRect(220 + i * 140 + c * 19, 312 + r * 36, 14, 20);
+        }
+      }
+    }
+    ctx.globalAlpha = 1;
+    fillRR(ctx, 240, 262, 48, 26, 4, 'rgba(255,120,130,0.8)');
+    fillRR(ctx, 660, 262, 68, 26, 4, 'rgba(95,242,200,0.8)');
+    // 출입문
+    ctx.fillStyle = 'rgba(20,32,44,0.5)';
+    ctx.fillRect(432, 244, 96, 202);
+    strokeRR(ctx, 432, 244, 96, 202, 2, 'rgba(20,30,42,0.9)', 6);
+    ctx.fillStyle = '#d8e4ec';
+    ctx.fillRect(442, 320, 5, 52);
+    ctx.fillRect(512, 320, 5, 52);
+    // 유리 반사
+    ctx.fillStyle = 'rgba(190,225,255,0.06)';
+    ctx.beginPath();
+    ctx.moveTo(200, 244); ctx.lineTo(300, 244); ctx.lineTo(230, 446); ctx.lineTo(200, 446);
+    ctx.closePath();
+    ctx.fill();
+
+    // 이상: 유리창 손자국
+    if (st.cams.cam1.anomaly && st.cams.cam1.anomaly.typeId === 'handprints') drawHandprints(ctx, t, mini);
+
+    // 셔터
+    if (shutterPos > 0.01) drawShutter(ctx, 200, 244, 560, 202, shutterPos);
+
+    // 문 앞 매트
+    fillRR(ctx, 434, 448, 92, 11, 3, '#26323f');
+
+    // 카트
+    drawCart(ctx, !!(st.cams.cam1.anomaly && st.cams.cam1.anomaly.typeId === 'cart'), t, mini);
+
+    // 손님
+    if (st.customer) drawCam1Customer(ctx, st.customer, t, mini);
+
+    // 하단 안개
+    const fg = ctx.createLinearGradient(0, 540, 0, 600);
+    fg.addColorStop(0, 'rgba(20,30,42,0)');
+    fg.addColorStop(1, 'rgba(20,30,42,0.55)');
+    ctx.fillStyle = fg;
+    ctx.fillRect(0, 540, 960, 60);
+  }
+
+  /* ---------------- CAM 2 · 냉장고 코너 ---------------- */
+  function drawFootprints(ctx, t) {
+    for (let i = 0; i < 8; i++) {
+      const p = i / 7;
+      const x = 244 + p * 212 + (i % 2 ? 15 : -15);
+      const y = 482 + p * 116;
+      const a = 0.34 + 0.14 * Math.sin(t * 2 + i * 0.9);
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(-0.34 + (i % 2 ? 0.1 : -0.1));
+      ellipse(ctx, 0, 1, 6, 14, 'rgba(40,70,90,0.35)');
+      ellipse(ctx, 0, 0, 10, 20, 'rgba(190,225,245,' + a + ')');
+      ellipse(ctx, 0, -22, 8, 9, 'rgba(190,225,245,' + (a * 0.9) + ')');
+      ellipse(ctx, 0, -1, 6, 13, 'rgba(50,85,105,0.4)');
+      ctx.restore();
+    }
+  }
+
+  function drawCam2(ctx, st, now, mini) {
+    const t = now / 1000;
+    const anom = st.cams.cam2.anomaly ? st.cams.cam2.anomaly.typeId : null;
+    let g = ctx.createLinearGradient(0, 0, 0, 600);
+    g.addColorStop(0, '#08111a');
+    g.addColorStop(0.5, '#0c1a24');
+    g.addColorStop(1, '#070d13');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 960, 600);
+    // 천장
+    ctx.fillStyle = '#050b11';
+    ctx.fillRect(0, 0, 960, 96);
+    fillRR(ctx, 388, 30, 184, 12, 4, 'rgba(190,230,255,' + (0.62 + 0.14 * Math.sin(t * 3.1)) + ')');
+    glow(ctx, 480, 60, 270, '150,210,240', 0.15);
+    // 좌우 벽
+    ctx.fillStyle = '#070f16';
+    ctx.fillRect(0, 96, 140, 374);
+    ctx.fillRect(820, 96, 140, 374);
+    // 바닥
+    g = ctx.createLinearGradient(0, 470, 0, 600);
+    g.addColorStop(0, '#17242f');
+    g.addColorStop(1, '#080e14');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 470, 960, 130);
+    // 바닥 타일
+    ctx.strokeStyle = 'rgba(150,190,220,0.10)';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    for (let i = 0; i < 5; i++) {
+      const y = 486 + i * 26;
+      ctx.moveTo(0, y); ctx.lineTo(960, y);
+    }
+    for (let i = 0; i < 9; i++) {
+      const x = 100 + i * 95;
+      ctx.moveTo(x, 470); ctx.lineTo(x + (x - 480) * 0.25, 600);
+    }
+    ctx.stroke();
+    // 가격대 표시등
+    for (let u = 0; u < 4; u++) {
+      const rx = 150 + u * 168 + 79;
+      if (anom === 'fridge_open' && u === 2) continue;
+      const rg = ctx.createLinearGradient(0, 470, 0, 600);
+      rg.addColorStop(0, 'rgba(150,210,240,0.16)');
+      rg.addColorStop(1, 'rgba(150,210,240,0)');
+      ctx.fillStyle = rg;
+      ctx.fillRect(rx - 60, 470, 120, 130);
+    }
+    // 젖은 발자국 (바닥 위에)
+    if (anom === 'footprints') drawFootprints(ctx, t);
+
+    // 냉장고 4대
+    for (let u = 0; u < 4; u++) {
+      const x0 = 150 + u * 168, w = 158, y0 = 118, h = 352;
+      fillRR(ctx, x0, y0, w, h, 8, '#1a2832');
+      strokeRR(ctx, x0, y0, w, h, 8, 'rgba(130,180,210,0.28)', 2);
+      const open = anom === 'fridge_open' && u === 2;
+      const gx = x0 + 10, gy = y0 + 14, gw = w - 20, gh = 282;
+      if (!open) {
+        const ig = ctx.createLinearGradient(0, gy, 0, gy + gh);
+        ig.addColorStop(0, '#bfe3f3');
+        ig.addColorStop(0.45, '#7fb0c8');
+        ig.addColorStop(1, '#42657a');
+        ctx.fillStyle = ig;
+        ctx.fillRect(gx, gy, gw, gh);
+        for (let r = 0; r < 4; r++) {
+          const ry = gy + 10 + r * 70;
+          ctx.fillStyle = 'rgba(20,40,55,0.55)';
+          ctx.fillRect(gx, ry + 62, gw, 4);
+          for (let c = 0; c < 5; c++) {
+            const p = FRIDGE_PRODUCTS[u][r][c];
+            fillRR(ctx, gx + 5 + c * 26, ry + 62 - p.h, 21, p.h, 3, p.c);
+            ctx.fillStyle = 'rgba(255,255,255,0.35)';
+            ctx.fillRect(gx + 8 + c * 26, ry + 62 - p.h * 0.55, 14, Math.max(2, p.h * 0.16));
+          }
+        }
+        ctx.fillStyle = 'rgba(220,245,255,0.10)';
+        ctx.beginPath();
+        ctx.moveTo(gx, gy); ctx.lineTo(gx + gw * 0.4, gy); ctx.lineTo(gx + gw * 0.15, gy + gh); ctx.lineTo(gx, gy + gh);
+        ctx.closePath();
+        ctx.fill();
+        fillRR(ctx, gx + 6, gy + 96, 7, 104, 3, '#d7e3ea');
+      } else {
+        // 열린 냉장고: 내부 어둠
+        ctx.fillStyle = '#03070a';
+        ctx.fillRect(gx, gy, gw, gh);
+        // 안쪽 어둠 속 인영
+        const sx = gx + gw * 0.56;
+        ellipse(ctx, sx, gy + 156, 30, 40, '#111c21');
+        circle(ctx, sx, gy + 100, 23, '#0f181c');
+        ellipse(ctx, sx, gy + 102, 13, 16, '#c8d3d3');
+        circle(ctx, sx - 5, gy + 100, 2.2, '#0a1013');
+        circle(ctx, sx + 5, gy + 100, 2.2, '#0a1013');
+        // 열린 문짝
+        ctx.save();
+        ctx.translate(gx, gy);
+        ctx.rotate(-0.06);
+        fillRR(ctx, -gw * 0.88, 2, gw * 0.88, gh - 4, 6, 'rgba(30,48,62,0.96)');
+        strokeRR(ctx, -gw * 0.88, 2, gw * 0.88, gh - 4, 6, 'rgba(150,200,230,0.5)', 3);
+        ctx.fillStyle = 'rgba(140,190,220,0.22)';
+        ctx.fillRect(-gw * 0.88 + 10, 12, gw * 0.88 - 20, gh - 26);
+        fillRR(ctx, -gw * 0.88 + 12, 100, 6, 92, 3, '#d7e3ea');
+        ctx.restore();
+        // 냉기
+        for (let i = 0; i < 6; i++) {
+          const ph = ((t * 0.32 + i * 0.19) % 1);
+          const mx = gx + gw * 0.15 + ((i * 37) % (gw * 0.7)) - ph * 36;
+          const my = gy + gh + 4 + ph * 74;
+          ellipse(ctx, mx, my, 42 + ph * 42, 14 + ph * 10, 'rgba(200,235,250,' + (0.17 * (1 - ph)) + ')');
+        }
+      }
+      // 아래 통풍구 패널
+      fillRR(ctx, x0 + 8, y0 + 306, w - 16, 38, 4, '#101b23');
+      ctx.fillStyle = 'rgba(0,0,0,0.5)';
+      for (let k = 0; k < 5; k++) ctx.fillRect(x0 + 18, y0 + 314 + k * 5, w - 36, 2);
+      ctx.fillStyle = 'rgba(240,245,250,0.55)';
+      ctx.fillRect(x0 + 20, y0 + 298, 34, 8);
+      ctx.fillRect(x0 + 112, y0 + 298, 28, 8);
+    }
+    glow(ctx, 480, 520, 320, '140,200,235', 0.1);
+  }
+
+  /* ---------------- CAM 3 · 창고 뒤 ---------------- */
+  function drawStorageShelf(ctx, x, y, w, h, anom) {
+    // 기둥
+    ctx.fillStyle = '#2a363d';
+    ctx.fillRect(x, y, 8, h);
+    ctx.fillRect(x + w - 8, y, 8, h);
+    // 선반 4단 (위→아래)
+    const boards = [y + 78, y + 162, y + 246, y + 330];
+    for (let r = 0; r < 4; r++) {
+      const by = boards[r];
+      ctx.fillStyle = '#33424a';
+      ctx.fillRect(x + 4, by, w - 8, 8);
+      ctx.fillStyle = 'rgba(255,255,255,0.08)';
+      ctx.fillRect(x + 4, by, w - 8, 2);
+      for (let i = 0; i < SHELF_BOXES[r].length; i++) {
+        const b = SHELF_BOXES[r][i];
+        if (anom && (r === 1 || r === 2) && b.x + b.w > 236 && b.x < 338) continue;
+        const bw = b.w, bh = b.h * (0.86 + (r % 2) * 0.06);
+        const tone = ['#7a5b3c', '#6b4e33', '#86653f', '#5e442d'][Math.floor(b.tone * 4) % 4];
+        fillRR(ctx, b.x, by - bh, bw, bh, 2, tone);
+        ctx.fillStyle = 'rgba(255,255,255,0.07)';
+        ctx.fillRect(b.x + 2, by - bh + 2, bw - 4, 3);
+        if (b.tape) {
+          ctx.fillStyle = 'rgba(214,196,150,0.5)';
+          ctx.fillRect(b.x + bw * 0.42, by - bh, bw * 0.16, bh);
+        }
+        ctx.fillStyle = 'rgba(0,0,0,0.22)';
+        ctx.fillRect(b.x + bw - 8, by - bh, 8, bh);
+        // 송장 스티커
+        ctx.fillStyle = 'rgba(235,235,225,0.5)';
+        ctx.fillRect(b.x + 4, by - bh + 8, 12, 8);
+      }
+    }
+    if (anom) {
+      // 박스 사이 웅크린 그림자
+      const cx = 286;
+      ctx.fillStyle = '#080c0e';
+      ellipse(ctx, cx, 396, 44, 46, '#080c0e');
+      circle(ctx, cx, 344, 19, '#080c0e');
+      // 무릎/팔 실루엣
+      ellipse(ctx, cx - 30, 414, 22, 26, '#080c0e');
+      ellipse(ctx, cx + 30, 414, 22, 26, '#080c0e');
+      // 희미한 두 눈
+      const blink = Math.sin(ctx._t || 0);
+      const eyeA = 0.55 + 0.3 * Math.sin((ctx._t || 0) * 1.4);
+      circle(ctx, cx - 7, 344, 3, 'rgba(214,228,228,' + eyeA + ')');
+      circle(ctx, cx + 7, 344, 3, 'rgba(214,228,228,' + eyeA + ')');
+      // 앞을 가리는 박스
+      fillRR(ctx, 252, 386, 68, 44, 2, '#74583a');
+      ctx.fillStyle = 'rgba(214,196,150,0.5)';
+      ctx.fillRect(280, 386, 12, 44);
+      ctx.fillStyle = 'rgba(0,0,0,0.22)';
+      ctx.fillRect(312, 386, 8, 44);
+      // 바닥에 떨어진 박스
+      ctx.save();
+      ctx.translate(366, 500);
+      ctx.rotate(0.32);
+      fillRR(ctx, -34, -20, 68, 40, 3, '#6b4e33');
+      ctx.fillStyle = 'rgba(214,196,150,0.45)';
+      ctx.fillRect(-6, -20, 12, 40);
+      ctx.restore();
+      // 없어진 자리 먼지
+      ctx.strokeStyle = 'rgba(200,210,205,0.14)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(240, 332); ctx.lineTo(238, 420);
+      ctx.moveTo(336, 330); ctx.lineTo(338, 420);
+      ctx.stroke();
+    }
+  }
+
+  function drawBoxStack(ctx, x, y, w, h) {
+    const boxes = [
+      [x, y + h - 64, w, 64, '#6b4e33'],
+      [x + 6, y + h - 120, w - 12, 58, '#7a5b3c'],
+      [x + 16, y + h - 168, w - 34, 50, '#5e442d'],
+      [x + w - 34, y + h - 96, 34, 34, '#86653f'],
+    ];
+    for (let i = 0; i < boxes.length; i++) {
+      const b = boxes[i];
+      fillRR(ctx, b[0], b[1], b[2], b[3], 2, b[4]);
+      ctx.fillStyle = 'rgba(255,255,255,0.06)';
+      ctx.fillRect(b[0] + 2, b[1] + 2, b[2] - 4, 3);
+      ctx.fillStyle = 'rgba(214,196,150,0.42)';
+      ctx.fillRect(b[0] + b[2] / 2 - 5, b[1], 10, b[3]);
+      ctx.fillStyle = 'rgba(0,0,0,0.22)';
+      ctx.fillRect(b[0] + b[2] - 7, b[1], 7, b[3]);
+      ctx.fillStyle = 'rgba(235,235,225,0.42)';
+      ctx.fillRect(b[0] + 5, b[1] + 7, 14, 9);
+    }
+  }
+
+  function drawBackDoor(ctx, anom, t) {
+    fillRR(ctx, 550, 170, 186, 306, 4, '#1c2529');
+    if (!anom) {
+      fillRR(ctx, 560, 180, 166, 288, 3, '#37434a');
+      strokeRR(ctx, 572, 194, 142, 118, 3, 'rgba(0,0,0,0.35)', 3);
+      strokeRR(ctx, 572, 326, 142, 128, 3, 'rgba(0,0,0,0.35)', 3);
+      fillRR(ctx, 568, 300, 150, 14, 5, '#8d9aa3');
+      fillRR(ctx, 612, 208, 62, 26, 4, '#cfc59f');
+      ctx.fillStyle = '#2b2a20';
+      ctx.font = font(16, 900);
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('창고', 643, 222);
+      fillRR(ctx, 700, 318, 10, 40, 4, '#20282d');
+    } else {
+      // 어두운 문틈
+      ctx.fillStyle = '#010203';
+      ctx.fillRect(560, 180, 166, 288);
+      // 안쪽으로 열린 문짝
+      ctx.beginPath();
+      ctx.moveTo(560, 180); ctx.lineTo(664, 190); ctx.lineTo(664, 462); ctx.lineTo(560, 468);
+      ctx.closePath();
+      ctx.fillStyle = '#37434a';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(0,0,0,0.4)';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+      // 문틈 어둠
+      ctx.fillStyle = '#010203';
+      ctx.fillRect(664, 180, 62, 288);
+      // 창백한 손가락 네 개
+      const flex = Math.sin(t * 1.4) * 3;
+      for (let i = 0; i < 4; i++) {
+        const fy = 302 + i * 21;
+        ctx.save();
+        ctx.translate(664, fy);
+        ctx.rotate(-0.06 + 0.03 * i + flex * 0.01);
+        fillRR(ctx, -7, 0, 34, 13, 6, '#d6d0c2');
+        fillRR(ctx, -7, 0, 34, 5, 3, 'rgba(255,255,255,0.32)');
+        ctx.restore();
+      }
+      // 문틈 속의 두 점
+      const blink = Math.sin(t * 0.9) > -0.75 ? 0.75 : 0.1;
+      circle(ctx, 698, 246, 4.5, 'rgba(214,225,225,' + blink + ')');
+      circle(ctx, 714, 246, 4.5, 'rgba(214,225,225,' + blink + ')');
+      // 안쪽 푸시바 일부
+      fillRR(ctx, 566, 300, 92, 12, 4, '#8d9aa3');
+    }
+  }
+
+  function drawCam3(ctx, st, now, mini) {
+    const t = now / 1000;
+    const anom = st.cams.cam3.anomaly ? st.cams.cam3.anomaly.typeId : null;
+    let g = ctx.createLinearGradient(0, 0, 0, 600);
+    g.addColorStop(0, '#0a1013');
+    g.addColorStop(0.6, '#121a1d');
+    g.addColorStop(1, '#070b0d');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 960, 600);
+    // 콘크리트 벽 줄눈
+    ctx.strokeStyle = 'rgba(200,220,220,0.045)';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    for (let y = 110; y < 470; y += 48) { ctx.moveTo(0, y); ctx.lineTo(960, y); }
+    for (let r = 0; r < 8; r++) {
+      for (let x = 20 + (r % 2) * 70; x < 960; x += 140) {
+        ctx.moveTo(x, 110 + r * 48); ctx.lineTo(x, 158 + r * 48);
+      }
+    }
+    ctx.stroke();
+    // 천장
+    ctx.fillStyle = '#04080a';
+    ctx.fillRect(0, 0, 960, 86);
+    // 전구
+    ctx.strokeStyle = '#1d262a';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(480, 84);
+    ctx.lineTo(480, 118);
+    ctx.stroke();
+    const flick = (Math.sin(t * 9.0) > 0.93 ? 0.35 : 1) * (0.9 + 0.1 * Math.sin(t * 2.3));
+    glow(ctx, 480, 128, 190, '255,205,130', 0.34 * flick);
+    circle(ctx, 480, 126, 9, 'rgba(255,226,170,' + (0.55 + 0.45 * flick) + ')');
+    // 바닥
+    g = ctx.createLinearGradient(0, 468, 0, 600);
+    g.addColorStop(0, '#1b2429');
+    g.addColorStop(1, '#090d10');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 468, 960, 132);
+    ctx.fillStyle = 'rgba(230,190,60,0.2)';
+    ctx.fillRect(0, 540, 960, 9);
+    ellipse(ctx, 480, 544, 230, 38, 'rgba(255,205,130,' + (0.08 * flick) + ')');
+
+    // 왼쪽 철제 선반 (130..392)
+    ctx._t = t;
+    drawStorageShelf(ctx, 130, 168, 262, 340, anom === 'boxes');
+    // 오른쪽 박스 더미
+    drawBoxStack(ctx, 736, 330, 104, 186);
+    // 창고 철문
+    drawBackDoor(ctx, anom === 'backdoor', t);
+    // 바닥 그림자 / 먼지
+    ellipse(ctx, 480, 512, 130, 14, 'rgba(0,0,0,0.25)');
+    ellipse(ctx, 230, 520, 120, 14, 'rgba(0,0,0,0.3)');
+    ellipse(ctx, 790, 520, 60, 10, 'rgba(0,0,0,0.3)');
+  }
+
+  /* ---------------- CAM 4 · 골목길 ---------------- */
+  function drawCam4(ctx, st, now, mini) {
+    const t = now / 1000;
+    const anom = st.cams.cam4.anomaly ? st.cams.cam4.anomaly.typeId : null;
+    ctx.fillStyle = '#04070a';
+    ctx.fillRect(0, 0, 960, 600);
+
+    // 먼 끝 안개
+    let g = ctx.createLinearGradient(0, 160, 0, 460);
+    g.addColorStop(0, '#0a131c');
+    g.addColorStop(1, '#05080c');
+    ctx.fillStyle = g;
+    ctx.fillRect(420, 140, 250, 340);
+    glow(ctx, 540, 300, 96, '160,190,215', 0.16);
+    circle(ctx, 540, 292, 5, 'rgba(190,215,235,0.5)');
+
+    // 왼쪽 담벼락
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(60, 0); ctx.lineTo(468, 238); ctx.lineTo(468, 432); ctx.lineTo(60, 640);
+    ctx.closePath();
+    ctx.clip();
+    ctx.fillStyle = '#1c1413';
+    ctx.fillRect(60, 0, 420, 640);
+    for (let i = 0; i < BRICKS.length; i++) {
+      const b = BRICKS[i];
+      ctx.fillStyle = b.c;
+      ctx.fillRect(b.x, b.y, b.w, b.h);
+    }
+    ctx.strokeStyle = 'rgba(0,0,0,0.42)';
+    ctx.lineWidth = 3;
+    ctx.beginPath();
+    for (let r = 0; r <= 20; r++) { ctx.moveTo(60, r * 32); ctx.lineTo(480, r * 32); }
+    for (let r = 0; r < 20; r++) {
+      const off = (r % 2) * 42;
+      for (let c = -1; c < 7; c++) {
+        const x = 100 + off + c * 84;
+        ctx.moveTo(x, r * 32); ctx.lineTo(x, r * 32 + 28);
+      }
+    }
+    ctx.stroke();
+    // 담벼락 손 그림자 (이상)
+    if (anom === 'wallshade') {
+      const creep = Math.sin(t * 0.5) * 4;
+      ctx.save();
+      ctx.translate(246 + creep, 296);
+      ctx.fillStyle = 'rgba(3,4,7,0.78)';
+      // 손목 그림자
+      ctx.beginPath();
+      ctx.moveTo(-40, 60); ctx.lineTo(-96, 280); ctx.lineTo(20, 290); ctx.lineTo(38, 74);
+      ctx.closePath();
+      ctx.fill();
+      // 손바닥
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 58, 74, -0.12, 0, Math.PI * 2);
+      ctx.fill();
+      // 손가락 5개
+      const fingers = [[-46, -52, -1.98, 112, 24], [-14, -68, -1.62, 136, 26], [18, -64, -1.3, 120, 25], [46, -44, -1.0, 90, 22], [-62, 6, -2.42, 76, 22]];
+      for (let i = 0; i < fingers.length; i++) {
+        const f = fingers[i];
+        const wig = Math.sin(t * 1.3 + i * 1.1) * 0.07;
+        const len = f[3] + Math.sin(t * 1.1 + i) * 6;
+        ctx.save();
+        ctx.translate(f[0], f[1]);
+        ctx.rotate(f[2] + wig);
+        rrPath(ctx, -f[4] / 2, -len, f[4], len + 18, f[4] / 2);
+        ctx.fill();
+        ctx.restore();
+      }
+      ctx.restore();
+    }
+    ctx.restore();
+
+    // 오른쪽 벽 (매장 뒷벽)
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(900, 0); ctx.lineTo(600, 232); ctx.lineTo(600, 438); ctx.lineTo(900, 640);
+    ctx.closePath();
+    ctx.clip();
+    g = ctx.createLinearGradient(600, 0, 900, 0);
+    g.addColorStop(0, '#1a2630');
+    g.addColorStop(1, '#101820');
+    ctx.fillStyle = g;
+    ctx.fillRect(600, 0, 300, 640);
+    ctx.strokeStyle = 'rgba(0,0,0,0.3)';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    for (let x = 640; x < 900; x += 46) { ctx.moveTo(x, 0); ctx.lineTo(x, 640); }
+    ctx.stroke();
+    // 배관
+    fillRR(ctx, 790, 0, 12, 640, 4, '#2c3b47');
+    fillRR(ctx, 744, 180, 9, 460, 4, '#26333d');
+    for (let y = 160; y < 620; y += 90) fillRR(ctx, 784, y, 24, 8, 3, '#3d4e5c');
+    fillRR(ctx, 740, 260, 17, 8, 3, '#3d4e5c');
+    // 실외기
+    fillRR(ctx, 646, 292, 78, 58, 6, '#2b3944');
+    strokeRR(ctx, 646, 292, 78, 58, 6, 'rgba(150,190,215,0.25)', 2);
+    circle(ctx, 685, 321, 21, '#1a252e');
+    ctx.strokeStyle = '#44596a';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    for (let i = 0; i < 4; i++) {
+      ctx.moveTo(685 - 18, 321 - 18 + i * 12);
+      ctx.lineTo(685 + 18, 321 - 18 + i * 12);
+    }
+    ctx.stroke();
+    // 벽등
+    fillRR(ctx, 636, 204, 40, 8, 3, '#3b4c59');
+    glow(ctx, 630, 224, 110, '255,205,120', 0.36 + 0.08 * Math.sin(t * 7.3));
+    circle(ctx, 630, 222, 7, '#ffe3ad');
+    ctx.restore();
+
+    // 바닥
+    ctx.beginPath();
+    ctx.moveTo(60, 640);
+    ctx.lineTo(468, 432);
+    ctx.lineTo(600, 438);
+    ctx.lineTo(900, 640);
+    ctx.closePath();
+    g = ctx.createLinearGradient(0, 430, 0, 600);
+    g.addColorStop(0, '#131b22');
+    g.addColorStop(1, '#070b0f');
+    ctx.fillStyle = g;
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(150,180,200,0.10)';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(534, 435); ctx.lineTo(520, 600);
+    ctx.moveTo(500, 470); ctx.lineTo(140, 600);
+    ctx.moveTo(580, 470); ctx.lineTo(860, 600);
+    ctx.stroke();
+    // 물웅덩이
+    ellipse(ctx, 560, 540, 90, 14, 'rgba(150,190,215,0.10)');
+    ellipse(ctx, 430, 520, 46, 8, 'rgba(150,190,215,0.08)');
+    ellipse(ctx, 660, 560, 60, 10, 'rgba(150,190,215,0.08)');
+
+    // 쓰레기통 뒤 인영 (이상) — 쓰레기통보다 먼저 그려서 아래가 가려지게
+    if (anom === 'figure') {
+      const cx = 296;
+      const tilt = Math.sin(t * 0.45) * 0.2;
+      const bob = Math.sin(t * 0.9) * 3;
+      ctx.save();
+      ctx.translate(cx, bob);
+      ctx.fillStyle = '#04070a';
+      // 몸통
+      ctx.beginPath();
+      ctx.moveTo(-54, 420);
+      ctx.quadraticCurveTo(-62, 330, -44, 304);
+      ctx.quadraticCurveTo(0, 282, 44, 304);
+      ctx.quadraticCurveTo(62, 330, 54, 420);
+      ctx.closePath();
+      ctx.fill();
+      // 긴 팔
+      const sw = Math.sin(t * 0.8) * 4;
+      ctx.strokeStyle = '#04070a';
+      ctx.lineWidth = 13;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(-46, 314);
+      ctx.quadraticCurveTo(-66 + sw, 360, -60 + sw, 424);
+      ctx.moveTo(46, 314);
+      ctx.quadraticCurveTo(66 - sw, 360, 60 - sw, 424);
+      ctx.stroke();
+      // 고개 기울임
+      ctx.save();
+      ctx.translate(0, 268);
+      ctx.rotate(tilt);
+      ctx.beginPath();
+      ctx.ellipse(0, -26, 27, 34, 0, 0, Math.PI * 2);
+      ctx.fill();
+      // 희미한 눈
+      const blink = Math.sin(t * 1.05) > -0.82 ? 1 : 0.1;
+      circle(ctx, -10, -30, 3.6, 'rgba(210,224,226,' + (0.72 * blink) + ')');
+      circle(ctx, 10, -30, 3.6, 'rgba(210,224,226,' + (0.72 * blink) + ')');
+      ctx.restore();
+      ctx.restore();
+    }
+
+    // 쓰레기통 (원근감 있게)
+    ellipse(ctx, 286, 534, 120, 20, 'rgba(0,0,0,0.4)');
+    ctx.beginPath();
+    ctx.moveTo(176, 404);
+    ctx.lineTo(392, 358);
+    ctx.lineTo(392, 486);
+    ctx.lineTo(176, 548);
+    ctx.closePath();
+    g = ctx.createLinearGradient(176, 360, 392, 540);
+    g.addColorStop(0, '#283f36');
+    g.addColorStop(1, '#12201a');
+    ctx.fillStyle = g;
+    ctx.fill();
+    // 앞면 골격
+    ctx.strokeStyle = 'rgba(0,0,0,0.34)';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(220, 394); ctx.lineTo(220, 535);
+    ctx.moveTo(284, 380); ctx.lineTo(284, 517);
+    ctx.moveTo(348, 366); ctx.lineTo(348, 499);
+    ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,0.05)';
+    ctx.beginPath();
+    ctx.moveTo(176, 404); ctx.lineTo(392, 358); ctx.lineTo(392, 372); ctx.lineTo(176, 420);
+    ctx.closePath();
+    ctx.fill();
+    // 뚜껑
+    ctx.beginPath();
+    ctx.moveTo(166, 378);
+    ctx.lineTo(398, 330);
+    ctx.lineTo(402, 350);
+    ctx.lineTo(172, 404);
+    ctx.closePath();
+    ctx.fillStyle = '#34564a';
+    ctx.fill();
+    fillRR(ctx, 258, 348, 34, 8, 4, '#1a2b24');
+    // 바퀴
+    circle(ctx, 196, 552, 12, '#0a0d10');
+    circle(ctx, 196, 552, 5, '#77838b');
+    circle(ctx, 372, 500, 11, '#0a0d10');
+    circle(ctx, 372, 500, 4.5, '#77838b');
+    // 쓰레기봉투
+    ellipse(ctx, 420, 512, 26, 18, '#0d1218');
+    ellipse(ctx, 444, 520, 20, 15, '#10161d');
+    // 플라스틱 상자 (오른쪽)
+    drawCrate(ctx, 742, 536, 84, 40, '#2f4d6e');
+    drawCrate(ctx, 750, 498, 70, 38, '#584534');
+    drawCrate(ctx, 756, 462, 58, 36, '#2f4d6e');
+
+    // 낮게 깔린 안개
+    for (let i = 0; i < 3; i++) {
+      const ox = ((t * 14 + i * 150) % 500) - 120;
+      ellipse(ctx, 470 + Math.sin(t * 0.2 + i) * 30 + ox * 0.2, 566 - i * 14, 240, 26, 'rgba(150,180,205,0.045)');
+    }
+  }
+
+  function drawCrate(ctx, x, y, w, h, color) {
+    fillRR(ctx, x, y, w, h, 4, color);
+    strokeRR(ctx, x, y, w, h, 4, 'rgba(0,0,0,0.35)', 2);
+    ctx.fillStyle = 'rgba(0,0,0,0.28)';
+    for (let i = 0; i < 4; i++) ctx.fillRect(x + 8 + i * (w - 16) / 4 + 2, y + 6, 5, h - 12);
+    ctx.fillStyle = 'rgba(255,255,255,0.1)';
+    ctx.fillRect(x + 3, y + 3, w - 6, 3);
+  }
+
+  /* ---------------- 신호 없음 ---------------- */
+  function drawNoSignal(ctx, now, mini) {
+    ctx.fillStyle = '#030507';
+    ctx.fillRect(0, 0, 960, 600);
+    let s = (Math.floor(now / 90) * 2654435761) >>> 0;
+    for (let i = 0; i < 220; i++) {
+      s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+      const x = (s >>> 8) % 960;
+      s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+      const y = (s >>> 8) % 600;
+      s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+      const rr = ((s >>> 14) % 40) + 4;
+      ctx.fillStyle = ((s >>> 20) & 1) ? 'rgba(255,255,255,0.07)' : 'rgba(0,0,0,0.5)';
+      ctx.fillRect(x, y, rr * 2, 3);
+    }
+    ctx.fillStyle = 'rgba(0,0,0,0.35)';
+    for (let y = 0; y < 600; y += 4) ctx.fillRect(0, y, 960, 1);
+    if (!mini) {
+      const flash = Math.sin(now / 260) > 0.3;
+      ctx.font = '900 46px ' + MONO;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillStyle = flash ? 'rgba(170,190,205,0.85)' : 'rgba(120,140,155,0.45)';
+      ctx.fillText('NO SIGNAL', 480, 286);
+      ctx.font = font(15, 700);
+      ctx.fillStyle = 'rgba(140,160,175,0.6)';
+      ctx.fillText('전원이 차단되었습니다 — 차단기를 올리세요', 480, 330);
+    } else {
+      ctx.fillStyle = 'rgba(120,140,155,0.5)';
+      ctx.fillRect(380, 272, 200, 40);
+    }
+  }
+
+  /* ---------------- 후처리 ---------------- */
+  function postFx(ctx, st, view, now, mini) {
+    if (view !== 'counter') {
+      if (!mini) {
+        // 주사선
+        ctx.fillStyle = 'rgba(0,0,0,0.10)';
+        for (let y = 0; y < 600; y += 4) ctx.fillRect(0, y, 960, 1);
+      }
+      // 어둠
+      ctx.fillStyle = 'rgba(2,5,10,0.24)';
+      ctx.fillRect(-200, -200, 1400, 1000);
+      // 야간투시 (본 화면만)
+      if (st.nightVision && !st.blackout && !mini) {
+        ctx.save();
+        ctx.globalCompositeOperation = 'multiply';
+        ctx.fillStyle = 'rgb(118,255,160)';
+        ctx.fillRect(-200, -200, 1400, 1000);
+        ctx.globalCompositeOperation = 'lighter';
+        ctx.fillStyle = 'rgba(0,110,55,0.20)';
+        ctx.fillRect(-200, -200, 1400, 1000);
+        ctx.restore();
+      }
+      if (!mini) {
+        // 정적 노이즈
+        let s = (Math.floor(now / 90) * 2654435761) >>> 0;
+        for (let i = 0; i < 60; i++) {
+          s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+          const x = (s >>> 8) % 960;
+          s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+          const y = (s >>> 8) % 600;
+          s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+          ctx.fillStyle = ((s >>> 20) & 1) ? 'rgba(255,255,255,0.07)' : 'rgba(0,0,0,0.22)';
+          ctx.fillRect(x, y, 3, 2);
+        }
+        // 가끔 지나가는 글리치 띠
+        const gl = Math.sin(now / 1700) * Math.sin(now / 530);
+        if (gl > 0.93) {
+          ctx.fillStyle = 'rgba(190,255,225,0.07)';
+          ctx.fillRect(0, (now / 7) % 600, 960, 16);
+        }
+        // 비네트
+        const vg = ctx.createRadialGradient(480, 300, 190, 480, 300, 640);
+        vg.addColorStop(0, 'rgba(0,0,0,0)');
+        vg.addColorStop(1, 'rgba(0,0,0,0.62)');
+        ctx.fillStyle = vg;
+        ctx.fillRect(-200, -200, 1400, 1000);
+      }
+      return;
+    }
+    // 카운터
+    if (st.blackout) {
+      ctx.fillStyle = 'rgba(2,4,8,0.84)';
+      ctx.fillRect(0, 0, 960, 600);
+      glow(ctx, 660, 128, 170, '255,42,52', 0.24 + 0.08 * Math.sin(now / 480));
+      glow(ctx, 480, 300, 300, '60,90,120', 0.06);
+    } else if (st.flashlight) {
+      ctx.fillStyle = 'rgba(3,6,12,0.06)';
+      ctx.fillRect(0, 0, 960, 600);
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      const lg = ctx.createRadialGradient(480, 590, 30, 480, 540, 620);
+      lg.addColorStop(0, 'rgba(255,232,180,0.26)');
+      lg.addColorStop(0.5, 'rgba(255,225,165,0.09)');
+      lg.addColorStop(1, 'rgba(255,225,165,0)');
+      ctx.fillStyle = lg;
+      ctx.fillRect(0, 0, 960, 600);
+      ctx.restore();
+    } else {
+      ctx.fillStyle = 'rgba(3,7,13,0.4)';
+      ctx.fillRect(0, 0, 960, 600);
+    }
+    if (!mini) {
+      const vg = ctx.createRadialGradient(480, 330, 210, 480, 330, 650);
+      vg.addColorStop(0, 'rgba(0,0,0,0)');
+      vg.addColorStop(1, 'rgba(0,0,0,0.55)');
+      ctx.fillStyle = vg;
+      ctx.fillRect(0, 0, 960, 600);
+    }
+  }
+
+  /* ---------------- 캔버스 준비 / 공개 API ---------------- */
+  function prep(canvas, dprCap) {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, dprCap || 2);
+    const w = Math.max(1, Math.round(rect.width * dpr));
+    const h = Math.max(1, Math.round(rect.height * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+    }
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalAlpha = 1;
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.shadowBlur = 0;
+    ctx.shadowColor = 'transparent';
+    ctx.lineCap = 'butt';
+    ctx.clearRect(0, 0, w, h);
+    const s = Math.max(w / W, h / H);
+    ctx.setTransform(s, 0, 0, s, (w - W * s) / 2, (h - H * s) / 2);
+    return { ctx: ctx, w: w, h: h };
+  }
+
+  function drawInto(ctx, st, view, now, mini) {
+    if (st.blackout && view !== 'counter') {
+      drawNoSignal(ctx, now, mini);
+      return;
+    }
+    if (view === 'counter') drawCounter(ctx, st, now, mini);
+    else if (view === 'cam1') drawCam1(ctx, st, now, mini);
+    else if (view === 'cam2') drawCam2(ctx, st, now, mini);
+    else if (view === 'cam3') drawCam3(ctx, st, now, mini);
+    else if (view === 'cam4') drawCam4(ctx, st, now, mini);
+    postFx(ctx, st, view, now, mini);
+  }
+
+  function drawView(canvas, st, now) {
+    updateAnim(st, now);
+    const p = prep(canvas, 2);
+    drawInto(p.ctx, st, st.view, now, false);
+  }
+
+  function drawThumb(canvas, st, cam, now) {
+    const p = prep(canvas, 1.5);
+    drawInto(p.ctx, st, cam, now, true);
+  }
+
+  const CTX = {
+    W: W, H: H,
+    drawView: drawView,
+    drawThumb: drawThumb,
+    getShutterPos: function () { return shutterPos; },
+    getLastNow: function () { return lastNow; }
+  };
+  if (typeof module === 'object' && module.exports) module.exports = CTX;
+  else (typeof window !== 'undefined' ? window : globalThis).MCRender = CTX;
+})();
+</script>
+<script id="mc-app">/* 새벽 3시의 편의점 — 앱 글루: DOM UI, 입력, Web Audio, 루프, 저장소 */
+(function () {
+  'use strict';
+
+  const E = window.MCEngine;
+  const R = window.MCRender;
+  const $ = function (id) { return document.getElementById(id); };
+  const qsa = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  const LS_CODEX = 'mc_codex_v1';
+  const LS_BEST = 'mc_best_v1';
+  const LS_MUTE = 'mc_mute_v1';
+
+  const params = new URLSearchParams(window.location.search);
+  const fixedSeed = params.has('seed') ? (parseInt(params.get('seed'), 10) >>> 0) : null;
+  let speed = params.has('speed') ? Math.max(0.25, Math.min(60, parseFloat(params.get('speed')) || 1)) : 1;
+
+  /* ---------------- 저장소 ---------------- */
+  function loadJSON(key, fallback) {
+    try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; } catch (e) { return fallback; }
+  }
+  function saveJSON(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* 사생활 보호 모드 등 */ }
+  }
+  const savedCodex = (function () {
+    const arr = loadJSON(LS_CODEX, []);
+    const map = {};
+    if (Array.isArray(arr)) arr.forEach(function (id) { if (E.ANOMALIES[id]) map[id] = true; });
+    return map;
+  })();
+  let savedBest = loadJSON(LS_BEST, null);
+  if (savedBest && !E.ENDINGS[savedBest.ending]) savedBest = null;
+  let muted = false;
+  try { muted = localStorage.getItem(LS_MUTE) === '1'; } catch (e) { /* ignore */ }
+
+  /* ---------------- DOM ---------------- */
+  const el = {
+    hud: $('hud'), clock: $('clock'), sanityMeter: $('sanityMeter'), sanityFill: $('sanityFill'), sanityVal: $('sanityVal'),
+    powerMeter: $('powerMeter'), powerFill: $('powerFill'), powerVal: $('powerVal'), revVal: $('revVal'), reportVal: $('reportVal'),
+    btnMute: $('btnMute'),
+    viewWrap: $('viewWrap'), view: $('view'), camLabel: $('camLabel'), camName: $('camName'), recBadge: $('recBadge'), recDot: $('recDot'), camTime: $('camTime'),
+    waitBox: $('waitBox'), waitWho: $('waitWho'), waitFill: $('waitFill'), waitSec: $('waitSec'), flashFx: $('flashFx'), toast: $('toast'),
+    scanPanel: $('scanPanel'), scanStep: $('scanStep'), scanEmoji: $('scanEmoji'), scanName: $('scanName'), scanPrice: $('scanPrice'),
+    scanBar: $('scanBar'), scanZone: $('scanZone'), scanCursor: $('scanCursor'), btnScan: $('btnScan'),
+    tabs: $('tabs'), tabButtons: null, thumbs: null,
+    btnNV: $('btnNV'), btnFlash: $('btnFlash'), btnShutter: $('btnShutter'), hintLine: $('hintLine'), actions: $('actions'),
+    btnServe: $('btnServe'), btnReport: $('btnReport'), btnBreaker: $('btnBreaker'), log: $('log'),
+    startScreen: $('startScreen'), bestLine: $('bestLine'), btnStart: $('btnStart'), btnOpenCodex: $('btnOpenCodex'), startCodexCount: $('startCodexCount'),
+    btnOpenRules: $('btnOpenRules'), rulesBox: $('rulesBox'),
+    endScreen: $('endScreen'), endTag: $('endTag'), endTitle: $('endTitle'), endSub: $('endSub'), endText: $('endText'),
+    endStats: $('endStats'), endManager: $('endManager'), endCodex: $('endCodex'), btnRetry: $('btnRetry'), btnEndCodex: $('btnEndCodex'), btnHome: $('btnHome'),
+    codexScreen: $('codexScreen'), codexCount: $('codexCount'), codexGrid: $('codexGrid'), btnCloseCodex: $('btnCloseCodex')
+  };
+  el.tabButtons = qsa('.tab', el.tabs);
+  el.thumbs = qsa('.thumb', el.tabs).map(function (c) { return { canvas: c, cam: c.dataset.cam }; });
+
+  /* ---------------- Web Audio (절차적 효과음) ---------------- */
+  const audio = (function () {
+    let ctx = null, master = null, started = false, noiseBuf = null;
+
+    function ensure() {
+      if (ctx) return ctx;
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      try { ctx = new AC(); } catch (e) { return null; }
+      master = ctx.createGain();
+      master.gain.value = muted ? 0 : 0.85;
+      master.connect(ctx.destination);
+      return ctx;
+    }
+    function resume() {
+      const c = ensure();
+      if (c && c.state === 'suspended') { try { c.resume(); } catch (e) { /* ignore */ } }
+    }
+    function setMuted(m) {
+      if (master && ctx) {
+        try { master.gain.setTargetAtTime(m ? 0 : 0.85, ctx.currentTime, 0.03); } catch (e) { master.gain.value = m ? 0 : 0.85; }
+      }
+    }
+    function getNoise() {
+      if (noiseBuf) return noiseBuf;
+      const c = ensure();
+      if (!c) return null;
+      const len = Math.floor(c.sampleRate * 1.5);
+      noiseBuf = c.createBuffer(1, len, c.sampleRate);
+      const d = noiseBuf.getChannelData(0);
+      for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
+      return noiseBuf;
+    }
+    function tone(freq, dur, type, vol, opt) {
+      const c = ensure();
+      if (!c || muted || c.state === 'closed') return;
+      opt = opt || {};
+      const t0 = c.currentTime + (opt.delay || 0);
+      const o = c.createOscillator();
+      o.type = type || 'sine';
+      o.frequency.setValueAtTime(Math.max(20, freq), t0);
+      if (opt.to) o.frequency.exponentialRampToValueAtTime(Math.max(20, opt.to), t0 + dur);
+      const g = c.createGain();
+      const v = Math.max(0.0002, vol || 0.12);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(v, t0 + Math.min(0.02, dur * 0.25));
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      if (opt.lp) {
+        const f = c.createBiquadFilter();
+        f.type = 'lowpass';
+        f.frequency.value = opt.lp;
+        o.connect(f);
+        f.connect(g);
+      } else {
+        o.connect(g);
+      }
+      g.connect(master);
+      o.start(t0);
+      o.stop(t0 + dur + 0.06);
+    }
+    function noise(dur, vol, ftype, freq, opt) {
+      const c = ensure();
+      if (!c || muted || c.state === 'closed') return;
+      opt = opt || {};
+      const buf = getNoise();
+      if (!buf) return;
+      const t0 = c.currentTime + (opt.delay || 0);
+      const src = c.createBufferSource();
+      src.buffer = buf;
+      src.loop = true;
+      const f = c.createBiquadFilter();
+      f.type = ftype || 'bandpass';
+      f.frequency.setValueAtTime(Math.max(30, freq || 800), t0);
+      if (opt.to) f.frequency.exponentialRampToValueAtTime(Math.max(30, opt.to), t0 + dur);
+      f.Q.value = opt.q || 0.8;
+      const g = c.createGain();
+      const v = Math.max(0.0002, vol || 0.12);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(v, t0 + Math.min(opt.attack || 0.02, dur * 0.3));
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      src.connect(f);
+      f.connect(g);
+      g.connect(master);
+      src.start(t0);
+      src.stop(t0 + dur + 0.05);
+    }
+    function startAmbient() {
+      const c = ensure();
+      if (!c || started) return;
+      started = true;
+      // 낮은 드론 (편의점 냉장고·모니터 소음)
+      const g = c.createGain();
+      g.gain.value = 0.055;
+      g.connect(master);
+      const f = c.createBiquadFilter();
+      f.type = 'lowpass';
+      f.frequency.value = 190;
+      f.connect(g);
+      const o1 = c.createOscillator(); o1.type = 'triangle'; o1.frequency.value = 55; o1.connect(f); o1.start();
+      const o2 = c.createOscillator(); o2.type = 'sine'; o2.frequency.value = 55.7; o2.connect(f); o2.start();
+      const o3 = c.createOscillator(); o3.type = 'sine'; o3.frequency.value = 82.4;
+      const g3 = c.createGain(); g3.gain.value = 0.25; o3.connect(g3); g3.connect(f); o3.start();
+      const lfo = c.createOscillator(); lfo.frequency.value = 0.08;
+      const lg = c.createGain(); lg.gain.value = 0.02; lfo.connect(lg); lg.connect(g.gain); lfo.start();
+      const buf = getNoise();
+      if (buf) {
+        const src = c.createBufferSource(); src.buffer = buf; src.loop = true;
+        const nf = c.createBiquadFilter(); nf.type = 'bandpass'; nf.frequency.value = 420; nf.Q.value = 0.5;
+        const ng = c.createGain(); ng.gain.value = 0.026; src.connect(nf); nf.connect(ng); ng.connect(master); src.start();
+      }
+    }
+    const sfx = {
+      start: function () { tone(392, 0.5, 'triangle', 0.13, { to: 261 }); noise(0.6, 0.07, 'lowpass', 300); },
+      doorBell: function () { tone(1318, 0.45, 'sine', 0.18); tone(1046, 0.6, 'sine', 0.15, { delay: 0.17 }); },
+      whisper: function () { noise(0.9, 0.09, 'bandpass', 1900, { q: 2.5, attack: 0.3 }); tone(196, 0.8, 'sine', 0.045, { to: 174, lp: 420 }); },
+      scanOpen: function () { tone(880, 0.06, 'square', 0.055); noise(0.04, 0.05, 'highpass', 2400); },
+      beep: function () { tone(1480, 0.07, 'square', 0.065); },
+      buzz: function () { tone(150, 0.2, 'sawtooth', 0.085, { to: 96, lp: 600 }); },
+      scanDone: function () { tone(1046, 0.09, 'triangle', 0.11); tone(1318, 0.14, 'triangle', 0.11, { delay: 0.09 }); },
+      switch: function () { noise(0.035, 0.07, 'highpass', 2800); },
+      shutter: function () { noise(0.5, 0.18, 'bandpass', 700, { to: 260, q: 1.2 }); tone(68, 0.5, 'square', 0.11, { lp: 220 }); },
+      success: function () { tone(659, 0.14, 'triangle', 0.13); tone(880, 0.2, 'triangle', 0.13, { delay: 0.11 }); tone(1046, 0.26, 'triangle', 0.1, { delay: 0.22 }); },
+      wrong: function () { tone(165, 0.3, 'sawtooth', 0.11, { to: 110, lp: 700 }); tone(123, 0.42, 'sawtooth', 0.1, { delay: 0.14, to: 82, lp: 600 }); noise(0.3, 0.1, 'lowpass', 400); },
+      missed: function () { tone(98, 0.7, 'sine', 0.18, { to: 49, lp: 300 }); noise(0.5, 0.09, 'lowpass', 260); },
+      hour: function () { tone(523, 0.7, 'sine', 0.1); tone(784, 0.9, 'sine', 0.065, { delay: 0.28 }); },
+      blackout: function () { noise(0.7, 0.2, 'lowpass', 500, { to: 90 }); tone(60, 0.9, 'sine', 0.2, { to: 30 }); },
+      breaker: function () { noise(0.09, 0.18, 'highpass', 1600); tone(110, 0.22, 'square', 0.12, { lp: 500 }); },
+      heartbeat: function () { tone(58, 0.1, 'sine', 0.26); tone(50, 0.12, 'sine', 0.2, { delay: 0.15 }); },
+      ending: function (kind) {
+        if (kind === 'manager') {
+          tone(392, 0.5, 'triangle', 0.11); tone(523, 0.5, 'triangle', 0.11, { delay: 0.16 });
+          tone(659, 0.6, 'triangle', 0.11, { delay: 0.32 }); tone(784, 0.9, 'triangle', 0.11, { delay: 0.48 });
+        } else if (kind === 'missing') {
+          tone(110, 1.4, 'sawtooth', 0.1, { to: 62, lp: 420 }); tone(104, 1.4, 'sawtooth', 0.085, { to: 55, delay: 0.1, lp: 380 });
+          noise(1.6, 0.09, 'lowpass', 240, { attack: 0.5 });
+        } else {
+          tone(262, 0.7, 'triangle', 0.11); tone(330, 0.7, 'triangle', 0.09, { delay: 0.14 }); tone(392, 0.9, 'triangle', 0.09, { delay: 0.28 });
+        }
+      }
+    };
+    return { resume: resume, setMuted: setMuted, startAmbient: startAmbient, sfx: sfx };
+  })();
+
+  /* ---------------- 상태 ---------------- */
+  let game = null;
+  let running = false;
+  let endShown = false;
+  let endTimer = null;
+  let toastTimer = null;
+  let bannerTimer = null;
+  let bannerEl = null;
+  let lowSanityAt = 0;
+  let paused = false;
+  let lastRepLabel = '';
+  let lastHintKey = '';
+  let lastViewRender = 0;
+  let lastThumbRender = 0;
+  let lastTick = 0;
+
+  function fmt(n) { return Number(n || 0).toLocaleString('ko-KR'); }
+
+  function newSeed() {
+    if (fixedSeed != null) return fixedSeed;
+    return ((Date.now() ^ Math.floor(Math.random() * 0xffffffff)) >>> 0);
+  }
+  function newPreview() {
+    return E.createGame(newSeed());
+  }
+
+  /* ---------------- UI 피드백 ---------------- */
+  function toast(text, tone, ms) {
+    el.toast.textContent = text;
+    el.toast.className = 'show ' + (tone || 'info');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.toast.className = (tone || 'info'); }, ms || 2400);
+  }
+  function warnToast(msg) { audio.sfx.buzz(); toast(msg, 'warn', 1900); }
+
+  function flash(kind) {
+    el.flashFx.className = '';
+    void el.flashFx.offsetWidth;
+    el.flashFx.className = kind;
+    setTimeout(function () { if (el.flashFx.className === kind) el.flashFx.className = ''; }, 540);
+  }
+  function shake() {
+    el.viewWrap.classList.remove('shake');
+    void el.viewWrap.offsetWidth;
+    el.viewWrap.classList.add('shake');
+    setTimeout(function () { el.viewWrap.classList.remove('shake'); }, 430);
+  }
+  function showBanner(timeText, line) {
+    hideBanner();
+    bannerEl = document.createElement('div');
+    bannerEl.className = 'hour-banner';
+    const b = document.createElement('b');
+    b.textContent = timeText;
+    const sp = document.createElement('span');
+    sp.textContent = line || '';
+    bannerEl.appendChild(b);
+    bannerEl.appendChild(sp);
+    el.viewWrap.appendChild(bannerEl);
+    bannerTimer = setTimeout(hideBanner, 2750);
+  }
+  function hideBanner() {
+    clearTimeout(bannerTimer);
+    if (bannerEl && bannerEl.parentNode) bannerEl.parentNode.removeChild(bannerEl);
+    bannerEl = null;
+  }
+  function logLine(html, tone) {
+    const div = document.createElement('div');
+    div.className = 'log-line' + (tone ? ' ' + tone : '');
+    div.innerHTML = html;
+    el.log.insertBefore(div, el.log.firstChild);
+    while (el.log.children.length > 24) el.log.removeChild(el.log.lastChild);
+  }
+  function glitchTabs() {
+    qsa('.tab.cam', el.tabs).forEach(function (b) { b.classList.add('glitch'); });
+    setTimeout(function () { qsa('.tab.cam', el.tabs).forEach(function (b) { b.classList.remove('glitch'); }); }, 620);
+  }
+
+  /* ---------------- 이벤트 처리 ---------------- */
+  function handleEvent(ev) {
+    switch (ev.type) {
+      case 'customerArrive':
+        audio.sfx.doorBell();
+        logLine('🔔 <b>손님</b>이 들어오려 한다. 카운터에서 확인하자.', 'info');
+        toast('🔔 손님이 왔다 — 카운터 시야에서 확인하라', 'info', 1900);
+        break;
+      case 'envAppear':
+        audio.sfx.whisper();
+        glitchTabs();
+        logLine('📺 CCTV 화면이 잠깐 일그러졌다…', 'warn');
+        break;
+      case 'envMissed':
+        audio.sfx.missed();
+        flash('bad'); shake();
+        logLine('💀 <b>' + E.CAM_INFO[ev.cam].short + '</b> 이상 현상을 놓쳤다 — 정신력 −15', 'bad');
+        break;
+      case 'envReported':
+        audio.sfx.success(); flash('good');
+        logLine('✅ <b>' + E.CAM_INFO[ev.cam].short + '</b> 이상 현상 신고 — 「' + E.anomalyName(ev.typeId) + '」', 'good');
+        break;
+      case 'custRepelled':
+        audio.sfx.success(); flash('good');
+        logLine('✅ 이상 손님을 쫓아냈다 — 「' + E.anomalyName(ev.typeId) + '」', 'good');
+        break;
+      case 'wrongServe':
+        audio.sfx.wrong(); flash('bad'); shake();
+        logLine('💀 이상 손님을 계산대로 들였다 — 정신력 −25', 'bad');
+        break;
+      case 'falseReport':
+        audio.sfx.wrong(); flash('bad'); shake();
+        logLine(ev.where === 'customer' ? '❌ 평범한 손님을 신고했다 — 정신력 −12' : '❌ 헛신고를 했다 — 정신력 −8', 'bad');
+        break;
+      case 'custMissed':
+        audio.sfx.missed();
+        if (ev.anomaly) { flash('bad'); logLine('💀 이상 손님을 놓쳤다 — 정신력 −15', 'bad'); }
+        else logLine('🚶 손님이 기다리다 그냥 돌아갔다.', 'warn');
+        break;
+      case 'scanStart':
+        audio.sfx.scanOpen();
+        el.scanPanel.hidden = false;
+        el.scanBar.classList.remove('missflash', 'hitflash');
+        clearTimeout(toastTimer);
+        el.toast.className = 'info';
+        break;
+      case 'scanHit':
+        audio.sfx.beep();
+        el.scanBar.classList.remove('missflash');
+        el.scanBar.classList.add('hitflash');
+        setTimeout(function () { el.scanBar.classList.remove('hitflash'); }, 200);
+        logLine('삑! <b>' + ev.name + '</b> ₩' + fmt(ev.price) + ' 적립', 'good');
+        break;
+      case 'scanMiss':
+        audio.sfx.buzz();
+        el.scanBar.classList.add('missflash');
+        setTimeout(function () { el.scanBar.classList.remove('missflash'); }, 260);
+        logLine('삐- <b>' + ev.name + '</b> 인식 실패', 'warn');
+        break;
+      case 'scanEnd':
+        audio.sfx.scanDone();
+        el.scanPanel.hidden = true;
+        if (ev.earned > 0) {
+          toast('계산 완료 — ₩' + fmt(ev.earned) + ' 매출 적립 · 정신력 +4', 'good', 2200);
+          logLine('🧾 계산 완료 — ₩' + fmt(ev.earned) + ' 적립', 'good');
+        } else {
+          toast('계산 완료 — 인식된 상품이 없다… 정신력 +4', 'warn', 2200);
+          logLine('🧾 계산 완료 — 적립 없음', 'warn');
+        }
+        break;
+      case 'scanAbort':
+        audio.sfx.buzz();
+        el.scanPanel.hidden = true;
+        logLine('⚡ 정전으로 계산이 중단됐다.', 'bad');
+        break;
+      case 'needShutter':
+        audio.sfx.buzz();
+        break;
+      case 'toast':
+        toast(ev.text, ev.tone || 'info', 2500);
+        break;
+      case 'codex':
+        savedCodex[ev.id] = true;
+        saveJSON(LS_CODEX, Object.keys(savedCodex));
+        updateStartInfo();
+        logLine('📖 도감 등록 — 「' + E.anomalyName(ev.id) + '」', 'good');
+        break;
+      case 'view':
+        audio.sfx.switch();
+        break;
+      case 'nv':
+      case 'flash':
+        audio.sfx.switch();
+        break;
+      case 'shutter':
+        audio.sfx.shutter();
+        if (ev.locked) logLine('🚪 셔터를 잠갔다. (전력 소모 증가)', 'warn');
+        else if (!ev.auto) logLine('🚪 셔터를 열었다.', 'info');
+        break;
+      case 'hour':
+        audio.sfx.hour();
+        showBanner(ev.clock, ev.line);
+        logLine('🕐 <b>' + ev.clock + '</b> ' + ev.line, 'info');
+        break;
+      case 'blackout':
+        audio.sfx.blackout(); flash('bad'); shake();
+        logLine('⚡ <b>정전!</b> 매장이 암전됐다. 차단기를 올려라.', 'bad');
+        break;
+      case 'breaker':
+        audio.sfx.breaker(); flash('white');
+        logLine('⚡ 누전차단기를 올렸다. 전력 35%.', 'info');
+        break;
+      case 'ending':
+        onGameOver();
+        break;
+      default:
+        break;
+    }
+  }
+
+  function flushEvents() {
+    if (!game) return;
+    const evs = E.drainEvents(game);
+    for (let i = 0; i < evs.length; i++) handleEvent(evs[i]);
+  }
+
+  /* ---------------- 조작 액션 ---------------- */
+  function doView(v) {
+    if (!game || !running) return;
+    const r = E.setView(game, v);
+    if (!r.ok && r.msg) warnToast(r.msg);
+    flushEvents();
+    syncUI(true);
+  }
+  function doNV() {
+    if (!game || !running) return;
+    const r = E.toggleNightVision(game);
+    if (!r.ok && r.msg) warnToast(r.msg);
+    flushEvents();
+    syncUI(true);
+  }
+  function doFlash() {
+    if (!game || !running) return;
+    const r = E.toggleFlashlight(game);
+    if (!r.ok && r.msg) warnToast(r.msg);
+    flushEvents();
+    syncUI(true);
+  }
+  function doShutter() {
+    if (!game || !running) return;
+    const r = E.toggleShutter(game);
+    if (!r.ok && r.msg) warnToast(r.msg);
+    flushEvents();
+    syncUI(true);
+  }
+  function doServe() {
+    if (!game || !running) return;
+    if (game.scan) { doScan(); return; }
+    const r = E.startServe(game);
+    if (!r.ok && r.msg) warnToast(r.msg);
+    flushEvents();
+    if (game.over) onGameOver();
+    syncUI(true);
+  }
+  function doScan() {
+    if (!game || !running || !game.scan) return;
+    const r = E.scanPress(game);
+    if (!r.ok) return;
+    flushEvents();
+    syncUI(true);
+  }
+  function doReport() {
+    if (!game || !running) return;
+    const r = E.reportAnomaly(game);
+    if (!r.ok && r.msg) warnToast(r.msg);
+    flushEvents();
+    if (game.over) onGameOver();
+    syncUI(true);
+  }
+  function doBreaker() {
+    if (!game || !running) return;
+    const r = E.resetBreaker(game);
+    if (!r.ok && r.msg) warnToast(r.msg);
+    flushEvents();
+    syncUI(true);
+  }
+  function toggleMute() {
+    muted = !muted;
+    try { localStorage.setItem(LS_MUTE, muted ? '1' : '0'); } catch (e) { /* ignore */ }
+    audio.setMuted(muted);
+    updateMuteUi();
+  }
+  function updateMuteUi() {
+    el.btnMute.textContent = muted ? '🔇' : '🔊';
+    el.btnMute.classList.toggle('muted', muted);
+    el.btnMute.setAttribute('aria-label', muted ? '소리 켜기' : '소리 끄기');
+  }
+
+  /* ---------------- 화면 갱신 ---------------- */
+  function hintInfo() {
+    const isCounter = game.view === 'counter';
+    const c = game.customer;
+    if (game.over) return { text: '근무가 끝났다.', cls: '' };
+    if (game.blackout) return { text: '⚡ 정전! [차단기 리셋]을 눌러 전력을 되살려라. 그동안 정신력이 빠르게 줄어든다.', cls: 'danger' };
+    if (game.scan) return { text: '커서가 초록 구간에 들어오면 [스캔](Space)을 누르자. 상품 3개를 모두 스캔하면 매출이 들어온다.', cls: '' };
+    if (isCounter) {
+      if (c) {
+        if (game.shutter) return { text: '셔터 잠김 — 이상 손님이면 [이상 손님 신고], 평범한 손님이면 셔터를 풀고 [응대·계산].', cls: 'warn' };
+        return { text: '손님이 문 앞에 서 있다. 그림자·발·얼굴·말투를 보고, 필요하면 CAM 1과 대조하라. 이상하면 셔터 → 신고!', cls: 'warn' };
+      }
+      for (let i = 0; i < E.CAMS.length; i++) {
+        if (game.cams[E.CAMS[i]].anomaly) return { text: 'CCTV 어딘가에 이상 현상이 보인다. 채널을 돌며 찾아 [이 채널 신고]하자.', cls: '' };
+      }
+      return { text: '평소에는 CCTV 4채널을 돌며 평소와 다른 점을 찾자. 장치를 모두 끄면 전력이 천천히 회복된다.', cls: '' };
+    }
+    if (c) return { text: '손님이 카운터에서 기다린다 (' + Math.max(0, Math.ceil(c.waitLeft)) + '초). 카운터 탭으로 돌아가 확인하라.', cls: 'warn' };
+    return { text: '이 채널의 평소 모습과 다르면 [이 채널 신고]. 야간투시를 켜면 어둠 속이 더 선명해진다.', cls: '' };
+  }
+
+  function syncUI(force) {
+    if (!game) return;
+    const isCounter = game.view === 'counter';
+    const c = game.customer;
+
+    // HUD
+    el.clock.textContent = E.clockString(game);
+    const san = Math.max(0, Math.round(game.sanity));
+    el.sanityVal.textContent = String(san);
+    el.sanityFill.style.width = san + '%';
+    el.sanityMeter.classList.toggle('low', san < 35);
+    const pw = Math.max(0, Math.round(game.power));
+    el.powerVal.textContent = pw + '%';
+    el.powerFill.style.width = pw + '%';
+    el.powerMeter.classList.toggle('low', pw < 25);
+    el.revVal.textContent = '₩' + fmt(game.revenue);
+    el.reportVal.textContent = String(game.stats.reportsCorrect);
+
+    // 시야 라벨
+    el.camLabel.classList.toggle('cam', !isCounter);
+    el.camLabel.classList.toggle('alert', isCounter && !!c && !game.scan);
+    let camText;
+    if (isCounter) camText = game.blackout ? '카운터 시야 · 정전' : '카운터 시야 · 매장 정면';
+    else camText = E.CAM_INFO[game.view].short + ' · ' + E.CAM_INFO[game.view].name + (game.nightVision && !game.blackout ? ' · NV' : '');
+    if (el.camName.textContent !== camText) el.camName.textContent = camText;
+    const mins = E.clockMinutes(game);
+    const tot = E.totalSeconds(game);
+    const secs = Math.floor((game.t / tot) * 21600) % 60;
+    el.camTime.textContent = E.formatMinutes(mins) + ':' + (secs < 10 ? '0' : '') + secs;
+
+    // 손님 대기
+    if (c && !game.scan && !game.over) {
+      el.waitBox.hidden = false;
+      el.waitBox.classList.toggle('urgent', c.waitLeft <= 5);
+      const who = game.shutter ? '셔터 잠김 · 대기' : '손님 대기';
+      if (el.waitWho.textContent !== who) el.waitWho.textContent = who;
+      el.waitSec.textContent = String(Math.max(0, Math.ceil(c.waitLeft)));
+      el.waitFill.style.width = Math.max(0, Math.min(100, (c.waitLeft / c.maxWait) * 100)) + '%';
+    } else if (!el.waitBox.hidden) {
+      el.waitBox.hidden = true;
+    }
+
+    // 탭
+    for (let i = 0; i < el.tabButtons.length; i++) {
+      const b = el.tabButtons[i];
+      const active = b.dataset.view === game.view;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', active ? 'true' : 'false');
+      const dis = !!game.scan && !active ? true : false;
+      if (b.disabled !== dis) b.disabled = dis;
+      if (b.dataset.view === 'counter') b.classList.toggle('alert', !!c && !game.scan && !game.over);
+    }
+
+    // 토글
+    el.btnNV.classList.toggle('on', game.nightVision);
+    el.btnNV.querySelector('i').textContent = game.nightVision ? 'ON' : 'OFF';
+    el.btnNV.disabled = isCounter || game.blackout || game.over;
+    el.btnFlash.classList.toggle('on', game.flashlight);
+    el.btnFlash.querySelector('i').textContent = game.flashlight ? 'ON' : 'OFF';
+    el.btnFlash.disabled = !isCounter || game.blackout || game.over;
+    el.btnShutter.classList.toggle('shutterOn', game.shutter);
+    el.btnShutter.querySelector('i').textContent = game.shutter ? '잠김' : '열림';
+    el.btnShutter.disabled = game.blackout || game.over;
+
+    // 액션
+    el.actions.classList.toggle('breaker', game.blackout);
+    el.btnBreaker.hidden = !game.blackout;
+    el.btnServe.disabled = !!game.scan || !c || game.blackout || game.shutter || game.over;
+    let repLabel, repDis;
+    if (game.scan) { repDis = true; repLabel = '이상 신고'; }
+    else if (isCounter) {
+      repDis = !c || game.over;
+      repLabel = c ? '이상 손님 신고' : '이상 신고';
+    } else { repDis = game.over; repLabel = '이 채널 신고'; }
+    el.btnReport.disabled = repDis;
+    if (repLabel !== lastRepLabel) {
+      lastRepLabel = repLabel;
+      el.btnReport.innerHTML = '<span>📢</span> ' + repLabel;
+    }
+
+    // 힌트
+    const h = hintInfo();
+    const hk = h.cls + '|' + h.text;
+    if (hk !== lastHintKey) {
+      lastHintKey = hk;
+      el.hintLine.textContent = h.text;
+      el.hintLine.className = h.cls;
+    }
+
+    // 스캔 패널
+    if (game.scan) {
+      if (el.scanPanel.hidden) el.scanPanel.hidden = false;
+      const s = game.scan;
+      el.scanStep.textContent = '상품 ' + (s.idx + 1) + ' / ' + s.items.length;
+      const it = s.items[s.idx];
+      el.scanEmoji.textContent = it.emoji || '🛒';
+      el.scanName.textContent = it.name;
+      el.scanPrice.textContent = '₩' + fmt(it.price);
+      el.scanZone.style.left = (s.zones[s.idx] * 100).toFixed(2) + '%';
+      el.scanZone.style.width = (s.zoneW * 100).toFixed(2) + '%';
+      el.scanCursor.style.left = (s.cursor * 100).toFixed(2) + '%';
+    } else if (!el.scanPanel.hidden) {
+      el.scanPanel.hidden = true;
+    }
+  }
+
+  /* ---------------- 시작·종료·도감 ---------------- */
+  function updateStartInfo() {
+    el.startCodexCount.textContent = Object.keys(savedCodex).length + '/' + E.CODEX_ORDER.length;
+    if (savedBest && savedBest.ending) {
+      const e = E.ENDINGS[savedBest.ending] || E.ENDINGS.clean;
+      el.bestLine.textContent = '최고 기록 · ' + e.name + ' · 매출 ₩' + fmt(savedBest.revenue) + ' · 이상 신고 ' + (savedBest.correct || 0) + '회';
+    } else {
+      el.bestLine.textContent = '아직 근무 기록이 없다 — 첫 야간 근무를 시작해 보자.';
+    }
+  }
+
+  function updateBest() {
+    const s = E.summary(game);
+    const rank = { missing: 1, clean: 2, manager: 3 };
+    const cur = rank[game.ending] || 0;
+    const prev = savedBest ? (rank[savedBest.ending] || 0) : 0;
+    const better = !savedBest || cur > prev ||
+      (cur === prev && (game.revenue > (savedBest.revenue || 0) ||
+        (game.revenue === (savedBest.revenue || 0) && s.codexCount > (savedBest.codex || 0))));
+    if (better) {
+      savedBest = {
+        ending: game.ending, revenue: game.revenue, correct: game.stats.reportsCorrect,
+        sanity: s.sanity, codex: s.codexCount, date: new Date().toISOString().slice(0, 10)
+      };
+      saveJSON(LS_BEST, savedBest);
+    }
+    updateStartInfo();
+  }
+
+  function stat(label, value, cls) {
+    return '<div class="stat ' + (cls || '') + '"><span>' + label + '</span><b>' + value + '</b></div>';
+  }
+  function mng(label, value, ok) {
+    return '<div class="mng-item ' + (ok ? 'ok' : 'no') + '"><span>' + (ok ? '✔' : '✘') + ' ' + label + '</span><b>' + value + '</b></div>';
+  }
+
+  function showEndScreen() {
+    const end = E.ENDINGS[game.ending];
+    const s = E.summary(game);
+    const st = s.stats;
+    el.endScreen.dataset.ending = game.ending;
+    el.endTag.textContent = end.tag;
+    el.endTitle.textContent = end.name;
+    el.endSub.textContent = end.sub;
+    el.endText.textContent = end.text;
+    const missed = st.missedEnv + st.missedCustAnom;
+    el.endStats.innerHTML =
+      stat('매출', '₩' + fmt(s.revenue), s.revenue > 0 ? 'gold' : '') +
+      stat('이상 신고', st.reportsCorrect + '회', '') +
+      stat('헛신고', st.reportsWrong + '회', st.reportsWrong ? 'bad' : '') +
+      stat('오응대', st.wrongServe + '회', st.wrongServe ? 'bad' : '') +
+      stat('놓친 이상', missed + '건', missed ? 'bad' : '') +
+      stat('남은 정신력', String(s.sanity), '') +
+      stat('도감', s.codexCount + '/' + s.codexTotal, '') +
+      stat('근무 시간', s.clock, '');
+    if (game.ending === 'missing') {
+      el.endManager.innerHTML = '<h5>💡 다음 근무를 위한 메모</h5><div class="mng-grid">' +
+        mng('이상 현상은 17초 안에 신고', '정신력 −15', false) +
+        mng('이상 손님은 셔터 → 신고', '오응대 −25', false) +
+        mng('전력 0이면 차단기 리셋', '암전 −3.5/초', false) +
+        mng('정신력 35 이상 지키기', '점장 조건', false) +
+        '</div>';
+    } else {
+      const m = s.manager;
+      el.endManager.innerHTML = '<h5>🏅 야간 점장 발탁 조건</h5><div class="mng-grid">' +
+        mng('이상 신고', m.reports.have + '/' + m.reports.need + '회', m.reports.ok) +
+        mng('매출', '₩' + fmt(m.revenue.have) + '/₩' + fmt(m.revenue.need), m.revenue.ok) +
+        mng('정신력', m.sanity.have + '/' + m.sanity.need, m.sanity.ok) +
+        mng('오응대', m.wrongServe.have + '/' + m.wrongServe.need + '회', m.wrongServe.ok) +
+        '</div>';
+    }
+    el.endCodex.innerHTML = s.codexUnlocked.length
+      ? '이번 근무에서 기록한 이상 현상: <b>' + s.codexUnlocked.map(function (id) { return '「' + E.anomalyName(id) + '」'; }).join(', ') + '</b>'
+      : '이번 근무에서 새로 기록한 이상 현상은 없다.';
+    el.endScreen.hidden = false;
+    try { el.btnRetry.focus({ preventScroll: true }); } catch (e) { /* ignore */ }
+  }
+
+  function onGameOver() {
+    if (!game || !game.over || endShown) return;
+    endShown = true;
+    running = false;
+    el.scanPanel.hidden = true;
+    updateBest();
+    audio.sfx.ending(game.ending);
+    clearTimeout(endTimer);
+    endTimer = setTimeout(showEndScreen, 900);
+  }
+
+  function startNewGame() {
+    clearTimeout(endTimer);
+    endShown = false;
+    hideBanner();
+    el.endScreen.hidden = true;
+    el.codexScreen.hidden = true;
+    el.startScreen.hidden = true;
+    el.scanPanel.hidden = true;
+    el.toast.className = 'info';
+    el.log.innerHTML = '';
+    lastRepLabel = ''; lastHintKey = '';
+    game = E.createGame(newSeed());
+    game.started = true;
+    E.drainEvents(game);
+    running = true;
+    lowSanityAt = 0;
+    audio.resume();
+    audio.startAmbient();
+    audio.sfx.start();
+    logLine('🌙 <b>00:00</b> 야간 근무 시작. 06:00까지 버텨라.', 'info');
+    toast('자정 00:00 — 혼자 남았다. 카운터와 CCTV를 확인하자.', 'info', 2600);
+    showBanner('00:00', '자정. 편의점에 혼자 남았다.');
+    syncUI(true);
+  }
+
+  function showStartScreen() {
+    clearTimeout(endTimer);
+    endShown = false;
+    running = false;
+    hideBanner();
+    el.endScreen.hidden = true;
+    el.codexScreen.hidden = true;
+    el.scanPanel.hidden = true;
+    el.startScreen.hidden = false;
+    el.rulesBox.hidden = true;
+    el.btnOpenRules.setAttribute('aria-expanded', 'false');
+    game = newPreview();
+    lastRepLabel = ''; lastHintKey = '';
+    syncUI(true);
+    updateStartInfo();
+  }
+
+  /* 도감 */
+  function renderCodex() {
+    const n = E.CODEX_ORDER.filter(function (id) { return savedCodex[id]; }).length;
+    el.codexCount.textContent = n + '/' + E.CODEX_ORDER.length;
+    let html = '';
+    for (let i = 0; i < E.CODEX_ORDER.length; i++) {
+      const id = E.CODEX_ORDER[i];
+      const a = E.ANOMALIES[id];
+      const un = !!savedCodex[id];
+      const kindLabel = a.kind === 'customer' ? '손님 이상' : (E.CAM_INFO[a.cam].short + ' · ' + E.CAM_INFO[a.cam].name);
+      const badgeCls = a.kind === 'customer' ? 'badge cust' : 'badge';
+      if (un) {
+        html += '<div class="codex-card" data-id="' + id + '">' +
+          '<div class="cc-top"><span class="' + badgeCls + '">' + kindLabel + '</span><span class="badge">기록 완료</span></div>' +
+          '<h4>「' + a.name + '」</h4><p>' + a.desc + '</p><p class="cc-tip">힌트: ' + a.tip + '</p></div>';
+      } else {
+        html += '<div class="codex-card locked" data-id="' + id + '">' +
+          '<div class="cc-top"><span class="' + badgeCls + '">' + kindLabel + '</span><span class="badge">???</span></div>' +
+          '<h4>아직 마주치지 못한 이상</h4><p>이 현상을 정확히 신고하면 기록된다.</p><p class="cc-tip">힌트: ' + a.tip + '</p></div>';
+      }
+    }
+    el.codexGrid.innerHTML = html;
+  }
+  function openCodex() {
+    renderCodex();
+    el.codexScreen.hidden = false;
+    audio.sfx.switch();
+  }
+  function closeCodex() {
+    el.codexScreen.hidden = true;
+  }
+
+  /* ---------------- 메인 루프 ---------------- */
+  function frame(now) {
+    window.requestAnimationFrame(frame);
+    const dtReal = lastTick ? Math.min(0.1, Math.max(0, (now - lastTick) / 1000)) : 0.016;
+    lastTick = now;
+
+    if (running && game && !game.over && !paused) {
+      let remain = dtReal * speed;
+      let guard = 0;
+      while (remain > 1e-6 && guard++ < 80 && !game.over) {
+        const s = Math.min(0.05, remain);
+        E.step(game, s);
+        remain -= s;
+        flushEvents();
+      }
+      if (game.over) onGameOver();
+      if (game && !game.over && game.sanity < 35 && !game.blackout && now - lowSanityAt > 1150) {
+        lowSanityAt = now;
+        audio.sfx.heartbeat();
+      }
+    }
+
+    if (now - lastViewRender >= 30) {
+      lastViewRender = now;
+      if (game) R.drawView(el.view, game, now);
+      syncUI(false);
+    }
+    if (now - lastThumbRender >= 125) {
+      lastThumbRender = now;
+      if (game) {
+        for (let i = 0; i < el.thumbs.length; i++) R.drawThumb(el.thumbs[i].canvas, game, el.thumbs[i].cam, now);
+      }
+    }
+  }
+
+  /* ---------------- 이벤트 바인딩 ---------------- */
+  el.btnStart.addEventListener('click', function () { audio.resume(); startNewGame(); });
+  el.btnOpenCodex.addEventListener('click', openCodex);
+  el.btnEndCodex.addEventListener('click', openCodex);
+  el.btnCloseCodex.addEventListener('click', closeCodex);
+  el.btnOpenRules.addEventListener('click', function () {
+    const show = el.rulesBox.hidden;
+    el.rulesBox.hidden = !show;
+    el.btnOpenRules.setAttribute('aria-expanded', show ? 'true' : 'false');
+    audio.sfx.switch();
+  });
+  el.btnRetry.addEventListener('click', startNewGame);
+  el.btnHome.addEventListener('click', showStartScreen);
+  el.btnMute.addEventListener('click', toggleMute);
+  el.tabs.addEventListener('click', function (e) {
+    const b = e.target.closest ? e.target.closest('.tab') : null;
+    if (b && !b.disabled) doView(b.dataset.view);
+  });
+  el.btnNV.addEventListener('click', doNV);
+  el.btnFlash.addEventListener('click', doFlash);
+  el.btnShutter.addEventListener('click', doShutter);
+  el.btnServe.addEventListener('click', doServe);
+  el.btnReport.addEventListener('click', doReport);
+  el.btnBreaker.addEventListener('click', doBreaker);
+  el.btnScan.addEventListener('click', doScan);
+  el.codexScreen.addEventListener('click', function (e) { if (e.target === el.codexScreen) closeCodex(); });
+
+  window.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === 'Escape') {
+      if (!el.codexScreen.hidden) { closeCodex(); return; }
+      return;
+    }
+    if (!el.codexScreen.hidden) return;
+    if (!el.startScreen.hidden) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const tag = (e.target && e.target.tagName) || '';
+        if (tag === 'BUTTON') return;
+        e.preventDefault();
+        audio.resume();
+        startNewGame();
+      }
+      return;
+    }
+    if (!el.endScreen.hidden) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        const tag = (e.target && e.target.tagName) || '';
+        if (tag === 'BUTTON') return;
+        e.preventDefault();
+        startNewGame();
+      }
+      return;
+    }
+    if (!running || !game) return;
+    const k = (e.key || '').toLowerCase();
+    if (k === ' ' || e.code === 'Space') {
+      e.preventDefault();
+      if (game.scan) doScan();
+      else if (game.customer) doServe();
+      return;
+    }
+    if (k === '1') doView('counter');
+    else if (k === '2') doView('cam1');
+    else if (k === '3') doView('cam2');
+    else if (k === '4') doView('cam3');
+    else if (k === '5') doView('cam4');
+    else if (k === 'n') doNV();
+    else if (k === 'f') doFlash();
+    else if (k === 'l') doShutter();
+    else if (k === 'e') doReport();
+    else if (k === 'b') doBreaker();
+    else if (k === 'm') toggleMute();
+  });
+
+  /* ---------------- 부팅 ---------------- */
+  updateMuteUi();
+  game = newPreview();
+  updateStartInfo();
+  syncUI(true);
+  window.requestAnimationFrame(frame);
+
+  /* 테스트·디버그용 훅 */
+  window.__mc = {
+    get game() { return game; },
+    get running() { return running; },
+    get speed() { return speed; },
+    setSpeed: function (v) { speed = Math.max(0.25, Math.min(60, Number(v) || 1)); },
+    pause: function (b) { paused = b !== false; },
+    get paused() { return paused; },
+    api: {
+      startNewGame: startNewGame, showStartScreen: showStartScreen,
+      doView: doView, doNV: doNV, doFlash: doFlash, doShutter: doShutter,
+      doServe: doServe, doScan: doScan, doReport: doReport, doBreaker: doBreaker,
+      toggleMute: toggleMute, openCodex: openCodex, closeCodex: closeCodex
+    },
+    E: E,
+    R: R
+  };
+})();
+</script>
+</body>
+</html>
