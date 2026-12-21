@@ -8,7 +8,7 @@ const path = require('path');
 
 const root = __dirname;
 const read = function (p) { return fs.readFileSync(path.join(root, p), 'utf8'); };
-const site = String(process.argv[2] || process.env.SITE_URL || 'https://midnight-convenience.netlify.app').replace(/\/+$/, '');
+const site = String(process.argv[2] || process.env.SITE_URL || 'https://yeonggyulim.github.io/midnight-convenience').replace(/\/+$/, '');
 
 let html = read('src/template.html');
 const css = read('src/styles.css');

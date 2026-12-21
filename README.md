@@ -12,7 +12,10 @@
 - **한 판 4분 30초** (6스테이지 = 45초×6) · **멀티 엔딩 3종** · **이상 현상 도감 14종**(localStorage 저장)
 - **SEO/수익화 기본기**: title·description·OG·Twitter 카드·`VideoGame` JSON-LD·접이식 소개/공략 5개·AdSense 메타/슬롯 자리·`ads.txt`·`robots.txt`·`sitemap.xml`·`og-image.png`
 
-**배포 주소(임시 자리표시자):** `https://midnight-convenience.netlify.app/` — 실제 주소가 정해지면 `node build.js https://<주소>` 로 canonical·og:url·sitemap 을 다시 굽습니다.
+**배포 주소(라이브):** `https://yeonggyulim.github.io/midnight-convenience/` — GitHub Pages(`gh-pages` 브랜치, `dist/` 배포). `node build.js` 기본 주소도 이 주소이며, 다른 주소로 옮길 때는 `node build.js https://<주소>` 로 canonical·og:url·sitemap 을 다시 굽습니다.
+
+- 저장소: `https://github.com/yeonggyulim/midnight-convenience` (public)
+- Netlify 프로젝트 `midnight-convenience`는 계정에 만들어 두었지만 Drop 업로드가 연결 오류로 멈춰 있어 "미배포" 상태입니다(2026-12-21). 나중에 Netlify로 옮기면 `node build.js https://midnight-convenience.netlify.app` 로 재빌드해 배포하면 됩니다.
 
 ---
 
@@ -118,7 +121,7 @@ midnight-convenience/
 ## 4. 빌드·실행
 
 ```bash
-# 빌드 (기본 주소: https://midnight-convenience.netlify.app)
+# 빌드 (기본 주소: https://yeonggyulim.github.io/midnight-convenience)
 node build.js
 
 # 실제 배포 주소로 canonical·og:url·sitemap 굽기

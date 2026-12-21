@@ -5,7 +5,7 @@
   "description": "새벽 3시의 편의점 (Midnight Convenience) — 자정부터 오전 6시까지 편의점 야간 근무를 버티는 관찰·자원관리 공포 웹게임. 외부 의존성 없는 단일 dist/index.html",
   "scripts": {
     "build": "node build.js",
-    "build:prod": "node build.js https://midnight-convenience.netlify.app",
+    "build:prod": "node build.js https://yeonggyulim.github.io/midnight-convenience",
     "test": "node --test test/engine.test.js test/playthrough.test.js",
     "test:browser": "node test/browser-check.js",
     "tour": "node test/visual-tour.js",
